@@ -97,13 +97,15 @@ st.session_state['chosen'] = select_issue_entries(articles, scope='October', dat
     app.text_input[1].set_value('  Revised title  ')
     app.text_area[0].set_value('Revised summary')
     app.text_input[2].set_value('RNA-seq, cancer, RNA-seq')
+    app.selectbox[1].select('Single-Cell & Spatial Omics')
     app.button[2].click().run()
     assert not app.exception
     saved = get_article(path, article_id)
     assert saved['title'] == 'Revised title'
     assert saved['summary'] == 'Revised summary'
     assert saved['tags'] == ['cancer', 'RNA-seq']
-    for field in ('id', 'url', 'date_added', 'primary_category', 'created_at'):
+    assert saved['primary_category'] == 'Single-Cell & Spatial Omics'
+    for field in ('id', 'url', 'date_added', 'created_at'):
         assert saved[field] == before[field]
     assert app.session_state['chosen'] == []
     assert 'Revised title' in '\n'.join(e.value for e in app.markdown)

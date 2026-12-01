@@ -1,0 +1,1454 @@
+{
+  "status": "completed",
+  "period_start": "2026-11-01",
+  "period_end": "2026-11-30",
+  "date_added": "2026-11-30",
+  "entries": [
+    {
+      "title": "Preprint: DisCell tests niche findings for sensitivity to RNA spillover",
+      "summary": "DisCell jointly models intrinsic cell state, niche response and neighboring RNA contamination, then checks how findings change as assumed spillover increases. The preprint’s simulations and tissue examples offer a sensitivity analysis for spatial conclusions, rather than assuming observed neighborhood similarity represents biological signaling.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764463v1",
+      "publication_date": "2026-11-06",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "spatial",
+        "RNA-seq",
+        "quality control",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.04.764463v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.04.764463"
+      ],
+      "doi": "10.64898/2026.11.04.764463",
+      "version": "1",
+      "first_posted": "2026-11-06",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-06",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "DisCell: Separating Spillover from Niche Response in Spatial Transcriptomics",
+      "bio_inventory_index": 42,
+      "id": "69f139dd-e915-40b9-ae0f-4bdb368d581c"
+    },
+    {
+      "title": "Preprint: simpleaf extends efficient quantification to probe-based single-cell libraries",
+      "summary": "This preprint extends simpleaf, piscem and alevin-fry to handle probe references and nested sample/cell barcodes while preserving probe-level information. Benchmarks on five Flex datasets report lower runtime and memory use, and show how probe-level counts can reveal changes hidden by gene-level aggregation; these performance results are author-reported.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.05.764594v2",
+      "publication_date": "2026-11-25",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "single cell",
+        "RNA-seq",
+        "optimization",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.05.764594v2",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.05.764594"
+      ],
+      "doi": "10.64898/2026.11.05.764594",
+      "version": "2",
+      "first_posted": "2026-11-06",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-06",
+          "published": "NA"
+        },
+        {
+          "version": "2",
+          "date": "2026-11-25",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "Rapid, accurate, and memory-frugal sub-gene-level quantification of probe-based, multiplexed single-cell data",
+      "bio_inventory_index": 49,
+      "id": "586c57be-bb8d-4d9d-865d-b8c1c95f8499"
+    },
+    {
+      "title": "Preprint: spearfish exploits transcript redundancy for long-read mapping",
+      "summary": "spearfish shares computation across redundant isoforms and calculates relative mapping scores for transcript quantification. The preprint reports substantial speed and memory improvements with competitive abundance estimates, but the benchmark results do not establish suitability for applications requiring full genomic alignments.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.05.764698v4",
+      "publication_date": "2026-11-25",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "long reads",
+        "RNA-seq",
+        "optimization",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.05.764698v4",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.05.764698"
+      ],
+      "doi": "10.64898/2026.11.05.764698",
+      "version": "4",
+      "first_posted": "2026-11-06",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-06",
+          "published": "NA"
+        },
+        {
+          "version": "2",
+          "date": "2026-11-10",
+          "published": "NA"
+        },
+        {
+          "version": "3",
+          "date": "2026-11-15",
+          "published": "NA"
+        },
+        {
+          "version": "4",
+          "date": "2026-11-25",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "spearfish: ultrafast Δ-mapping of long reads to redundant transcriptomes",
+      "bio_inventory_index": 53,
+      "id": "da6621ca-845f-46ba-a59a-7cabac98190a"
+    },
+    {
+      "title": "Preprint: sctRNA-seq jointly profiles transfer and messenger RNA in single cells",
+      "summary": "A single-cell assay measures tRNA and mRNA together, with perturbation and multimodal examples connecting tRNA composition to cell-state changes. The preprint adds a potential route to studying translational regulation beyond gene abundance, with assay performance and biological findings awaiting independent assessment.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.11.765974v1",
+      "publication_date": "2026-11-13",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "single cell",
+        "RNA-seq",
+        "multi-omics",
+        "preprint"
+      ],
+      "primary_category": "Technology Platforms",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.11.765974v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.11.765974"
+      ],
+      "doi": "10.64898/2026.11.11.765974",
+      "version": "1",
+      "first_posted": "2026-11-13",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-13",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "Single-cell transfer RNA sequencing reveals principles of translational regulation",
+      "bio_inventory_index": 138,
+      "id": "f34c3a8e-0a6b-4771-bf6b-9d45d7a2d94c"
+    },
+    {
+      "title": "Preprint: Glioblastoma chromatin atlas harmonizes ten studies",
+      "summary": "A harmonized snATAC-seq resource combines ten studies and 67 patients to prioritize cell-type-specific open chromatin regions in glioblastoma. The preprint flags recurrent copy-number loci and provides ranked candidates and data resources, but proposed enhancer selectivity requires experimental validation.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768241v1",
+      "publication_date": "2026-11-28",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "cancer",
+        "single cell",
+        "gene regulation",
+        "preprint"
+      ],
+      "primary_category": "Cancer Research",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.20.768241v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.20.768241"
+      ],
+      "doi": "10.64898/2026.11.20.768241",
+      "version": "1",
+      "first_posted": "2026-11-28",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-28",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "A harmonized human glioblastoma single-cell chromatin accessibility atlas (snATAC-seq, 10 studies, 67 patients, 1.65M nuclei, 2.08M peaks)",
+      "bio_inventory_index": 190,
+      "id": "c63490b1-400b-420f-84eb-f5f8ed3af6d2"
+    },
+    {
+      "title": "Preprint: LUCID combines cell typing with spatial decontamination",
+      "summary": "LUCID jointly estimates cell identity, mixed-cell profiles and neighboring RNA contamination in segmented spatial data. The preprint evaluates a CPU-based workflow on public Visium HD datasets and simulations, with performance dependent on model assumptions and the reference or tissue context.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.07.765042v3",
+      "publication_date": "2026-11-26",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "spatial",
+        "cell annotation",
+        "quality control",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.07.765042v3",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.07.765042"
+      ],
+      "doi": "10.64898/2026.11.07.765042",
+      "version": "3",
+      "first_posted": "2026-11-09",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-09",
+          "published": "NA"
+        },
+        {
+          "version": "2",
+          "date": "2026-11-19",
+          "published": "NA"
+        },
+        {
+          "version": "3",
+          "date": "2026-11-26",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "LUCID: joint cell typing and neighbour-aware decontamination of segmented spatial transcriptomics",
+      "bio_inventory_index": 232,
+      "id": "dbaec5aa-01ff-4f35-a937-3945c36efbc5"
+    },
+    {
+      "title": "Preprint: exploreSE makes RNA-seq results accessible alongside genetic evidence",
+      "summary": "exploreSE provides an R package and Shiny interface for exploring expression patterns, differential results and human genetic evidence. The preprint targets interpretation after an analyst has made the statistical choices, helping collaborators investigate results without implying that the interface validates the underlying study design.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.769159v1",
+      "publication_date": "2026-11-30",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "RNA-seq",
+        "R",
+        "Shiny",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.25.769159v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.25.769159"
+      ],
+      "doi": "10.64898/2026.11.25.769159",
+      "version": "1",
+      "first_posted": "2026-11-30",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-30",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "exploreSE: interactive exploration of RNA-Seq data in the context of human genetic evidence",
+      "bio_inventory_index": 254,
+      "id": "51bea2a3-0f65-4ba4-ac83-49d870ff7867"
+    },
+    {
+      "title": "Preprint: Protify exposes task dependence and leakage in protein-model evaluation",
+      "summary": "Protify standardizes protein language-model benchmarking across multiple tasks and evaluation settings. The preprint finds that rankings depend strongly on datasets and homology-aware splits, emphasizing controlled evaluation rather than a universal best model.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764373v1",
+      "publication_date": "2026-11-05",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "AI",
+        "benchmarking",
+        "proteomics",
+        "preprint"
+      ],
+      "primary_category": "AI & Machine Learning",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.04.764373v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.04.764373"
+      ],
+      "doi": "10.64898/2026.11.04.764373",
+      "version": "1",
+      "first_posted": "2026-11-05",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-05",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "Protify: A Benchmarking Platform Revealing Task Dependence and Homology Leakage in Protein Language Model Evaluation",
+      "bio_inventory_index": 275,
+      "id": "d0b6d55f-cdbc-4dbd-9eb1-81932d94c129"
+    },
+    {
+      "title": "Preprint: ARC-Impute stabilizes reference-guided spatial gene prediction",
+      "summary": "ARC-Impute regularizes cell-to-spot mapping and checks reference transfer consistency when predicting unmeasured spatial genes. The preprint reports improvements across multiple datasets, but imputed expression remains a model prediction whose reliability varies by gene and reference match.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767312v1",
+      "publication_date": "2026-11-19",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "spatial",
+        "reference mapping",
+        "RNA-seq",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.17.767312v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767312"
+      ],
+      "doi": "10.64898/2026.11.17.767312",
+      "version": "1",
+      "first_posted": "2026-11-19",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-19",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "ARC-Impute: robust reference-guided spatial gene imputation through regularised cell-to-spot mapping",
+      "bio_inventory_index": 355,
+      "id": "9bd775bc-dd38-4cfe-beeb-6f159f7c468a"
+    },
+    {
+      "title": "Preprint: Fairbench reveals temporal leakage in gene-prioritization benchmarks",
+      "summary": "This preprint evaluates gene-prioritization tools using knowledge available before each patient assessment rather than current databases. The reported accuracy gaps show why retrospective benchmarks need time-aware references; updating knowledge for clinical reanalysis is a different task from measuring historical prediction accuracy.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768897v1",
+      "publication_date": "2026-11-27",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "benchmarking",
+        "genomics",
+        "reproducibility",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.24.768897v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768897"
+      ],
+      "doi": "10.64898/2026.11.24.768897",
+      "version": "1",
+      "first_posted": "2026-11-27",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-27",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "Standard benchmarking inflates gene-prioritization accuracy estimates",
+      "bio_inventory_index": 486,
+      "id": "cd491c50-a4d4-45b3-ac12-c78cec79de84"
+    },
+    {
+      "title": "Preprint: scPolyA analyzes RNA-end choice in single-cell and spatial data",
+      "summary": "scPolyA connects polyadenylation-site discovery with cell- and spot-level RNA-end usage, interactive exploration and optional agent-guided analysis. The preprint includes squamous-cell carcinoma examples, with inferred site usage and tissue contrasts requiring checks for detection limits and cell composition.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.05.764757v1",
+      "publication_date": "2026-11-09",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "alternative polyadenylation",
+        "RNA-seq",
+        "single cell",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.05.764757v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.05.764757"
+      ],
+      "doi": "10.64898/2026.11.05.764757",
+      "version": "1",
+      "first_posted": "2026-11-09",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-09",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "scPolyA enables efficient, interactive and agent-guided alternative polyadenylation analysis in single-cell and spatial transcriptomes",
+      "bio_inventory_index": 602,
+      "id": "856fc2f3-34d0-4fc9-ab7f-0870debfdf5b"
+    },
+    {
+      "title": "Preprint: SpaceBlocks supports supervised cohort-level spatial workflows",
+      "summary": "SpaceBlocks uses Snakemake to harmonize spatial datasets while retaining expert review of quality control and cell annotations. A preprint demonstration across 37 samples illustrates reproducible multi-platform processing and why automated annotation alone can miss relevant cell populations.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.30.763100v1",
+      "publication_date": "2026-11-02",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "spatial",
+        "Snakemake",
+        "reproducibility",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.10.30.763100v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.30.763100"
+      ],
+      "doi": "10.64898/2026.10.30.763100",
+      "version": "1",
+      "first_posted": "2026-11-02",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-02",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "SpaceBlocks: an expert-supervised workflow for cohort-level spatial transcriptomics analysis",
+      "bio_inventory_index": 630,
+      "id": "3175e5b8-b964-4ee8-9e23-63455f095e70"
+    },
+    {
+      "title": "Preprint: Segmentation errors can hide immune cells in spatial analyses",
+      "summary": "This preprint compares nuclear and whole-cell labels at matched read depth to examine contamination-driven cell-type errors. Its results suggest that neighboring RNA can obscure small immune cells and distort contact counts, motivating annotation checks that reflect structured errors rather than random relabeling alone.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768643v1",
+      "publication_date": "2026-11-27",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "spatial",
+        "segmentation",
+        "quality control",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.23.768643v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768643"
+      ],
+      "doi": "10.64898/2026.11.23.768643",
+      "version": "1",
+      "first_posted": "2026-11-27",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-27",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "Measuring and reducing segmentation-driven cell-type labeling errors in imaging spatial transcriptomics",
+      "bio_inventory_index": 647,
+      "id": "cd8edcfb-8bfd-4816-9609-066f3814e6e0"
+    },
+    {
+      "title": "Preprint: Spatial registration benchmark compares 15 alignment algorithms",
+      "summary": "A preprint benchmark evaluates tissue alignment across pairwise, three-dimensional, cross-resolution and atlas-registration tasks. Results vary by task and tissue, showing why good pairwise alignment does not automatically establish reliable three-dimensional reconstruction.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768628v1",
+      "publication_date": "2026-11-27",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "spatial",
+        "benchmarking",
+        "imaging",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.23.768628v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768628"
+      ],
+      "doi": "10.64898/2026.11.23.768628",
+      "version": "1",
+      "first_posted": "2026-11-27",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-27",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "A systematic benchmark evaluation of algorithms for 3D tissue alignment and registration with spatial omics",
+      "bio_inventory_index": 651,
+      "id": "ed129772-ad43-4044-8d2e-a57bb8745e5a"
+    },
+    {
+      "title": "Preprint: Cancer-data benchmark evaluates sample-mispairing detection",
+      "summary": "This preprint compares tools for identifying mismatched samples in multimodal transcriptomic datasets and demonstrates repairs in an ovarian-cancer resource. It reinforces sample-identity checking as a prerequisite to joint analysis, with benchmark success still dependent on the modalities and genetic information available.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768692v1",
+      "publication_date": "2026-11-24",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "cancer",
+        "quality control",
+        "multi-omics",
+        "preprint"
+      ],
+      "primary_category": "Cancer Research",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.23.768692v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768692"
+      ],
+      "doi": "10.64898/2026.11.23.768692",
+      "version": "1",
+      "first_posted": "2026-11-24",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-24",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "Benchmarking sample mispairing detection tools in complex cancer datasets",
+      "bio_inventory_index": 1040,
+      "id": "3be6b911-7858-4e5e-a02b-a073ad1c9ffe"
+    },
+    {
+      "title": "Preprint: CREMAP separates enhancer–gene associations from shared variation",
+      "summary": "CREMAP estimates latent variation before testing peak–gene associations in single-cell multi-omics, aiming to control confounding while retaining genuine genetic effects. The preprint uses perturbation and eQTL benchmarks, but inferred regulatory links still require context-specific biological validation.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768923v1",
+      "publication_date": "2026-11-25",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "single cell",
+        "gene regulation",
+        "multi-omics",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.24.768923v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768923"
+      ],
+      "doi": "10.64898/2026.11.24.768923",
+      "version": "1",
+      "first_posted": "2026-11-25",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-25",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "A method to disentangle enhancer-gene interactions from latent factors in single-cell multi-omics data",
+      "bio_inventory_index": 1121,
+      "id": "da7ecdd9-41d7-4ccf-a2b3-3b967e60a46e"
+    },
+    {
+      "title": "Preprint: SigDoTS tests whether spatial domains should remain distinct",
+      "summary": "SigDoTS reruns domain-detection pipelines on simulated null datasets to address post-selection bias when deciding whether spatial domains should merge. The preprint combines hierarchical testing with spatial and gene-covariance modeling, with statistical performance tied to the fitted null and upstream pipeline.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.07.765075v1",
+      "publication_date": "2026-11-10",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "spatial",
+        "biostatistics",
+        "methods",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.07.765075v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.07.765075"
+      ],
+      "doi": "10.64898/2026.11.07.765075",
+      "version": "1",
+      "first_posted": "2026-11-10",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-10",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "Statistical significance testing for spatial domain detection in spatial transcriptomics",
+      "bio_inventory_index": 1142,
+      "id": "d1a1c016-0daa-4fe8-8ea6-d06a0a61db98"
+    },
+    {
+      "title": "Preprint: Noise-corrected scoring distinguishes coarse and fine spatial prediction",
+      "summary": "A preprint introduces reproducible-signal correlation, using split RNA counts to assess histology-based expression predictions across spatial scales. It shows how whole-section scores can reward broad tissue recognition while hiding weak within-region predictions, offering a more focused assessment of molecular reconstruction.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768840v1",
+      "publication_date": "2026-11-24",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "spatial",
+        "benchmarking",
+        "imaging",
+        "preprint"
+      ],
+      "primary_category": "AI & Machine Learning",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.24.768840v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768840"
+      ],
+      "doi": "10.64898/2026.11.24.768840",
+      "version": "1",
+      "first_posted": "2026-11-24",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-24",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "A noise-corrected metric for evaluating spatial transcriptomics predicted from histology",
+      "bio_inventory_index": 1164,
+      "id": "003e8978-e301-4023-b1d4-aaaeca97551c"
+    },
+    {
+      "title": "Preprint: ARCADE separates cell abundance from spatial cell states",
+      "summary": "ARCADE first estimates cell composition and then models continuous within-type programs around that estimate. The preprint’s benchmarks and matched brain data suggest a way to separate local enrichment from activation states, while conclusions depend on reference quality and mixture-model assumptions.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.28.762703v1",
+      "publication_date": "2026-11-03",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "spatial",
+        "deconvolution",
+        "single cell",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.10.28.762703v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.28.762703"
+      ],
+      "doi": "10.64898/2026.10.28.762703",
+      "version": "1",
+      "first_posted": "2026-11-03",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-03",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "ARCADE disentangles cell abundance from continuous transcriptional state in spatial transcriptomics",
+      "bio_inventory_index": 1201,
+      "id": "898e186f-ad74-4d34-9c73-d2220564173b"
+    },
+    {
+      "title": "Preprint: FULL-seq links chromatin accessibility with isoform regulation",
+      "summary": "FULL-seq jointly measures accessibility and transcript-wide RNA coverage to connect regulatory elements with alternative first-exon usage. The preprint includes cancer experiments that reveal regulatory signals hidden at gene level, with mechanistic findings remaining preclinical.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767299v1",
+      "publication_date": "2026-11-18",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "single cell",
+        "multi-omics",
+        "alternative splicing",
+        "preprint"
+      ],
+      "primary_category": "Technology Platforms",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.17.767299v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767299"
+      ],
+      "doi": "10.64898/2026.11.17.767299",
+      "version": "1",
+      "first_posted": "2026-11-18",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-18",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "FULL-seq reveals isoform-specific regulatory architecture in single cells",
+      "bio_inventory_index": 1221,
+      "id": "a010bfb9-c3d3-423e-a2a3-7d66a439d97a"
+    },
+    {
+      "title": "Preprint: SpaceMACE incorporates tissue context into tumor-cell annotation",
+      "summary": "SpaceMACE combines reference-based labels, copy-number evidence and spatial/expression similarity to identify tumor cells. The preprint tests several spatial platforms and cancer datasets, providing a candidate annotation workflow whose labels still need independent validation.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.16.763092v1",
+      "publication_date": "2026-11-17",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "spatial",
+        "cell annotation",
+        "copy number",
+        "preprint"
+      ],
+      "primary_category": "Cancer Research",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.16.763092v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.16.763092"
+      ],
+      "doi": "10.64898/2026.11.16.763092",
+      "version": "1",
+      "first_posted": "2026-11-17",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-17",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "SpaceMACE: Spatially-Aware Tumour Cell Annotation for Spatial Transcriptomics",
+      "bio_inventory_index": 1282,
+      "id": "12d91610-5238-426c-abb7-bdc48a8731fe"
+    },
+    {
+      "title": "Preprint: E2GScore standardizes sequence-model regulatory benchmarks",
+      "summary": "E2GScore compares enhancer–gene predictions under controlled scoring and benchmark choices, while E2GMap supplies a large prediction resource. The preprint shows that readout normalization and dataset composition affect model comparisons, so predicted links should be distinguished from experimentally demonstrated regulation.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769033v1",
+      "publication_date": "2026-11-26",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "gene regulation",
+        "benchmarking",
+        "AI",
+        "preprint"
+      ],
+      "primary_category": "AI & Machine Learning",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.24.769033v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.769033"
+      ],
+      "doi": "10.64898/2026.11.24.769033",
+      "version": "1",
+      "first_posted": "2026-11-26",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-26",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "Benchmarking sequence-to-function models and mapping enhancer-gene interactions with E2GScore",
+      "bio_inventory_index": 1364,
+      "id": "6211f130-58a4-49e9-befa-f767dc317a6c"
+    },
+    {
+      "title": "Preprint: DE-Rigor-Agent checks method assumptions before RNA-seq analysis",
+      "summary": "DE-Rigor-Agent filters differential-expression methods using curated criteria and data diagnostics before execution. Simulation benchmarks in the preprint illustrate how unsuitable method choices can distort false-discovery rates or power; the workflow supports analyst review rather than replacing it.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.09.765522v1",
+      "publication_date": "2026-11-11",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "RNA-seq",
+        "differential expression",
+        "agents",
+        "preprint"
+      ],
+      "primary_category": "AI & Machine Learning",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.09.765522v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.09.765522"
+      ],
+      "doi": "10.64898/2026.11.09.765522",
+      "version": "1",
+      "first_posted": "2026-11-11",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-11",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "DE-Rigor-Agent: An Agentic Workflow for Assumption-Aware Differential Expression Analysis of Bulk RNA-seq Data",
+      "bio_inventory_index": 1397,
+      "id": "a98fe33a-70db-4a09-9712-bd0ad9290a9f"
+    },
+    {
+      "title": "Preprint: PixAQ assigns imaging signals separately for each protein marker",
+      "summary": "PixAQ uses marker-specific probabilistic pixel attribution to quantify imaging-mass-cytometry signals without changing cell segmentation. The preprint reports improved agreement with expected marker patterns across cohorts, while such agreement is a benchmark rather than direct proof of biological truth.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.03.763929v1",
+      "publication_date": "2026-11-04",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "imaging",
+        "proteomics",
+        "quality control",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.03.763929v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.03.763929"
+      ],
+      "doi": "10.64898/2026.11.03.763929",
+      "version": "1",
+      "first_posted": "2026-11-04",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-04",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "Marker-specific pixel attribution for single-cell protein quantification with PixAQ",
+      "bio_inventory_index": 1448,
+      "id": "51c4f0ef-6edb-4436-9e10-6cbf74ecb504"
+    },
+    {
+      "title": "Preprint: BioTrajX evaluates trajectories against biological expectations",
+      "summary": "BioTrajX provides R metrics for directionality, marker-program order and endpoint validity in pseudotime analyses. The preprint offers an interpretable way to compare trajectories and root choices, with results dependent on the quality and independence of the supplied biological expectations.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.02.763572v1",
+      "publication_date": "2026-11-04",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "single cell",
+        "R",
+        "quality control",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.02.763572v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.02.763572"
+      ],
+      "doi": "10.64898/2026.11.02.763572",
+      "version": "1",
+      "first_posted": "2026-11-04",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-04",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "BioTrajX: evaluating biological plausibility in single-cell trajectory inference",
+      "bio_inventory_index": 1449,
+      "id": "1a547ec4-750a-404d-9454-7b8ec505b153"
+    },
+    {
+      "title": "Preprint: SOUR separates lineage and spatial contributions to tumor heterogeneity",
+      "summary": "SOUR jointly models ancestry and location in spatial lineage-tracing data to estimate their contributions to gene-expression variation. Simulations and two datasets in the preprint illustrate reduced confounding, but statistical partitioning does not by itself establish causal microenvironmental mechanisms.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767955v1",
+      "publication_date": "2026-11-20",
+      "date_added": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "cancer",
+        "spatial",
+        "phylogenetics",
+        "preprint"
+      ],
+      "primary_category": "Cancer Research",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.19.767955v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.19.767955"
+      ],
+      "doi": "10.64898/2026.11.19.767955",
+      "version": "1",
+      "first_posted": "2026-11-20",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-20",
+          "published": "NA"
+        }
+      ],
+      "access": "Official bioRxiv API abstract; version history freshly checked. NA journal link is not proof of no journal publication.",
+      "original_title": "SOUR Disentangles Heritable and Microenvironmental Contributions to Intratumoral Heterogeneity in Spatial Lineage Tracing Data",
+      "bio_inventory_index": 1564,
+      "id": "9316ce03-1154-4e19-bea3-23eea7fcba94"
+    },
+    {
+      "title": "Microscopy study highlights the cell counts needed to measure rare states",
+      "summary": "A Nature Methods analysis shows that estimating distribution shapes and rare-event frequencies can require far more cells than measuring an average. It argues for choosing sampling depth according to the biological question, rather than assuming high-resolution images contain enough cells for reliable population inference.",
+      "url": "https://www.nature.com/articles/s41592-026-03297-2",
+      "publication_date": "2026-11-04",
+      "date_added": "2026-11-30",
+      "source": "Nature Methods",
+      "tags": [
+        "imaging",
+        "biostatistics",
+        "methods"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03297-2"
+      ],
+      "doi": "10.1038/s41592-026-03297-2",
+      "access": "Publisher synopsis and detailed figure captions retrieved; direct HTML blocked. Online date corroborated by publisher metadata.",
+      "id": "c6a9c608-453d-43d3-8509-9ce3165ba168"
+    },
+    {
+      "title": "Seurat 6 adds sample-level inference and expands spatial-data support",
+      "summary": "Seurat 6 introduces scSLIDE for sample-level analysis and readers for Atera spatial data, alongside improvements to large on-disk workflows. Changes to sketching can alter results for a fixed seed, and the November 30 patch fixes Atera segmentation coordinates, so existing analyses should be checked when upgrading.",
+      "url": "https://github.com/satijalab/seurat/releases/tag/v6.0.0",
+      "publication_date": "2026-11-09",
+      "date_added": "2026-11-30",
+      "source": "Seurat official releases",
+      "tags": [
+        "Seurat",
+        "R",
+        "single cell",
+        "spatial"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://github.com/satijalab/seurat/releases/tag/v6.0.0",
+        "https://github.com/satijalab/seurat/releases/tag/v6.0.1",
+        "https://api.github.com/repos/satijalab/seurat/releases?per_page=30"
+      ],
+      "version": "6.0.0 and 6.0.1",
+      "availability": "stable",
+      "release_dates": [
+        "2026-11-09",
+        "2026-11-30"
+      ],
+      "access": "Official dated release records",
+      "id": "052722f3-5663-4def-ab51-0587a3ce2a06"
+    },
+    {
+      "title": "Benchmark identifies limits of locus-level transposable-element counts",
+      "summary": "A Snakemake benchmark compares locus-specific transposable-element quantification using real single-cell datasets and simulations. It finds persistent ambiguity for young elements and overlapping genes, supporting age-aware interpretation and explicit checks for mapping-related false positives.",
+      "url": "https://doi.org/10.1186/s13059-026-04349-8",
+      "publication_date": "2026-11-19",
+      "date_added": "2026-11-30",
+      "source": "Genome Biology",
+      "tags": [
+        "single cell",
+        "RNA-seq",
+        "benchmarking"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://doi.org/10.1186/s13059-026-04349-8",
+        "https://api.crossref.org/journals/1474-760X/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000"
+      ],
+      "doi": "10.1186/s13059-026-04349-8",
+      "original_title": "Benchmarking computational tools for locus-specific analysis of transposable elements in single-cell RNA-seq datasets",
+      "access": "Publisher-deposited Crossref online date and abstract; not full-text review",
+      "id": "e7450c25-3f34-4fcd-880d-b45b089c9830"
+    },
+    {
+      "title": "SPiCe models spatial determinants of cancer-cell plasticity",
+      "summary": "SPiCe combines graph neural networks with spatial regression to investigate cell-state variation in tissue. Its breast-cancer application links epithelial–mesenchymal patterns to genetic and microenvironmental features, while observational model associations should not be equated with causal mechanisms.",
+      "url": "https://doi.org/10.1186/s13059-026-04350-1",
+      "publication_date": "2026-11-19",
+      "date_added": "2026-11-30",
+      "source": "Genome Biology",
+      "tags": [
+        "cancer",
+        "spatial",
+        "machine learning"
+      ],
+      "primary_category": "Cancer Research",
+      "evidence_urls": [
+        "https://doi.org/10.1186/s13059-026-04350-1",
+        "https://api.crossref.org/journals/1474-760X/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000"
+      ],
+      "doi": "10.1186/s13059-026-04350-1",
+      "original_title": "SPiCe: integrative spatial modelling of cellular plasticity using graph neural networks and geostatistics",
+      "access": "Publisher-deposited Crossref online date and abstract; not full-text review",
+      "id": "885f1711-2fd6-44af-8957-c51343cde513"
+    },
+    {
+      "title": "Community benchmark measures utility–privacy tradeoffs in synthetic RNA-seq",
+      "summary": "A community benchmark compares 11 generative approaches on two cancer cohorts using fidelity, biological utility and empirical privacy-risk measures. Strong synthetic-data utility does not guarantee protection against membership inference, so evaluation should match both the intended analysis and the threat model.",
+      "url": "https://doi.org/10.1186/s13059-026-04326-1",
+      "publication_date": "2026-11-09",
+      "date_added": "2026-11-30",
+      "source": "Genome Biology",
+      "tags": [
+        "RNA-seq",
+        "synthetic data",
+        "benchmarking",
+        "security"
+      ],
+      "primary_category": "AI & Machine Learning",
+      "evidence_urls": [
+        "https://doi.org/10.1186/s13059-026-04326-1",
+        "https://api.crossref.org/journals/1474-760X/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000"
+      ],
+      "doi": "10.1186/s13059-026-04326-1",
+      "original_title": "Community benchmarking of generative models for privacy-preserving synthetic bulk RNA-seq data generation",
+      "access": "Publisher-deposited Crossref online date and abstract; not full-text review",
+      "id": "69d3920f-8587-41c8-a4e3-a0827bd85b55"
+    },
+    {
+      "title": "KlaDB organizes experimentally observed lysine-lactylation sites",
+      "summary": "KlaDB curates experimentally identified lysine-lactylation sites across nine species and supports site-level browsing and retrieval. Its accompanying prediction-model comparison provides a standardized resource for studying this modification, without making every catalogued site a demonstrated functional regulator.",
+      "url": "https://doi.org/10.1186/s12859-026-06736-1",
+      "publication_date": "2026-11-06",
+      "date_added": "2026-11-30",
+      "source": "BMC Bioinformatics",
+      "tags": [
+        "proteomics",
+        "databases",
+        "benchmarking"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://doi.org/10.1186/s12859-026-06736-1",
+        "https://api.crossref.org/journals/1471-2105/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000"
+      ],
+      "doi": "10.1186/s12859-026-06736-1",
+      "original_title": "KlaDB: a multi‑species database of protein Lysine Lactylation with benchmarking of prediction models",
+      "access": "Publisher-deposited Crossref online date and abstract; not full-text review",
+      "id": "67ae19e9-e10b-4abd-ab1f-d526c94bdb3d"
+    },
+    {
+      "title": "Differential co-expression benchmark exposes estimator sensitivity",
+      "summary": "A benchmark of precision-matrix estimators tests how data structure and sample size affect inferred differential network edges. The results and limited agreement in a real-data example emphasize sensitivity analysis and multiple evaluation criteria before interpreting network changes biologically.",
+      "url": "https://doi.org/10.1186/s12859-026-06731-6",
+      "publication_date": "2026-11-11",
+      "date_added": "2026-11-30",
+      "source": "BMC Bioinformatics",
+      "tags": [
+        "RNA-seq",
+        "biostatistics",
+        "benchmarking"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://doi.org/10.1186/s12859-026-06731-6",
+        "https://api.crossref.org/journals/1471-2105/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000"
+      ],
+      "doi": "10.1186/s12859-026-06731-6",
+      "original_title": "Benchmarking precision matrix estimation methods for differential co-expression network analysis",
+      "access": "Publisher-deposited Crossref online date and abstract; not full-text review",
+      "id": "078d841a-8222-4974-9493-18a85a8747aa"
+    },
+    {
+      "title": "Functional spatial analysis links T-cell organization with ovarian cancer outcomes",
+      "summary": "A study models immune-cell clustering across a continuum of distances and relates those patterns to survival in five ovarian-cancer cohorts. It shows how spatial structure can complement abundance measurements, while retrospective prognostic associations remain distinct from a validated clinical decision tool.",
+      "url": "https://doi.org/10.1371/journal.pcbi.1014519",
+      "publication_date": "2026-11-30",
+      "date_added": "2026-11-30",
+      "source": "PLOS Computational Biology",
+      "tags": [
+        "cancer",
+        "spatial",
+        "biostatistics"
+      ],
+      "primary_category": "Cancer Research",
+      "evidence_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014519",
+        "https://api.crossref.org/journals/1553-7358/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000"
+      ],
+      "doi": "10.1371/journal.pcbi.1014519",
+      "original_title": "Functional data analysis of spatial clustering identifies prognostic T cell patterns in ovarian cancer",
+      "access": "Publisher-deposited Crossref online date and abstract; not full-text review",
+      "id": "b4426513-b067-45ae-8013-cb0fb686c047"
+    },
+    {
+      "title": "Sphinx provides adaptive neighborhood analysis for spatial proteomics",
+      "summary": "Sphinx is an R workflow for spatial-proteomics preprocessing, cell annotation and neighborhood characterization with data-guided parameter selection. Cancer and tissue examples illustrate functional spatial analysis, with limited transcriptomic demonstrations supporting further evaluation across modalities.",
+      "url": "https://doi.org/10.1371/journal.pcbi.1014954",
+      "publication_date": "2026-11-11",
+      "date_added": "2026-11-30",
+      "source": "PLOS Computational Biology",
+      "tags": [
+        "R",
+        "spatial",
+        "proteomics"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1014954",
+        "https://api.crossref.org/journals/1553-7358/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000"
+      ],
+      "doi": "10.1371/journal.pcbi.1014954",
+      "original_title": "Sphinx: An R package for adaptive spatial neighborhood modeling and functional analysis in spatial omics",
+      "access": "Publisher-deposited Crossref online date and abstract; not full-text review",
+      "id": "99ed4f28-ab6b-41bb-9e63-cadeb66eb3ee"
+    },
+    {
+      "title": "TCRi models the relationship between T-cell clonotypes and states",
+      "summary": "TCRi uses a hierarchical Bayesian framework to jointly model receptor clonotypes and transcriptional phenotypes from paired single-cell measurements. Analyses of cancer immunotherapy datasets link information-theoretic summaries to response, but these associations do not establish a clinically validated response predictor.",
+      "url": "https://doi.org/10.1038/s41588-026-02781-x",
+      "publication_date": "2026-11-05",
+      "date_added": "2026-11-30",
+      "source": "Nature genetics",
+      "tags": [
+        "single cell",
+        "immunotherapy",
+        "biostatistics"
+      ],
+      "primary_category": "Cancer Research",
+      "evidence_urls": [
+        "https://doi.org/10.1038/s41588-026-02781-x",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41588-026-02781-x&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41588-026-02781-x",
+      "original_title": "An information-theoretic framework for inferring T cell dynamics from single-cell RNA and T cell receptor sequencing.",
+      "access": "Author abstract and first-publication date via Europe PMC; publisher-date search corroboration",
+      "id": "bce662db-c40c-4f38-9953-77844294527f"
+    },
+    {
+      "title": "scBiopsy-seq samples RNA repeatedly from the same cell",
+      "summary": "scBiopsy-seq combines controlled cytoplasmic extraction with microfluidic processing to follow transcriptional changes in individual cells over time. Viral-infection and transcription-suppression examples demonstrate temporal profiling, with extraction performance and effects on cells needing evaluation in new systems.",
+      "url": "https://doi.org/10.1038/s41589-026-02375-y",
+      "publication_date": "2026-11-24",
+      "date_added": "2026-11-30",
+      "source": "Nature chemical biology",
+      "tags": [
+        "single cell",
+        "RNA-seq",
+        "methods"
+      ],
+      "primary_category": "Technology Platforms",
+      "evidence_urls": [
+        "https://doi.org/10.1038/s41589-026-02375-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41589-026-02375-y&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41589-026-02375-y",
+      "original_title": "scBiopsy-seq as a highly sensitive platform for temporal single-cell RNA-sequencing analysis.",
+      "access": "Author abstract and first-publication date via Europe PMC; publisher-date search corroboration",
+      "id": "2a8d68ca-52f1-40d1-9976-211180b574b2"
+    },
+    {
+      "title": "RNA fingerprinting coverage highlights mapping cell states to perturbations",
+      "summary": "November coverage of an October Cell study explains how RNA fingerprinting matches new transcriptional responses to reference perturbation dictionaries. The probabilistic assignments support hypothesis generation about drug and regulatory effects, but observational matches alone do not prove causal mechanisms.",
+      "url": "https://www.nature.com/articles/s41587-026-03390-z",
+      "publication_date": "2026-11-10",
+      "date_added": "2026-11-30",
+      "source": "Nature Biotechnology",
+      "tags": [
+        "single cell",
+        "gene regulation",
+        "methods"
+      ],
+      "primary_category": "Software & Tools",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41587-026-03390-z",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.cell.2026.09.017&format=json&resultType=core",
+        "https://satijalab.org/seurat/articles/rna_fingerprinting"
+      ],
+      "doi": "10.1016/j.cell.2026.09.017",
+      "coverage_doi": "10.1038/s41587-026-03390-z",
+      "blog_date": "2026-11-10",
+      "paper_date": "2026-10-09",
+      "paper_url": "https://doi.org/10.1016/j.cell.2026.09.017",
+      "access": "Publisher highlight text, original author abstract and official Seurat tutorial; eligibility comes from November coverage, not tutorial compile date",
+      "id": "c1815f33-cc88-41e0-a4fe-25630a851a64"
+    }
+  ],
+  "source_coverage": [
+    {
+      "source": "bioRxiv",
+      "status": "partial",
+      "outcome": "26 additional priority abstracts reviewed and DOI histories freshly verified. All first postings are in November; simpleaf v2, spearfish v4 and LUCID v3 are the reviewed in-month versions. This pass is not exhaustive screening of the remaining inventory. No selected DOI has a journal link in the API; this is not proof that none has been peer reviewed elsewhere."
+    },
+    {
+      "source": "Nature Methods / Nature Biotechnology unresolved queue",
+      "status": "partial",
+      "outcome": "Six candidates revisited: two added, one excluded as introductory coverage, three remain unresolved. Both current coverage and underlying October paper date retained for RNA fingerprinting."
+    },
+    {
+      "source": "Genome Biology",
+      "status": "partial",
+      "outcome": "42 records enumerated through publisher-deposited online-date metadata. Three abstracts selected; further candidates remain in evidence inventory."
+    },
+    {
+      "source": "BMC Bioinformatics",
+      "status": "partial",
+      "outcome": "50 metadata records enumerated; two papers added. Direct pages remain challenged and some abstracts absent."
+    },
+    {
+      "source": "PLOS Computational Biology",
+      "status": "partial",
+      "outcome": "Issue URL returned 404; Crossref fallback enumerated 81 online-date records. Two verified papers added; inventory screening remains partial."
+    },
+    {
+      "source": "Bioinformatics",
+      "status": "partial",
+      "outcome": "Initial Crossref request returned 429; retry returned zero online-date matches. Given earlier OUP 403, this does not establish absence of November papers."
+    },
+    {
+      "source": "Other Nature journals",
+      "status": "partial",
+      "outcome": "Added TCRi and scBiopsy-seq from verified author abstracts. RETtrace2 has online-date metadata but no retrieved substantive abstract, so remains unresolved."
+    },
+    {
+      "source": "Ming Tang / Chatomics",
+      "status": "checked",
+      "outcome": "Retrieved posts index, original recent posts and 138-item RSS archive. Newest dated post is October 24, 2026; no November post in the retrieved archive. Source freshness cannot be independently guaranteed."
+    },
+    {
+      "source": "Planet Python",
+      "status": "partial",
+      "outcome": "Attempted archive returned 404; search still exposes only the late-November feed. November 1–24 remains unestablished."
+    },
+    {
+      "source": "Python Weekly",
+      "status": "partial",
+      "outcome": "Issue 770 retry returned 403; complete November issue contents remain unavailable."
+    },
+    {
+      "source": "Science",
+      "status": "partial",
+      "outcome": "Additional targeted searches did not recover an exhaustive monthly inventory; initial access limitation remains."
+    },
+    {
+      "source": "Seurat",
+      "status": "checked",
+      "outcome": "Official release history includes stable 6.0.0 on November 9 and 6.0.1 on November 30. Consolidated substantial sample-level/spatial capabilities and the coordinate fix in one entry; prior release boundary October 3."
+    }
+  ],
+  "previous_unresolved_resolutions": [
+    {
+      "doi": "10.1038/s41592-026-03297-2",
+      "title": "More is more: why cell number matters in microscopy",
+      "date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41592-026-03297-2",
+      "decision": "selected",
+      "reason": "Substantive publisher text recovered; primary evidence and dates checked. Added in follow-up."
+    },
+    {
+      "doi": "10.1038/s41592-026-03315-3",
+      "title": "Interpreting MS-based imaging analyses of lipids",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.1038/s41592-026-03315-3",
+      "decision": "unresolved",
+      "reason": "Publisher date recovered, but correspondence/reply substance remains unavailable after ordinary retrieval and search. Title alone is insufficient."
+    },
+    {
+      "doi": "10.1038/s41592-026-03269-6",
+      "title": "Biological foundation models",
+      "date": "2026-11-05",
+      "url": "https://doi.org/10.1038/s41592-026-03269-6",
+      "decision": "excluded",
+      "reason": "Publisher confirms a short introductory foundation-model explanation. Available content does not establish an actionable new method; not added as a research development."
+    },
+    {
+      "doi": "10.1038/s41592-026-03377-3",
+      "title": "Reply to: Interpreting MS-based imaging analyses of lipids",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.1038/s41592-026-03377-3",
+      "decision": "unresolved",
+      "reason": "Publisher date recovered, but correspondence/reply substance remains unavailable after ordinary retrieval and search. Title alone is insufficient."
+    },
+    {
+      "doi": "10.1038/s41587-026-03390-z",
+      "title": "Searching perturbation dictionaries with RNA fingerprints",
+      "date": "2026-11-10",
+      "url": "https://doi.org/10.1038/s41587-026-03390-z",
+      "decision": "selected",
+      "reason": "Substantive publisher text recovered; primary evidence and dates checked. Added in follow-up."
+    },
+    {
+      "doi": "10.1038/s41587-026-03388-7",
+      "title": "UK Biobank adds immune and brain health layers",
+      "date": "2026-11-10",
+      "url": "https://doi.org/10.1038/s41587-026-03388-7",
+      "decision": "unresolved",
+      "reason": "Official brain-health project announcement found, but data availability is expected from 2027. Immune-layer availability and the complete highlighted development remain unverified; not inserted as a November data release.",
+      "additional_evidence": "https://www.ukbiobank.ac.uk/news/scientists-aim-to-uncover-the-earliest-signs-of-dementia-and-parkinsons/"
+    }
+  ],
+  "unresolved_candidates": [
+    {
+      "doi": "10.1038/s41592-026-03315-3",
+      "title": "Interpreting MS-based imaging analyses of lipids",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.1038/s41592-026-03315-3",
+      "decision": "unresolved",
+      "reason": "Publisher date recovered, but correspondence/reply substance remains unavailable after ordinary retrieval and search. Title alone is insufficient."
+    },
+    {
+      "doi": "10.1038/s41592-026-03377-3",
+      "title": "Reply to: Interpreting MS-based imaging analyses of lipids",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.1038/s41592-026-03377-3",
+      "decision": "unresolved",
+      "reason": "Publisher date recovered, but correspondence/reply substance remains unavailable after ordinary retrieval and search. Title alone is insufficient."
+    },
+    {
+      "doi": "10.1038/s41587-026-03388-7",
+      "title": "UK Biobank adds immune and brain health layers",
+      "date": "2026-11-10",
+      "url": "https://doi.org/10.1038/s41587-026-03388-7",
+      "decision": "unresolved",
+      "reason": "Official brain-health project announcement found, but data availability is expected from 2027. Immune-layer availability and the complete highlighted development remain unverified; not inserted as a November data release.",
+      "additional_evidence": "https://www.ukbiobank.ac.uk/news/scientists-aim-to-uncover-the-earliest-signs-of-dementia-and-parkinsons/"
+    },
+    {
+      "doi": "10.1186/s13059-026-04340-3",
+      "title": "FLORA-seq enables ultra-high throughput full-length single-cell RNA profiling",
+      "publication_date": "2026-11-19",
+      "decision": "unresolved",
+      "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+    },
+    {
+      "doi": "10.1186/s13059-026-04351-0",
+      "title": "Joint-Cabernet enables scalable single-cell joint profiling of transcriptomes with DNA methylation and hydroxymethylation in the brain",
+      "publication_date": "2026-11-19",
+      "decision": "unresolved",
+      "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+    },
+    {
+      "doi": "10.1186/s13059-026-04331-4",
+      "title": "Short-read sequencing benchmarking with donor-specific assemblies",
+      "publication_date": "2026-11-10",
+      "decision": "unresolved",
+      "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+    },
+    {
+      "doi": "10.1186/s13059-026-04358-7",
+      "title": "Benchmarking of haplotype- and clone-specific detection callers of complex copy number alterations in single-cell DNA sequencing with HCDSIM and HCBench",
+      "publication_date": "2026-11-23",
+      "decision": "unresolved",
+      "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+    },
+    {
+      "doi": "10.1186/s13059-026-04357-8",
+      "title": "AURA decomposes spatial gene expression to reveal composition-dependent regulation",
+      "publication_date": "2026-11-24",
+      "decision": "unresolved",
+      "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+    },
+    {
+      "doi": "10.1186/s13059-026-04347-w",
+      "title": "scDCF: detecting disease-associated cells from scRNA-seq using GWAS findings and healthy reference panels",
+      "publication_date": "2026-11-19",
+      "decision": "unresolved",
+      "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+    },
+    {
+      "doi": "10.1186/s12859-026-06653-3",
+      "title": "SWANS: a highly configurable analysis pipeline for single-cell and single-nucleus RNA-sequencing data",
+      "publication_date": "2026-11-12",
+      "decision": "unresolved",
+      "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+    },
+    {
+      "doi": "10.1186/s12859-026-06756-x",
+      "title": "CADE: a reference-free workflow for coefficient-sensitivity analysis in bulk transcriptomic differential expression",
+      "publication_date": "2026-11-07",
+      "decision": "unresolved",
+      "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+    },
+    {
+      "title": "RETtrace2",
+      "doi": "10.1038/s41467-026-79104-5",
+      "reason": "Date metadata retrieved but no substantive abstract; not inserted."
+    }
+  ],
+  "biorxiv_reviewed": 26,
+  "biorxiv_remaining_priority_queue": 275,
+  "biorxiv_outside_initial_filter": 1272,
+  "deduplication": "Compared all 263 existing articles using URLs, DOI suffixes, normalized title similarity and named methods. No exact or substantive duplicate remained. Segmentation-label-error study is distinct from the previously added downstream niche-error study.",
+  "lessons": [
+    "The initial bioRxiv pass enumerated all pages but abstract-reviewed only 13 papers. Make review coverage explicit and work the priority queue; enumeration is not screening.",
+    "Fetch selected DOI histories before writing. A November-looking DOI can be posted in another month, while a revised November record can still have its first posting within November.",
+    "Use journal-level Crossref online-date inventories for additional blocked publishers, not only Nature Methods and Nature Biotechnology. Keep zero metadata matches distinct from evidence of no publications.",
+    "Include Seurat among relevant software release checks. The earlier additional watchlist emphasized Scanpy and missed this major R single-cell release.",
+    "Do not use a tutorial compilation timestamp to establish publication eligibility. RNA fingerprinting qualifies through dated November coverage of an October primary study.",
+    "Preserve data-availability restrictions: the UK Biobank brain-health announcement describes a future 2027 release, not newly available November data.",
+    "Some publisher responses are HTTP 200 JavaScript challenges. Check response content, and distinguish empty Europe PMC results from successful abstract verification."
+  ],
+  "evidence_file": "curation-2026-11-followup-evidence.json",
+  "software_watchlist": [
+    {
+      "source": "Seurat",
+      "status": "checked",
+      "outcome": "Official release history includes stable 6.0.0 on November 9 and 6.0.1 on November 30. Consolidated substantial sample-level/spatial capabilities and the coordinate fix in one entry; prior release boundary October 3."
+    }
+  ],
+  "backup": "/Users/mkaufman/BBSR_Projects/Misc/omics-radar/data/backups/omics_radar-before-2026-11-followup-20261201T033726Z.duckdb",
+  "before_count": 263,
+  "inserted_ids": [
+    "69f139dd-e915-40b9-ae0f-4bdb368d581c",
+    "586c57be-bb8d-4d9d-865d-b8c1c95f8499",
+    "da6621ca-845f-46ba-a59a-7cabac98190a",
+    "f34c3a8e-0a6b-4771-bf6b-9d45d7a2d94c",
+    "c63490b1-400b-420f-84eb-f5f8ed3af6d2",
+    "dbaec5aa-01ff-4f35-a937-3945c36efbc5",
+    "51bea2a3-0f65-4ba4-ac83-49d870ff7867",
+    "d0b6d55f-cdbc-4dbd-9eb1-81932d94c129",
+    "9bd775bc-dd38-4cfe-beeb-6f159f7c468a",
+    "cd491c50-a4d4-45b3-ac12-c78cec79de84",
+    "856fc2f3-34d0-4fc9-ab7f-0870debfdf5b",
+    "3175e5b8-b964-4ee8-9e23-63455f095e70",
+    "cd8edcfb-8bfd-4816-9609-066f3814e6e0",
+    "ed129772-ad43-4044-8d2e-a57bb8745e5a",
+    "3be6b911-7858-4e5e-a02b-a073ad1c9ffe",
+    "da7ecdd9-41d7-4ccf-a2b3-3b967e60a46e",
+    "d1a1c016-0daa-4fe8-8ea6-d06a0a61db98",
+    "003e8978-e301-4023-b1d4-aaaeca97551c",
+    "898e186f-ad74-4d34-9c73-d2220564173b",
+    "a010bfb9-c3d3-423e-a2a3-7d66a439d97a",
+    "12d91610-5238-426c-abb7-bdc48a8731fe",
+    "6211f130-58a4-49e9-befa-f767dc317a6c",
+    "a98fe33a-70db-4a09-9712-bd0ad9290a9f",
+    "51c4f0ef-6edb-4436-9e10-6cbf74ecb504",
+    "1a547ec4-750a-404d-9454-7b8ec505b153",
+    "9316ce03-1154-4e19-bea3-23eea7fcba94",
+    "c6a9c608-453d-43d3-8509-9ce3165ba168",
+    "052722f3-5663-4def-ab51-0587a3ce2a06",
+    "e7450c25-3f34-4fcd-880d-b45b089c9830",
+    "885f1711-2fd6-44af-8957-c51343cde513",
+    "69d3920f-8587-41c8-a4e3-a0827bd85b55",
+    "67ae19e9-e10b-4abd-ab1f-d526c94bdb3d",
+    "078d841a-8222-4974-9493-18a85a8747aa",
+    "b4426513-b067-45ae-8013-cb0fb686c047",
+    "99ed4f28-ab6b-41bb-9e63-cadeb66eb3ee",
+    "bce662db-c40c-4f38-9953-77844294527f",
+    "2a8d68ca-52f1-40d1-9976-211180b574b2",
+    "c1815f33-cc88-41e0-a4fe-25630a851a64"
+  ],
+  "added": 38,
+  "updated": 0,
+  "after_count": 301,
+  "verification": {
+    "new_entries_read_back": true,
+    "existing_articles_unchanged": true,
+    "published_report_tables_unchanged": true,
+    "docs_unchanged": true,
+    "backup_opened_and_count_verified": true
+  },
+  "source_counts": {
+    "bioRxiv": 26,
+    "Nature Methods": 1,
+    "Seurat official releases": 1,
+    "Genome Biology": 3,
+    "BMC Bioinformatics": 2,
+    "PLOS Computational Biology": 2,
+    "Nature genetics": 1,
+    "Nature chemical biology": 1,
+    "Nature Biotechnology": 1
+  }
+}

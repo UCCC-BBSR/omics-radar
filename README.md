@@ -52,6 +52,25 @@ Important date and coverage rules:
   database backups are in `data/backups/`. Publication dates and supporting
   evidence belong in these audits because the database has no publication-date field.
 
+## Newsletter sections
+
+New entries use these sections in editorial order:
+
+1. Cancer & Translational Research
+2. Single-Cell & Spatial Omics
+3. Statistics, Benchmarks & Study Design
+4. Sequencing & Molecular Technologies
+5. Software & Workflow Updates
+6. AI & Research Assistants
+7. Resources, Tutorials & Community
+
+Choose the main reader benefit and use tags for overlapping topics. AI-based
+scientific methods belong in their scientific section; general-purpose assistants
+have their own section. Security fixes belong with software updates and a security
+tag. Category guidance and tie-breakers live in [monthly-prompt.md](monthly-prompt.md).
+You can change a category in Manage entries or directly in Publish issue's Edit
+entry form. Older entries and published snapshots retain their historical categories.
+
 ## Research and discovery sources
 
 ### Core monthly coverage

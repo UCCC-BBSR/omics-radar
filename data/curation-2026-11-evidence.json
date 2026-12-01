@@ -1,0 +1,2355 @@
+{
+  "rna_inventory": [
+    {
+      "id": 64365,
+      "title": "Halo-seq improves RNA sequencing analysis of subcellular RNA localization",
+      "url": "https://www.rna-seqblog.com/halo-seq-improves-rna-sequencing-analysis-of-subcellular-rna-localization/",
+      "date": "2026-11-30T12:05:12",
+      "date_gmt": "2026-11-30T12:05:12",
+      "modified": "2026-11-30T12:05:12",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1038/s41597-026-08951-0"
+    },
+    {
+      "id": 64361,
+      "title": "Herbal synergy decoded: Single-cell analysis reveals how a classic Chinese medicine formula heals the infracted heart",
+      "url": "https://www.rna-seqblog.com/herbal-synergy-decoded-single-cell-analysis-reveals-how-a-classic-chinese-medicine-formula-heals-the-infracted-heart/",
+      "date": "2026-11-30T12:05:01",
+      "date_gmt": "2026-11-30T12:05:01",
+      "modified": "2026-11-30T12:05:52",
+      "decision": "excluded",
+      "reason": "Herbal intervention in a rat cardiac model; lower relevance to computational methods and cancer research.",
+      "doi": null
+    },
+    {
+      "id": 64350,
+      "title": "New velotest method improves accuracy of RNA velocity analysis in single-cell sequencing",
+      "url": "https://www.rna-seqblog.com/new-velotest-method-improves-accuracy-of-rna-velocity-analysis-in-single-cell-sequencing/",
+      "date": "2026-11-23T12:59:55",
+      "date_gmt": "2026-11-23T12:59:55",
+      "modified": "2026-11-23T12:59:55",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1038/s41467-026-78669-5"
+    },
+    {
+      "id": 64347,
+      "title": "Single-cell profiling can identify which ovarian cancer tumors are predisposed to chemotherapy resistance",
+      "url": "https://www.rna-seqblog.com/single-cell-profiling-can-identify-which-ovarian-cancer-tumors-are-predisposed-to-chemotherapy-resistance/",
+      "date": "2026-11-23T12:59:45",
+      "date_gmt": "2026-11-23T12:59:45",
+      "modified": "2026-11-30T12:05:15",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1158/2159-8290.CD-26-0180"
+    },
+    {
+      "id": 64337,
+      "title": "New RNA sequencing method improves detection of alternative splicing with bioorthogonal barcoding",
+      "url": "https://www.rna-seqblog.com/new-rna-sequencing-method-improves-detection-of-alternative-splicing-with-bioorthogonal-barcoding/",
+      "date": "2026-11-20T12:16:13",
+      "date_gmt": "2026-11-20T12:16:13",
+      "modified": "2026-11-30T12:05:20",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.64898/2026.09.22.753383"
+    },
+    {
+      "id": 64333,
+      "title": "Long-read RNA sequencing improves diagnosis of rare genetic disorders",
+      "url": "https://www.rna-seqblog.com/long-read-rna-sequencing-improves-diagnosis-of-rare-genetic-disorders/",
+      "date": "2026-11-20T12:16:06",
+      "date_gmt": "2026-11-20T12:16:06",
+      "modified": "2026-11-23T12:59:58",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1186/s13073-026-01830-8"
+    },
+    {
+      "id": 64324,
+      "title": "Single-nucleus RNA sequencing identifies HIV-infected cells in the human brain",
+      "url": "https://www.rna-seqblog.com/single-nucleus-rna-sequencing-identifies-hiv-infected-cells-in-the-human-brain/",
+      "date": "2026-11-19T12:04:44",
+      "date_gmt": "2026-11-19T12:04:44",
+      "modified": "2026-11-23T13:00:05",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1186/s12985-026-03285-0"
+    },
+    {
+      "id": 64319,
+      "title": "Postdoc Position Available – analysis of high-dimensional single-cell and spatial datasets",
+      "url": "https://www.rna-seqblog.com/postdoc-position-available-analysis-of-high-dimensional-single-cell-and-spatial-datasets/",
+      "date": "2026-11-19T12:04:36",
+      "date_gmt": "2026-11-19T12:04:36",
+      "modified": "2026-11-20T12:16:25",
+      "decision": "excluded",
+      "reason": "Job advertisement.",
+      "doi": null
+    },
+    {
+      "id": 64304,
+      "title": "Alzheimer’s disease protein atlas reveals hidden cell-type biology",
+      "url": "https://www.rna-seqblog.com/alzheimers-disease-protein-atlas-reveals-hidden-cell-type-biology/",
+      "date": "2026-11-18T12:10:12",
+      "date_gmt": "2026-11-18T12:10:12",
+      "modified": "2026-11-20T12:16:27",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1016/j.neuron.2026.10.019"
+    },
+    {
+      "id": 64309,
+      "title": "Reference genome choice can influence RNA sequencing results in breast cancer research",
+      "url": "https://www.rna-seqblog.com/reference-genome-choice-can-influence-rna-sequencing-results-in-breast-cancer-research/",
+      "date": "2026-11-18T12:10:05",
+      "date_gmt": "2026-11-18T12:10:05",
+      "modified": "2026-11-19T12:04:53",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.3390/ijms27219398"
+    },
+    {
+      "id": 64287,
+      "title": "Dynamo – predictive modeling of single-cell transcriptomic dynamics",
+      "url": "https://www.rna-seqblog.com/dynamo-predictive-modeling-of-single-cell-transcriptomic-dynamics/",
+      "date": "2026-11-17T12:07:39",
+      "date_gmt": "2026-11-17T12:07:39",
+      "modified": "2026-11-19T12:04:58",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1038/s41596-026-01458-3"
+    },
+    {
+      "id": 64283,
+      "title": "scClustBench – label-free multi-metric pipeline for reproducible clustering of single-cell RNA-seq cell types",
+      "url": "https://www.rna-seqblog.com/scclustbench-label-free-multi-metric-pipeline-for-reproducible-clustering-of-single-cell-rna-seq-cell-types/",
+      "date": "2026-11-17T12:07:31",
+      "date_gmt": "2026-11-17T12:07:31",
+      "modified": "2026-11-18T12:10:21",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.26508/lsa.202603861"
+    },
+    {
+      "id": 64272,
+      "title": "Can genome editing be safer and more effective?",
+      "url": "https://www.rna-seqblog.com/can-genome-editing-be-safer-and-more-effective/",
+      "date": "2026-11-16T12:14:53",
+      "date_gmt": "2026-11-16T12:14:53",
+      "modified": "2026-11-18T12:10:27",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1038/s41592-026-03319-z"
+    },
+    {
+      "id": 64276,
+      "title": "New AI-powered RNA sequencing tool improves LINE-1 transcript quantification",
+      "url": "https://www.rna-seqblog.com/new-ai-powered-rna-sequencing-tool-improves-line-1-transcript-quantification/",
+      "date": "2026-11-16T12:14:39",
+      "date_gmt": "2026-11-16T12:14:39",
+      "modified": "2026-11-17T12:08:00",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.3390/ijms27219762"
+    },
+    {
+      "id": 64262,
+      "title": "PANGEA – an integrated cell atlas across diverse biological contexts enables systematic profiling of multicellular responses in human diseases",
+      "url": "https://www.rna-seqblog.com/pangea-an-integrated-cell-atlas-across-diverse-biological-contexts-enables-systematic-profiling-of-multicellular-responses-in-human-diseases/",
+      "date": "2026-11-13T12:20:11",
+      "date_gmt": "2026-11-13T12:20:11",
+      "modified": "2026-11-17T12:08:05",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1038/s41592-026-03295-4"
+    },
+    {
+      "id": 64258,
+      "title": "UMIche – a UMI-centric analysis platform for enhancing molecular quantification accuracy in bulk and single-cell sequencing",
+      "url": "https://www.rna-seqblog.com/umiche-a-umi-centric-analysis-platform-for-enhancing-molecular-quantification-accuracy-in-bulk-and-single-cell-sequencing/",
+      "date": "2026-11-13T12:20:01",
+      "date_gmt": "2026-11-13T12:20:01",
+      "modified": "2026-11-16T12:15:03",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1038/s41467-026-79336-5"
+    },
+    {
+      "id": 64251,
+      "title": "New AI tool uses RNA sequencing to uncover gene interactions in Alzheimer’s disease",
+      "url": "https://www.rna-seqblog.com/new-ai-tool-uses-rna-sequencing-to-uncover-gene-interactions-in-alzheimers-disease/",
+      "date": "2026-11-12T12:00:52",
+      "date_gmt": "2026-11-12T12:00:52",
+      "modified": "2026-11-16T12:15:07",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1093/bib/bbag601"
+    },
+    {
+      "id": 64246,
+      "title": "New RNA sequencing tool reveals how stem cells develop into heart cells",
+      "url": "https://www.rna-seqblog.com/new-rna-sequencing-tool-reveals-how-stem-cells-develop-into-heart-cells/",
+      "date": "2026-11-12T12:00:44",
+      "date_gmt": "2026-11-12T12:00:44",
+      "modified": "2026-11-13T12:20:14",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1093/nargab/lqag130"
+    },
+    {
+      "id": 64236,
+      "title": "Estimating the completeness of large-scale single-cell sequencing projects",
+      "url": "https://www.rna-seqblog.com/estimating-the-completeness-of-large-scale-single-cell-sequencing-projects/",
+      "date": "2026-11-11T12:04:39",
+      "date_gmt": "2026-11-11T12:04:39",
+      "modified": "2026-11-13T12:20:21",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1038/s41467-026-78221-5"
+    },
+    {
+      "id": 64232,
+      "title": "New RNA sequencing tool improves transcriptome reconstruction using machine learning",
+      "url": "https://www.rna-seqblog.com/new-rna-sequencing-tool-improves-transcriptome-reconstruction-using-machine-learning/",
+      "date": "2026-11-11T12:04:29",
+      "date_gmt": "2026-11-11T12:04:29",
+      "modified": "2026-11-12T12:00:55",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1038/s41467-026-78013-x"
+    },
+    {
+      "id": 64213,
+      "title": "DeMixNB: deconvolution of sparse-count RNA sequencing data for tumor cells",
+      "url": "https://www.rna-seqblog.com/demixnb-deconvolution-of-sparse-count-rna-sequencing-data-for-tumor-cells-using-embedded-negative-binomial-distributions/",
+      "date": "2026-11-10T12:00:54",
+      "date_gmt": "2026-11-10T12:00:54",
+      "modified": "2026-11-12T12:01:00",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1186/s13059-026-04234-4"
+    },
+    {
+      "id": 64217,
+      "title": "New RNA sequencing method improves tRNA analysis using deep learning",
+      "url": "https://www.rna-seqblog.com/new-rna-sequencing-method-improves-trna-analysis-using-deep-learning/",
+      "date": "2026-11-10T12:00:43",
+      "date_gmt": "2026-11-10T12:00:43",
+      "modified": "2026-11-11T12:04:43",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1038/s41467-026-78563-0"
+    },
+    {
+      "id": 64210,
+      "title": "mobileRNA – an integrative, automated tool for accurate identification of mobile RNA molecules based on multiple genome mapping",
+      "url": "https://www.rna-seqblog.com/mobilerna-an-integrative-automated-tool-for-accurate-identification-of-mobile-rna-molecules-based-on-multiple-genome-mapping-2/",
+      "date": "2026-11-09T12:20:49",
+      "date_gmt": "2026-11-09T12:20:49",
+      "modified": "2026-11-11T12:04:48",
+      "decision": "excluded",
+      "reason": "Plant mobile-RNA application; lower priority than verified analysis-method developments.",
+      "doi": null
+    },
+    {
+      "id": 64188,
+      "title": "The Festival of Genomics & Biodata",
+      "url": "https://www.rna-seqblog.com/the-festival-of-genomics-biodata-2/",
+      "date": "2026-11-09T12:12:41",
+      "date_gmt": "2026-11-09T12:12:41",
+      "modified": "2026-11-10T12:00:57",
+      "decision": "excluded",
+      "reason": "Event promotion.",
+      "doi": null
+    },
+    {
+      "id": 64180,
+      "title": "Researchers create first whole-body single-cell atlas of an adult vertebrate",
+      "url": "https://www.rna-seqblog.com/researchers-create-first-whole-body-single-cell-atlas-of-an-adult-vertebrate/",
+      "date": "2026-11-02T12:12:09",
+      "date_gmt": "2026-11-02T12:12:09",
+      "modified": "2026-11-10T12:01:02",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1126/science.aeg1125"
+    },
+    {
+      "id": 64175,
+      "title": "RNA sequencing reveals functional gene similarities across species",
+      "url": "https://www.rna-seqblog.com/rna-sequencing-reveals-functional-gene-similarities-across-species/",
+      "date": "2026-11-02T12:12:00",
+      "date_gmt": "2026-11-02T12:12:00",
+      "modified": "2026-11-09T12:13:00",
+      "decision": "selected",
+      "reason": "Verified blog coverage; linked primary evidence recorded in entry.",
+      "doi": "10.1016/j.crmeth.2026.101643"
+    }
+  ],
+  "nature_inventories": {
+    "Nature Methods": {
+      "reported_total": 43,
+      "retrieved": 43,
+      "dates": [
+        "2026-11-02",
+        "2026-11-30"
+      ],
+      "inventory": [
+        {
+          "doi": "10.1038/s41592-026-03291-8",
+          "title": "Tracing the genetic roots of cellular identity in tumors",
+          "date": "2026-11-16",
+          "url": "https://doi.org/10.1038/s41592-026-03291-8",
+          "decision": "already covered",
+          "reason": "Research briefing overlaps selected Echidna."
+        },
+        {
+          "doi": "10.1038/s41592-026-03387-1",
+          "title": "Mechanism-grounded RNA velocity: from kinetic models to deep learning and foundation models",
+          "date": "2026-11-27",
+          "url": "https://doi.org/10.1038/s41592-026-03387-1",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03382-6",
+          "title": "Mitigating preferred orientation in cryo-EM with ultrasonic excitation during vitrification",
+          "date": "2026-11-26",
+          "url": "https://doi.org/10.1038/s41592-026-03382-6",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41592-026-03320-6",
+          "title": "Advancing multimodal tools to decode organoid complexity",
+          "date": "2026-11-11",
+          "url": "https://doi.org/10.1038/s41592-026-03320-6",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03317-1",
+          "title": "Large-scale quantitative assessment of tissue preparation and staining conditions for robust multiplexed imaging of FFPE tissue samples",
+          "date": "2026-11-26",
+          "url": "https://doi.org/10.1038/s41592-026-03317-1",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03263-y",
+          "title": "A zero-shot spillover denoiser for highly multiplexed images",
+          "date": "2026-11-18",
+          "url": "https://doi.org/10.1038/s41592-026-03263-y",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03279-4",
+          "title": "Echidna: a Bayesian framework for integrative inference of copy number alterations impacting phenotypic plasticity",
+          "date": "2026-11-16",
+          "url": "https://doi.org/10.1038/s41592-026-03279-4",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03297-2",
+          "title": "More is more: why cell number matters in microscopy",
+          "date": "2026-11-04",
+          "url": "https://doi.org/10.1038/s41592-026-03297-2",
+          "decision": "unresolved",
+          "reason": "Cell-number guidance in microscopy: substantive text not retrieved.",
+          "followup_decision": "selected",
+          "followup_reason": "Substantive publisher text recovered; primary evidence and dates checked. Added in follow-up."
+        },
+        {
+          "doi": "10.1038/s41592-026-03315-3",
+          "title": "Interpreting MS-based imaging analyses of lipids",
+          "date": "2026-11-30",
+          "url": "https://doi.org/10.1038/s41592-026-03315-3",
+          "decision": "unresolved",
+          "reason": "Lipid imaging interpretation correspondence: substantive text not retrieved.",
+          "followup_decision": "unresolved",
+          "followup_reason": "Publisher date recovered, but correspondence/reply substance remains unavailable after ordinary retrieval and search. Title alone is insufficient."
+        },
+        {
+          "doi": "10.1038/s41592-026-03327-z",
+          "title": "A two-platform blueprint for modeling human brain development",
+          "date": "2026-11-20",
+          "url": "https://doi.org/10.1038/s41592-026-03327-z",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41592-026-03250-3",
+          "title": "RobPicker: a meta-learning framework for robust identification of macromolecules in cryo-electron tomograms",
+          "date": "2026-11-04",
+          "url": "https://doi.org/10.1038/s41592-026-03250-3",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41592-026-03338-w",
+          "title": "Making AI approachable, one byte at a time",
+          "date": "2026-11-05",
+          "url": "https://doi.org/10.1038/s41592-026-03338-w",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41592-026-03310-8",
+          "title": "Space-map: 3D single-cell atlas reconstruction from serial sections",
+          "date": "2026-11-19",
+          "url": "https://doi.org/10.1038/s41592-026-03310-8",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03288-3",
+          "title": "Unlocking spatial diversity of circular RNAs with abcFISH",
+          "date": "2026-11-05",
+          "url": "https://doi.org/10.1038/s41592-026-03288-3",
+          "decision": "already covered",
+          "reason": "Research briefing overlaps selected abcFISH."
+        },
+        {
+          "doi": "10.1038/s41592-026-03269-6",
+          "title": "Biological foundation models",
+          "date": "2026-11-05",
+          "url": "https://doi.org/10.1038/s41592-026-03269-6",
+          "decision": "unresolved",
+          "reason": "Biological foundation models: no substantive abstract retrieved; need full educational text to assess novelty.",
+          "followup_decision": "excluded",
+          "followup_reason": "Publisher confirms a short introductory foundation-model explanation. Available content does not establish an actionable new method; not added as a research development."
+        },
+        {
+          "doi": "10.1038/s41592-026-03253-0",
+          "title": "Nondisruptive 3D profiling of combinations of epigenetic marks in single cells",
+          "date": "2026-11-05",
+          "url": "https://doi.org/10.1038/s41592-026-03253-0",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03377-3",
+          "title": "Reply to: Interpreting MS-based imaging analyses of lipids",
+          "date": "2026-11-30",
+          "url": "https://doi.org/10.1038/s41592-026-03377-3",
+          "decision": "unresolved",
+          "reason": "Reply on lipid imaging: substantive text not retrieved.",
+          "followup_decision": "unresolved",
+          "followup_reason": "Publisher date recovered, but correspondence/reply substance remains unavailable after ordinary retrieval and search. Title alone is insufficient."
+        },
+        {
+          "doi": "10.1038/s41592-026-03301-9",
+          "title": "Limitations of de novo peptide sequencing in resolving sequence ambiguity",
+          "date": "2026-11-03",
+          "url": "https://doi.org/10.1038/s41592-026-03301-9",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03296-3",
+          "title": "In situ profiling of plasma cell clonality with image-based single-cell transcriptomics",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41592-026-03296-3",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03280-x",
+          "title": "Reconstructing a predatory bird’s aerial pursuit behavior in the wild",
+          "date": "2026-11-03",
+          "url": "https://doi.org/10.1038/s41592-026-03280-x",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41592-026-03306-4",
+          "title": "An expanded enzymatic toolkit for recording RNA interaction and localization history",
+          "date": "2026-11-30",
+          "url": "https://doi.org/10.1038/s41592-026-03306-4",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03282-9",
+          "title": "Integration and annotation of spatial multi-omic data with DIRAC",
+          "date": "2026-11-05",
+          "url": "https://doi.org/10.1038/s41592-026-03282-9",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03406-1",
+          "title": "Tracking individual birds by their song",
+          "date": "2026-11-23",
+          "url": "https://doi.org/10.1038/s41592-026-03406-1",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41592-026-03302-8",
+          "title": "ISOMPRA enables the disambiguation of transcriptional and post-transcriptional effects of genetic variants",
+          "date": "2026-11-24",
+          "url": "https://doi.org/10.1038/s41592-026-03302-8",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03277-6",
+          "title": "Selective profiling of translationally active tRNAs and their dynamics under stress",
+          "date": "2026-11-02",
+          "url": "https://doi.org/10.1038/s41592-026-03277-6",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03307-3",
+          "title": "Expanding the enzymatic toolkit for recording RNA fate",
+          "date": "2026-11-30",
+          "url": "https://doi.org/10.1038/s41592-026-03307-3",
+          "decision": "already covered",
+          "reason": "Research briefing overlaps selected TRACE RNA recording."
+        },
+        {
+          "doi": "10.1038/s41592-026-03299-0",
+          "title": "abcFISH enables multiplexed, single-molecule visualization of circular RNA spatial heterogeneity",
+          "date": "2026-11-05",
+          "url": "https://doi.org/10.1038/s41592-026-03299-0",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03295-4",
+          "title": "PANGEA: an integrated cell atlas across diverse biological contexts enables systematic profiling of multicellular responses in human diseases",
+          "date": "2026-11-12",
+          "url": "https://doi.org/10.1038/s41592-026-03295-4",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03303-7",
+          "title": "Automated identification of individual birds by song enables multi-year recapture from passive acoustic monitoring data",
+          "date": "2026-11-05",
+          "url": "https://doi.org/10.1038/s41592-026-03303-7",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41592-026-03309-1",
+          "title": "Space-map is a tool that integrates tissue slices into detailed 3D cell maps",
+          "date": "2026-11-19",
+          "url": "https://doi.org/10.1038/s41592-026-03309-1",
+          "decision": "already covered",
+          "reason": "Research briefing overlaps selected Space-map."
+        },
+        {
+          "doi": "10.1038/s41592-026-03314-4",
+          "title": "4D ultrasound cerebral angiography reveals the hemodynamics of the circle of Willis in primates",
+          "date": "2026-11-19",
+          "url": "https://doi.org/10.1038/s41592-026-03314-4",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41592-026-03345-x",
+          "title": "Scalable electron tomography for connectomics",
+          "date": "2026-11-19",
+          "url": "https://doi.org/10.1038/s41592-026-03345-x",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41592-026-03287-4",
+          "title": "Computational methods for cell–cell communication via single cells",
+          "date": "2026-11-20",
+          "url": "https://doi.org/10.1038/s41592-026-03287-4",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03416-z",
+          "title": "Author Correction: GHT-SELEX demonstrates unexpectedly high intrinsic sequence specificity and complex DNA binding of many human transcription factors",
+          "date": "2026-11-24",
+          "url": "https://doi.org/10.1038/s41592-026-03416-z",
+          "decision": "excluded",
+          "reason": "Correction notice; no material change to an existing selected finding established."
+        },
+        {
+          "doi": "10.1038/s41592-026-03335-z",
+          "title": "Looking back on the adolescence of GFP research",
+          "date": "2026-11-09",
+          "url": "https://doi.org/10.1038/s41592-026-03335-z",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41592-026-03298-1",
+          "title": "DIRAC makes complex spatial multi-omic data simpler to analyze",
+          "date": "2026-11-05",
+          "url": "https://doi.org/10.1038/s41592-026-03298-1",
+          "decision": "already covered",
+          "reason": "Research briefing overlaps selected DIRAC."
+        },
+        {
+          "doi": "10.1038/s41592-026-03321-5",
+          "title": "Characterizing the solution space of migration histories of metastatic cancers with MACH2",
+          "date": "2026-11-19",
+          "url": "https://doi.org/10.1038/s41592-026-03321-5",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03304-6",
+          "title": "Transforming molecular evolutionary analyses with protein foundation models",
+          "date": "2026-11-18",
+          "url": "https://doi.org/10.1038/s41592-026-03304-6",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03281-w",
+          "title": "Head-mounted camera for reconstructing outdoor behavior in freely flying birds",
+          "date": "2026-11-03",
+          "url": "https://doi.org/10.1038/s41592-026-03281-w",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41592-026-03323-3",
+          "title": "High school science ambitions",
+          "date": "2026-11-09",
+          "url": "https://doi.org/10.1038/s41592-026-03323-3",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41592-026-03319-z",
+          "title": "Joint single-cell capture of Cas9 edits and transcriptomes reveals on- and off-target effects on gene expression",
+          "date": "2026-11-16",
+          "url": "https://doi.org/10.1038/s41592-026-03319-z",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41592-026-03336-y",
+          "title": "Author Correction: Microbial community resemblance methods\n            differ in their ability to detect biologically relevant patterns",
+          "date": "2026-11-06",
+          "url": "https://doi.org/10.1038/s41592-026-03336-y",
+          "decision": "excluded",
+          "reason": "Correction notice; no material change to an existing selected finding established."
+        },
+        {
+          "doi": "10.1038/s41592-026-03308-2",
+          "title": "Deciphering the gene-centric spatial dynamics across tissue and time with GeneSPOT",
+          "date": "2026-11-09",
+          "url": "https://doi.org/10.1038/s41592-026-03308-2",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        }
+      ],
+      "query": "https://api.crossref.org/journals/1548-7091/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000"
+    },
+    "Nature Biotechnology": {
+      "reported_total": 32,
+      "retrieved": 32,
+      "dates": [
+        "2026-11-03",
+        "2026-11-24"
+      ],
+      "inventory": [
+        {
+          "doi": "10.1038/s41587-026-03391-y",
+          "title": "Dual-layer engineering of herbicide resistance in crops",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03391-y",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03364-1",
+          "title": "Cellular agriculture for sustainable and programmable foods",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03364-1",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03389-6",
+          "title": "De novo design of proteases",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03389-6",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03378-9",
+          "title": "A comprehensive analysis of CBER experience with AAV gene therapy IND submissions",
+          "date": "2026-11-12",
+          "url": "https://doi.org/10.1038/s41587-026-03378-9",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03379-8",
+          "title": "A unified and practical taxonomy for false discovery rate control in omics research",
+          "date": "2026-11-13",
+          "url": "https://doi.org/10.1038/s41587-026-03379-8",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41587-026-03393-w",
+          "title": "Silence snapped up for $1.3 billion",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03393-w",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03362-3",
+          "title": "Programmable functional RNA design with a virtual scientist",
+          "date": "2026-11-19",
+          "url": "https://doi.org/10.1038/s41587-026-03362-3",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41587-026-03377-w",
+          "title": "Editor’s Pick: Wild Bioscience",
+          "date": "2026-11-03",
+          "url": "https://doi.org/10.1038/s41587-026-03377-w",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03366-z",
+          "title": "Scientific team structures behind FDA-approved drugs",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03366-z",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03368-x",
+          "title": "The world’s two loves",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03368-x",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03351-6",
+          "title": "Modular mRNA-encoded helper proteins enhance DNA delivery",
+          "date": "2026-11-24",
+          "url": "https://doi.org/10.1038/s41587-026-03351-6",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41587-026-03277-z",
+          "title": "Low-methane rice is near — the world should deploy it",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03277-z",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03284-0",
+          "title": "A unified framework for scalable differential testing for spatial omics",
+          "date": "2026-11-23",
+          "url": "https://doi.org/10.1038/s41587-026-03284-0",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41587-026-03371-2",
+          "title": "How biotechnology can mitigate climate change by curbing the global land squeeze",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03371-2",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03372-1",
+          "title": "The seeds of resilience",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03372-1",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03390-z",
+          "title": "Searching perturbation dictionaries with RNA fingerprints",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03390-z",
+          "decision": "unresolved",
+          "reason": "Perturbation-dictionary highlight: underlying study and distinct contribution still need verification.",
+          "followup_decision": "selected",
+          "followup_reason": "Substantive publisher text recovered; primary evidence and dates checked. Added in follow-up."
+        },
+        {
+          "doi": "10.1038/s41587-026-03388-7",
+          "title": "UK Biobank adds immune and brain health layers",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03388-7",
+          "decision": "unresolved",
+          "reason": "UK Biobank update: underlying official dataset announcement and availability not verified.",
+          "followup_decision": "unresolved",
+          "followup_reason": "Official brain-health project announcement found, but data availability is expected from 2027. Immune-layer availability and the complete highlighted development remain unverified; not inserted as a November data release."
+        },
+        {
+          "doi": "10.1038/s41587-026-03382-z",
+          "title": "Are AI tech giants hijacking drug discovery?",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03382-z",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03339-2",
+          "title": "Cas12a-based combinatorial knockout screens define the genetic architecture of the DNA damage response",
+          "date": "2026-11-06",
+          "url": "https://doi.org/10.1038/s41587-026-03339-2",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41587-026-03384-x",
+          "title": "Biotech news from around the world",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03384-x",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03394-9",
+          "title": "Biotechnologies for climate resilience",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03394-9",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03397-6",
+          "title": "China plans ban on biotech exports",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03397-6",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03376-x",
+          "title": "People",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03376-x",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03357-0",
+          "title": "Three questions with climate biotech startup founders",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03357-0",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03373-0",
+          "title": "Deployability of biotechnologies for environmentally resilient agriculture",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03373-0",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03325-8",
+          "title": "Microbes should make what petroleum can’t",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03325-8",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03344-5",
+          "title": "A CD7-targeted AAV variant enables efficient T and NK cell engineering in vivo",
+          "date": "2026-11-16",
+          "url": "https://doi.org/10.1038/s41587-026-03344-5",
+          "decision": "selected",
+          "reason": "Primary study or substantive resource verified; blog coverage used where also discovered there."
+        },
+        {
+          "doi": "10.1038/s41587-026-03405-9",
+          "title": "Author Correction: The global patent landscape of bispecific antibodies: technological innovations and therapeutic applications",
+          "date": "2026-11-17",
+          "url": "https://doi.org/10.1038/s41587-026-03405-9",
+          "decision": "excluded",
+          "reason": "Correction notice; no material change to an existing selected finding established."
+        },
+        {
+          "doi": "10.1038/s41587-026-03336-5",
+          "title": "The next frontier in nitrogen fixation",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03336-5",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03370-3",
+          "title": "Climate biotechnology",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03370-3",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03326-7",
+          "title": "Lasting genetic control of mosquito-borne diseases is within reach",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03326-7",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        },
+        {
+          "doi": "10.1038/s41587-026-03383-y",
+          "title": "A new era for Parkinson’s: this time with better stem cells",
+          "date": "2026-11-10",
+          "url": "https://doi.org/10.1038/s41587-026-03383-y",
+          "decision": "excluded",
+          "reason": "Title screen: outside the prioritized computational/single-cell/cancer scope, or general editorial/news rather than an actionable method. Not a full-text review."
+        }
+      ],
+      "query": "https://api.crossref.org/journals/1087-0156/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000"
+    }
+  },
+  "selected_evidence": [
+    {
+      "title": "Halo-seq protocol improves compartment-specific RNA profiling",
+      "url": "https://www.rna-seqblog.com/halo-seq-improves-rna-sequencing-analysis-of-subcellular-rna-localization/",
+      "publication_date": "2026-11-30",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/halo-seq-improves-rna-sequencing-analysis-of-subcellular-rna-localization/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1038/s41597-026-08951-0",
+        "https://api.crossref.org/works/10.1038/s41597-026-08951-0"
+      ],
+      "doi": "10.1038/s41597-026-08951-0",
+      "blog_date": "2026-11-30",
+      "paper_date": "2026-11-27",
+      "paper_url": "https://doi.org/10.1038/s41597-026-08951-0",
+      "discovery_url": "https://www.rna-seqblog.com/halo-seq-improves-rna-sequencing-analysis-of-subcellular-rna-localization/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64365
+    },
+    {
+      "title": "velotest checks whether RNA-velocity plots preserve inferred dynamics",
+      "url": "https://www.rna-seqblog.com/new-velotest-method-improves-accuracy-of-rna-velocity-analysis-in-single-cell-sequencing/",
+      "publication_date": "2026-11-23",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/new-velotest-method-improves-accuracy-of-rna-velocity-analysis-in-single-cell-sequencing/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1038/s41467-026-78669-5",
+        "https://api.crossref.org/works/10.1038/s41467-026-78669-5"
+      ],
+      "doi": "10.1038/s41467-026-78669-5",
+      "blog_date": "2026-11-23",
+      "paper_date": "2026-11-20",
+      "paper_url": "https://doi.org/10.1038/s41467-026-78669-5",
+      "discovery_url": "https://www.rna-seqblog.com/new-velotest-method-improves-accuracy-of-rna-velocity-analysis-in-single-cell-sequencing/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64350
+    },
+    {
+      "title": "Single-nucleus profiling links epigenetic priming to ovarian cancer resistance",
+      "url": "https://www.rna-seqblog.com/single-cell-profiling-can-identify-which-ovarian-cancer-tumors-are-predisposed-to-chemotherapy-resistance/",
+      "publication_date": "2026-11-23",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/single-cell-profiling-can-identify-which-ovarian-cancer-tumors-are-predisposed-to-chemotherapy-resistance/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1158/2159-8290.CD-26-0180",
+        "https://api.crossref.org/works/10.1158/2159-8290.CD-26-0180"
+      ],
+      "doi": "10.1158/2159-8290.CD-26-0180",
+      "blog_date": "2026-11-23",
+      "paper_date": "2026-10-19",
+      "paper_url": "https://doi.org/10.1158/2159-8290.CD-26-0180",
+      "discovery_url": "https://www.rna-seqblog.com/single-cell-profiling-can-identify-which-ovarian-cancer-tumors-are-predisposed-to-chemotherapy-resistance/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64347
+    },
+    {
+      "title": "BOB-seq preprint explores internal RNA barcoding for pooled sequencing",
+      "url": "https://www.rna-seqblog.com/new-rna-sequencing-method-improves-detection-of-alternative-splicing-with-bioorthogonal-barcoding/",
+      "publication_date": "2026-11-20",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/new-rna-sequencing-method-improves-detection-of-alternative-splicing-with-bioorthogonal-barcoding/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.64898/2026.09.22.753383",
+        "https://api.crossref.org/works/10.64898/2026.09.22.753383"
+      ],
+      "doi": "10.64898/2026.09.22.753383",
+      "blog_date": "2026-11-20",
+      "paper_date": "2026-09-28",
+      "paper_url": "https://doi.org/10.64898/2026.09.22.753383",
+      "discovery_url": "https://www.rna-seqblog.com/new-rna-sequencing-method-improves-detection-of-alternative-splicing-with-bioorthogonal-barcoding/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64337
+    },
+    {
+      "title": "Long-read RNA-seq expands rare-disease transcript interpretation",
+      "url": "https://www.rna-seqblog.com/long-read-rna-sequencing-improves-diagnosis-of-rare-genetic-disorders/",
+      "publication_date": "2026-11-20",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/long-read-rna-sequencing-improves-diagnosis-of-rare-genetic-disorders/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1186/s13073-026-01830-8",
+        "https://api.crossref.org/works/10.1186/s13073-026-01830-8"
+      ],
+      "doi": "10.1186/s13073-026-01830-8",
+      "blog_date": "2026-11-20",
+      "paper_date": "2026-11-16",
+      "paper_url": "https://doi.org/10.1186/s13073-026-01830-8",
+      "discovery_url": "https://www.rna-seqblog.com/long-read-rna-sequencing-improves-diagnosis-of-rare-genetic-disorders/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64333
+    },
+    {
+      "title": "Subject-specific viral references improve rare infected-cell detection",
+      "url": "https://www.rna-seqblog.com/single-nucleus-rna-sequencing-identifies-hiv-infected-cells-in-the-human-brain/",
+      "publication_date": "2026-11-19",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/single-nucleus-rna-sequencing-identifies-hiv-infected-cells-in-the-human-brain/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1186/s12985-026-03285-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186/s12985-026-03285-0&format=json&resultType=core"
+      ],
+      "doi": "10.1186/s12985-026-03285-0",
+      "blog_date": "2026-11-19",
+      "paper_date": "2026-08-25",
+      "paper_url": "https://doi.org/10.1186/s12985-026-03285-0",
+      "discovery_url": "https://www.rna-seqblog.com/single-nucleus-rna-sequencing-identifies-hiv-infected-cells-in-the-human-brain/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64324
+    },
+    {
+      "title": "Cell-type proteomics reveals limits of RNA as a protein proxy",
+      "url": "https://www.rna-seqblog.com/alzheimers-disease-protein-atlas-reveals-hidden-cell-type-biology/",
+      "publication_date": "2026-11-18",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/alzheimers-disease-protein-atlas-reveals-hidden-cell-type-biology/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1016/j.neuron.2026.10.019",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016/j.neuron.2026.10.019&format=json&resultType=core"
+      ],
+      "doi": "10.1016/j.neuron.2026.10.019",
+      "blog_date": "2026-11-18",
+      "paper_date": "2026-11-17",
+      "paper_url": "https://doi.org/10.1016/j.neuron.2026.10.019",
+      "discovery_url": "https://www.rna-seqblog.com/alzheimers-disease-protein-atlas-reveals-hidden-cell-type-biology/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64304
+    },
+    {
+      "title": "Reference genome choice can change breast RNA-seq conclusions",
+      "url": "https://www.rna-seqblog.com/reference-genome-choice-can-influence-rna-sequencing-results-in-breast-cancer-research/",
+      "publication_date": "2026-11-18",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/reference-genome-choice-can-influence-rna-sequencing-results-in-breast-cancer-research/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.3390/ijms27219398",
+        "https://api.crossref.org/works/10.3390/ijms27219398"
+      ],
+      "doi": "10.3390/ijms27219398",
+      "blog_date": "2026-11-18",
+      "paper_date": "2026-10-22",
+      "paper_url": "https://doi.org/10.3390/ijms27219398",
+      "discovery_url": "https://www.rna-seqblog.com/reference-genome-choice-can-influence-rna-sequencing-results-in-breast-cancer-research/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64309
+    },
+    {
+      "title": "Dynamo protocol guides single-cell vector-field analysis",
+      "url": "https://www.rna-seqblog.com/dynamo-predictive-modeling-of-single-cell-transcriptomic-dynamics/",
+      "publication_date": "2026-11-17",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/dynamo-predictive-modeling-of-single-cell-transcriptomic-dynamics/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1038/s41596-026-01458-3",
+        "https://api.crossref.org/works/10.1038/s41596-026-01458-3"
+      ],
+      "doi": "10.1038/s41596-026-01458-3",
+      "blog_date": "2026-11-17",
+      "paper_date": "2026-11-16",
+      "paper_url": "https://doi.org/10.1038/s41596-026-01458-3",
+      "discovery_url": "https://www.rna-seqblog.com/dynamo-predictive-modeling-of-single-cell-transcriptomic-dynamics/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64287
+    },
+    {
+      "title": "scClustBench evaluates the stability of single-cell clusters",
+      "url": "https://www.rna-seqblog.com/scclustbench-label-free-multi-metric-pipeline-for-reproducible-clustering-of-single-cell-rna-seq-cell-types/",
+      "publication_date": "2026-11-17",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/scclustbench-label-free-multi-metric-pipeline-for-reproducible-clustering-of-single-cell-rna-seq-cell-types/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.26508/lsa.202603861",
+        "https://api.crossref.org/works/10.26508/lsa.202603861"
+      ],
+      "doi": "10.26508/lsa.202603861",
+      "blog_date": "2026-11-17",
+      "paper_date": "2026-11-16",
+      "paper_url": "https://doi.org/10.26508/lsa.202603861",
+      "discovery_url": "https://www.rna-seqblog.com/scclustbench-label-free-multi-metric-pipeline-for-reproducible-clustering-of-single-cell-rna-seq-cell-types/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64283
+    },
+    {
+      "title": "Superb-seq links CRISPR edits to single-cell transcriptomes",
+      "url": "https://www.rna-seqblog.com/can-genome-editing-be-safer-and-more-effective/",
+      "publication_date": "2026-11-16",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/can-genome-editing-be-safer-and-more-effective/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://api.crossref.org/works/10.1038/s41592-026-03319-z",
+        "https://doi.org/10.1038/s41592-026-03319-z"
+      ],
+      "doi": "10.1038/s41592-026-03319-z",
+      "blog_date": "2026-11-16",
+      "paper_date": "2026-11-16",
+      "paper_url": "https://doi.org/10.1038/s41592-026-03319-z",
+      "discovery_url": "https://www.rna-seqblog.com/can-genome-editing-be-safer-and-more-effective/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64272,
+      "note": "Blog also links an older related preprint; the curated development is the 2026 Superb-seq journal paper.",
+      "also_in_journal_inventory": "Nature Methods"
+    },
+    {
+      "title": "TrAP combines read classification and quantification for LINE-1 RNA",
+      "url": "https://www.rna-seqblog.com/new-ai-powered-rna-sequencing-tool-improves-line-1-transcript-quantification/",
+      "publication_date": "2026-11-16",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/new-ai-powered-rna-sequencing-tool-improves-line-1-transcript-quantification/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.3390/ijms27219762",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.3390/ijms27219762&format=json&resultType=core"
+      ],
+      "doi": "10.3390/ijms27219762",
+      "blog_date": "2026-11-16",
+      "paper_date": "2026-10-30",
+      "paper_url": "https://doi.org/10.3390/ijms27219762",
+      "discovery_url": "https://www.rna-seqblog.com/new-ai-powered-rna-sequencing-tool-improves-line-1-transcript-quantification/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64276
+    },
+    {
+      "title": "PANGEA provides a large reference for cell annotation across diseases",
+      "url": "https://www.rna-seqblog.com/pangea-an-integrated-cell-atlas-across-diverse-biological-contexts-enables-systematic-profiling-of-multicellular-responses-in-human-diseases/",
+      "publication_date": "2026-11-13",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/pangea-an-integrated-cell-atlas-across-diverse-biological-contexts-enables-systematic-profiling-of-multicellular-responses-in-human-diseases/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1038/s41592-026-03295-4",
+        "https://api.crossref.org/works/10.1038/s41592-026-03295-4"
+      ],
+      "doi": "10.1038/s41592-026-03295-4",
+      "blog_date": "2026-11-13",
+      "paper_date": "2026-11-12",
+      "paper_url": "https://doi.org/10.1038/s41592-026-03295-4",
+      "discovery_url": "https://www.rna-seqblog.com/pangea-an-integrated-cell-atlas-across-diverse-biological-contexts-enables-systematic-profiling-of-multicellular-responses-in-human-diseases/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64262,
+      "also_in_journal_inventory": "Nature Methods"
+    },
+    {
+      "title": "ADInteractome proposes interpretable gene-interaction hypotheses",
+      "url": "https://www.rna-seqblog.com/new-ai-tool-uses-rna-sequencing-to-uncover-gene-interactions-in-alzheimers-disease/",
+      "publication_date": "2026-11-12",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/new-ai-tool-uses-rna-sequencing-to-uncover-gene-interactions-in-alzheimers-disease/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1093/bib/bbag601",
+        "https://api.crossref.org/works/10.1093/bib/bbag601"
+      ],
+      "doi": "10.1093/bib/bbag601",
+      "blog_date": "2026-11-12",
+      "paper_date": "2026-11-02",
+      "paper_url": "https://doi.org/10.1093/bib/bbag601",
+      "discovery_url": "https://www.rna-seqblog.com/new-ai-tool-uses-rna-sequencing-to-uncover-gene-interactions-in-alzheimers-disease/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64251
+    },
+    {
+      "title": "Ribotools and Rp-Bp connect Ribo-seq quality control with translation analysis",
+      "url": "https://www.rna-seqblog.com/new-rna-sequencing-tool-reveals-how-stem-cells-develop-into-heart-cells/",
+      "publication_date": "2026-11-12",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/new-rna-sequencing-tool-reveals-how-stem-cells-develop-into-heart-cells/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1093/nargab/lqag130",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093/nargab/lqag130&format=json&resultType=core"
+      ],
+      "doi": "10.1093/nargab/lqag130",
+      "blog_date": "2026-11-12",
+      "paper_date": "2026-11-03",
+      "paper_url": "https://doi.org/10.1093/nargab/lqag130",
+      "discovery_url": "https://www.rna-seqblog.com/new-rna-sequencing-tool-reveals-how-stem-cells-develop-into-heart-cells/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64246
+    },
+    {
+      "title": "Estimating cell-atlas completeness can guide sequencing effort",
+      "url": "https://www.rna-seqblog.com/estimating-the-completeness-of-large-scale-single-cell-sequencing-projects/",
+      "publication_date": "2026-11-11",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/estimating-the-completeness-of-large-scale-single-cell-sequencing-projects/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1038/s41467-026-78221-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41467-026-78221-5&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41467-026-78221-5",
+      "blog_date": "2026-11-11",
+      "paper_date": "2026-10-08",
+      "paper_url": "https://doi.org/10.1038/s41467-026-78221-5",
+      "discovery_url": "https://www.rna-seqblog.com/estimating-the-completeness-of-large-scale-single-cell-sequencing-projects/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64236
+    },
+    {
+      "title": "TransGram assembles transcripts from heterogeneous long-read data",
+      "url": "https://www.rna-seqblog.com/new-rna-sequencing-tool-improves-transcriptome-reconstruction-using-machine-learning/",
+      "publication_date": "2026-11-11",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/new-rna-sequencing-tool-improves-transcriptome-reconstruction-using-machine-learning/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1038/s41467-026-78013-x",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41467-026-78013-x&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41467-026-78013-x",
+      "blog_date": "2026-11-11",
+      "paper_date": "2026-10-05",
+      "paper_url": "https://doi.org/10.1038/s41467-026-78013-x",
+      "discovery_url": "https://www.rna-seqblog.com/new-rna-sequencing-tool-improves-transcriptome-reconstruction-using-machine-learning/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64232
+    },
+    {
+      "title": "DeMixNB models count mixtures for tumor RNA deconvolution",
+      "url": "https://www.rna-seqblog.com/demixnb-deconvolution-of-sparse-count-rna-sequencing-data-for-tumor-cells-using-embedded-negative-binomial-distributions/",
+      "publication_date": "2026-11-10",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/demixnb-deconvolution-of-sparse-count-rna-sequencing-data-for-tumor-cells-using-embedded-negative-binomial-distributions/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1186/s13059-026-04234-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186/s13059-026-04234-4&format=json&resultType=core"
+      ],
+      "doi": "10.1186/s13059-026-04234-4",
+      "blog_date": "2026-11-10",
+      "paper_date": "2026-08-10",
+      "paper_url": "https://doi.org/10.1186/s13059-026-04234-4",
+      "discovery_url": "https://www.rna-seqblog.com/demixnb-deconvolution-of-sparse-count-rna-sequencing-data-for-tumor-cells-using-embedded-negative-binomial-distributions/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64213
+    },
+    {
+      "title": "Direct nanopore signals support tRNA classification and quantification",
+      "url": "https://www.rna-seqblog.com/new-rna-sequencing-method-improves-trna-analysis-using-deep-learning/",
+      "publication_date": "2026-11-10",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/new-rna-sequencing-method-improves-trna-analysis-using-deep-learning/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1038/s41467-026-78563-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41467-026-78563-0&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41467-026-78563-0",
+      "blog_date": "2026-11-10",
+      "paper_date": "2026-11-09",
+      "paper_url": "https://doi.org/10.1038/s41467-026-78563-0",
+      "discovery_url": "https://www.rna-seqblog.com/new-rna-sequencing-method-improves-trna-analysis-using-deep-learning/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64217
+    },
+    {
+      "title": "DigiFish links whole-animal single-cell and spatial profiles",
+      "url": "https://www.rna-seqblog.com/researchers-create-first-whole-body-single-cell-atlas-of-an-adult-vertebrate/",
+      "publication_date": "2026-11-02",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/researchers-create-first-whole-body-single-cell-atlas-of-an-adult-vertebrate/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1126/science.aeg1125",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126/science.aeg1125&format=json&resultType=core"
+      ],
+      "doi": "10.1126/science.aeg1125",
+      "blog_date": "2026-11-02",
+      "paper_date": "2026-10-29",
+      "paper_url": "https://doi.org/10.1126/science.aeg1125",
+      "discovery_url": "https://www.rna-seqblog.com/researchers-create-first-whole-body-single-cell-atlas-of-an-adult-vertebrate/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64180
+    },
+    {
+      "title": "SpeciesOT aligns gene relationships across species",
+      "url": "https://www.rna-seqblog.com/rna-sequencing-reveals-functional-gene-similarities-across-species/",
+      "publication_date": "2026-11-02",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/rna-sequencing-reveals-functional-gene-similarities-across-species/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1016/j.crmeth.2026.101643",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016/j.crmeth.2026.101643&format=json&resultType=core"
+      ],
+      "doi": "10.1016/j.crmeth.2026.101643",
+      "blog_date": "2026-11-02",
+      "paper_date": "2026-10-28",
+      "paper_url": "https://doi.org/10.1016/j.crmeth.2026.101643",
+      "discovery_url": "https://www.rna-seqblog.com/rna-sequencing-reveals-functional-gene-similarities-across-species/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64175
+    },
+    {
+      "title": "RNA velocity review connects mechanistic models with newer learning approaches",
+      "url": "https://www.nature.com/articles/s41592-026-03387-1",
+      "publication_date": "2026-11-27",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03387-1",
+        "https://doi.org/10.1038/s41592-026-03387-1",
+        "https://api.crossref.org/works/10.1038/s41592-026-03387-1",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03387-1&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03387-1",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-27"
+    },
+    {
+      "title": "FFPE multiplex-imaging benchmark tests staining and retrieval choices",
+      "url": "https://www.nature.com/articles/s41592-026-03317-1",
+      "publication_date": "2026-11-26",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03317-1",
+        "https://doi.org/10.1038/s41592-026-03317-1",
+        "https://api.crossref.org/works/10.1038/s41592-026-03317-1",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03317-1&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03317-1",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-26"
+    },
+    {
+      "title": "SpillOT reduces signal spillover in multiplexed tissue images",
+      "url": "https://www.nature.com/articles/s41592-026-03263-y",
+      "publication_date": "2026-11-18",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03263-y",
+        "https://doi.org/10.1038/s41592-026-03263-y",
+        "https://api.crossref.org/works/10.1038/s41592-026-03263-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03263-y&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03263-y",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-18"
+    },
+    {
+      "title": "Echidna integrates RNA and DNA to track tumor copy-number clones",
+      "url": "https://www.nature.com/articles/s41592-026-03279-4",
+      "publication_date": "2026-11-16",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03279-4",
+        "https://doi.org/10.1038/s41592-026-03279-4",
+        "https://api.crossref.org/works/10.1038/s41592-026-03279-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03279-4&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03279-4",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-16"
+    },
+    {
+      "title": "Space-map reconstructs three-dimensional tissues from serial sections",
+      "url": "https://www.nature.com/articles/s41592-026-03310-8",
+      "publication_date": "2026-11-19",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03310-8",
+        "https://doi.org/10.1038/s41592-026-03310-8",
+        "https://api.crossref.org/works/10.1038/s41592-026-03310-8"
+      ],
+      "doi": "10.1038/s41592-026-03310-8",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-19"
+    },
+    {
+      "title": "De novo peptide benchmark identifies limits imposed by missing fragments",
+      "url": "https://www.nature.com/articles/s41592-026-03301-9",
+      "publication_date": "2026-11-03",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03301-9",
+        "https://doi.org/10.1038/s41592-026-03301-9",
+        "https://api.crossref.org/works/10.1038/s41592-026-03301-9"
+      ],
+      "doi": "10.1038/s41592-026-03301-9",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-03"
+    },
+    {
+      "title": "BCR-MERFISH maps antibody-related clone information in tissue",
+      "url": "https://www.nature.com/articles/s41592-026-03296-3",
+      "publication_date": "2026-11-10",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03296-3",
+        "https://doi.org/10.1038/s41592-026-03296-3",
+        "https://api.crossref.org/works/10.1038/s41592-026-03296-3"
+      ],
+      "doi": "10.1038/s41592-026-03296-3",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-10"
+    },
+    {
+      "title": "DIRAC integrates spatial multi-omics with geometric deep learning",
+      "url": "https://www.nature.com/articles/s41592-026-03282-9",
+      "publication_date": "2026-11-05",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03282-9",
+        "https://doi.org/10.1038/s41592-026-03282-9",
+        "https://api.crossref.org/works/10.1038/s41592-026-03282-9",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03282-9&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03282-9",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-05"
+    },
+    {
+      "title": "tRIBO-seq profiles ribosome-associated tRNAs with nanopore sequencing",
+      "url": "https://www.nature.com/articles/s41592-026-03277-6",
+      "publication_date": "2026-11-02",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03277-6",
+        "https://doi.org/10.1038/s41592-026-03277-6",
+        "https://api.crossref.org/works/10.1038/s41592-026-03277-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03277-6&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03277-6",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-02"
+    },
+    {
+      "title": "abcFISH enables multiplexed circular-RNA imaging",
+      "url": "https://www.nature.com/articles/s41592-026-03299-0",
+      "publication_date": "2026-11-05",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03299-0",
+        "https://doi.org/10.1038/s41592-026-03299-0",
+        "https://api.crossref.org/works/10.1038/s41592-026-03299-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03299-0&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03299-0",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-05"
+    },
+    {
+      "title": "Review compares computational cell–cell communication methods",
+      "url": "https://www.nature.com/articles/s41592-026-03287-4",
+      "publication_date": "2026-11-20",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03287-4",
+        "https://doi.org/10.1038/s41592-026-03287-4",
+        "https://api.crossref.org/works/10.1038/s41592-026-03287-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03287-4&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03287-4",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-20"
+    },
+    {
+      "title": "MACH2 represents uncertainty in metastatic migration histories",
+      "url": "https://www.nature.com/articles/s41592-026-03321-5",
+      "publication_date": "2026-11-19",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03321-5",
+        "https://doi.org/10.1038/s41592-026-03321-5",
+        "https://api.crossref.org/works/10.1038/s41592-026-03321-5"
+      ],
+      "doi": "10.1038/s41592-026-03321-5",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-19"
+    },
+    {
+      "title": "Review assesses protein foundation models for evolutionary analysis",
+      "url": "https://www.nature.com/articles/s41592-026-03304-6",
+      "publication_date": "2026-11-18",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03304-6",
+        "https://doi.org/10.1038/s41592-026-03304-6",
+        "https://api.crossref.org/works/10.1038/s41592-026-03304-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03304-6&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03304-6",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-18"
+    },
+    {
+      "title": "GeneSPOT compares spatial gene relationships across conditions",
+      "url": "https://www.nature.com/articles/s41592-026-03308-2",
+      "publication_date": "2026-11-09",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03308-2",
+        "https://doi.org/10.1038/s41592-026-03308-2",
+        "https://api.crossref.org/works/10.1038/s41592-026-03308-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03308-2&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03308-2",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-09"
+    },
+    {
+      "title": "EpiPHR combines locus-specific chromatin measurements with spatial context",
+      "url": "https://www.nature.com/articles/s41592-026-03253-0",
+      "publication_date": "2026-11-05",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03253-0",
+        "https://doi.org/10.1038/s41592-026-03253-0",
+        "https://api.crossref.org/works/10.1038/s41592-026-03253-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03253-0&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03253-0",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-05"
+    },
+    {
+      "title": "Review maps multimodal approaches for profiling organoids",
+      "url": "https://www.nature.com/articles/s41592-026-03320-6",
+      "publication_date": "2026-11-11",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03320-6",
+        "https://doi.org/10.1038/s41592-026-03320-6",
+        "https://api.crossref.org/works/10.1038/s41592-026-03320-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03320-6&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03320-6",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-11"
+    },
+    {
+      "title": "spotGLM and SPARROW test spatial molecular differences",
+      "url": "https://www.nature.com/articles/s41587-026-03284-0",
+      "publication_date": "2026-11-23",
+      "source": "Nature Biotechnology",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41587-026-03284-0",
+        "https://doi.org/10.1038/s41587-026-03284-0",
+        "https://api.crossref.org/works/10.1038/s41587-026-03284-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41587-026-03284-0&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41587-026-03284-0",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-23"
+    },
+    {
+      "title": "Cas12a double-knockout screen maps DNA-repair genetic interactions",
+      "url": "https://www.nature.com/articles/s41587-026-03339-2",
+      "publication_date": "2026-11-06",
+      "source": "Nature Biotechnology",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41587-026-03339-2",
+        "https://doi.org/10.1038/s41587-026-03339-2",
+        "https://api.crossref.org/works/10.1038/s41587-026-03339-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41587-026-03339-2&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41587-026-03339-2",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-06"
+    },
+    {
+      "title": "RhoAgent and RDiff combine RNA design with experimental feedback",
+      "url": "https://www.nature.com/articles/s41587-026-03362-3",
+      "publication_date": "2026-11-19",
+      "source": "Nature Biotechnology",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41587-026-03362-3",
+        "https://doi.org/10.1038/s41587-026-03362-3",
+        "https://api.crossref.org/works/10.1038/s41587-026-03362-3",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41587-026-03362-3&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41587-026-03362-3",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-19"
+    },
+    {
+      "title": "Pan-cancer atlas identifies conserved tumor-microenvironment programs",
+      "url": "https://www.nature.com/articles/s41586-026-11270-4",
+      "publication_date": "2026-11-18",
+      "source": "Nature",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41586-026-11270-4",
+        "https://doi.org/10.1038/s41586-026-11270-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41586-026-11270-4&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41586-026-11270-4",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-18"
+    },
+    {
+      "title": "Longitudinal breast multi-omics links cell states to endocrine response",
+      "url": "https://www.nature.com/articles/s41588-026-02811-8",
+      "publication_date": "2026-11-04",
+      "source": "Nature genetics",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41588-026-02811-8",
+        "https://doi.org/10.1038/s41588-026-02811-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41588-026-02811-8&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41588-026-02811-8",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-04"
+    },
+    {
+      "title": "Preprint: plate design can confound single-cell perturbation benchmarks",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764088v1",
+      "publication_date": "2026-11-06",
+      "source": "bioRxiv",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.04.764088v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.04.764088"
+      ],
+      "doi": "10.64898/2026.11.04.764088",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-06"
+    },
+    {
+      "title": "Preprint: virtual knockout rankings can reflect network structure rather than causality",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.21.768293v1",
+      "publication_date": "2026-11-23",
+      "source": "bioRxiv",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.21.768293v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.21.768293"
+      ],
+      "doi": "10.64898/2026.11.21.768293",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-23"
+    },
+    {
+      "title": "Preprint: Spindle indexes spatial gene coexpression for rapid queries",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766059v1",
+      "publication_date": "2026-11-13",
+      "source": "bioRxiv",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.12.766059v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.12.766059"
+      ],
+      "doi": "10.64898/2026.11.12.766059",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-13"
+    },
+    {
+      "title": "Preprint: ImmunoCARAtlas integrates single-cell CAR-T study data",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768526v1",
+      "publication_date": "2026-11-28",
+      "source": "bioRxiv",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.23.768526v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768526"
+      ],
+      "doi": "10.64898/2026.11.23.768526",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-28"
+    },
+    {
+      "title": "Preprint: IDC tests changes in within-donor gene covariance",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.06.764894v1",
+      "publication_date": "2026-11-09",
+      "source": "bioRxiv",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.06.764894v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.06.764894"
+      ],
+      "doi": "10.64898/2026.11.06.764894",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-09"
+    },
+    {
+      "title": "Preprint: RNA-seq simulator rankings depend on the evaluation task",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.768677v1",
+      "publication_date": "2026-11-28",
+      "source": "bioRxiv",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.25.768677v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.25.768677"
+      ],
+      "doi": "10.64898/2026.11.25.768677",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-28"
+    },
+    {
+      "title": "Preprint: Pycea and TreeData bring lineage trees into scverse workflows",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.30.763227v1",
+      "publication_date": "2026-11-01",
+      "source": "bioRxiv",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.10.30.763227v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.30.763227"
+      ],
+      "doi": "10.64898/2026.10.30.763227",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-01"
+    },
+    {
+      "title": "Preprint: cell-label errors can inflate spatial niche claims",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768633v1",
+      "publication_date": "2026-11-26",
+      "source": "bioRxiv",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.23.768633v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768633"
+      ],
+      "doi": "10.64898/2026.11.23.768633",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-26"
+    },
+    {
+      "title": "Preprint: SampleDisco harmonizes sample-level single-cell comparisons",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769813v1",
+      "publication_date": "2026-11-30",
+      "source": "bioRxiv",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.27.769813v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.27.769813"
+      ],
+      "doi": "10.64898/2026.11.27.769813",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-30"
+    },
+    {
+      "title": "Preprint: GASTONVI models spatial gradients across samples",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769044v1",
+      "publication_date": "2026-11-25",
+      "source": "bioRxiv",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.24.769044v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.769044"
+      ],
+      "doi": "10.64898/2026.11.24.769044",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-25"
+    },
+    {
+      "title": "Preprint: ProClust tests whether single-cell clusters are statistically supported",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.08.764985v1",
+      "publication_date": "2026-11-10",
+      "source": "bioRxiv",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.08.764985v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.08.764985"
+      ],
+      "doi": "10.64898/2026.11.08.764985",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-10"
+    },
+    {
+      "title": "Preprint: spicyR v2 extends cohort-level spatial association testing",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767438v1",
+      "publication_date": "2026-11-18",
+      "source": "bioRxiv",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.17.767438v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767438"
+      ],
+      "doi": "10.64898/2026.11.17.767438",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-18"
+    },
+    {
+      "title": "Preprint: RapidGLM accelerates count-regression workflows",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767389v1",
+      "publication_date": "2026-11-19",
+      "source": "bioRxiv",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.18.767389v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.18.767389"
+      ],
+      "doi": "10.64898/2026.11.18.767389",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-19"
+    },
+    {
+      "title": "A practical taxonomy helps choose false-discovery-rate controls",
+      "url": "https://www.nature.com/articles/s41587-026-03379-8",
+      "publication_date": "2026-11-13",
+      "source": "Nature Biotechnology",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41587-026-03379-8",
+        "https://doi.org/10.1038/s41587-026-03379-8",
+        "https://api.crossref.org/works/10.1038/s41587-026-03379-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41587-026-03379-8&format=json&resultType=core",
+        "https://jsb-lab.org/wp-content/uploads/2026/11/s41587-026-03379-8.pdf"
+      ],
+      "doi": "10.1038/s41587-026-03379-8",
+      "access": "Author-hosted full text; Crossref online date",
+      "paper_date": "2026-11-13"
+    },
+    {
+      "title": "uv 0.13.10 strengthens lockfile and wheel validation",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.10",
+      "publication_date": "2026-11-24",
+      "source": "uv official releases",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/astral-sh/uv/releases/tag/0.13.10"
+      ],
+      "version": "0.13.10",
+      "availability": "stable",
+      "access": "Official dated release notes"
+    },
+    {
+      "title": "Nextflow 26.10.7 updates GPU and cloud execution handling",
+      "url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.7",
+      "publication_date": "2026-11-20",
+      "source": "nextflow official releases",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.7"
+      ],
+      "version": "v26.10.7",
+      "availability": "stable",
+      "access": "Official dated release notes"
+    },
+    {
+      "title": "Positron November release adds an Object Explorer",
+      "url": "https://github.com/posit-dev/positron/releases/tag/2026.11.0-308",
+      "publication_date": "2026-11-05",
+      "source": "positron official releases",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/posit-dev/positron/releases/tag/2026.11.0-308"
+      ],
+      "version": "2026.11.0-308",
+      "availability": "stable",
+      "access": "Official dated release notes"
+    },
+    {
+      "title": "Codex CLI 0.172 preserves workspace permissions when resuming",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
+      "publication_date": "2026-11-24",
+      "source": "codex official releases",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/openai/codex/releases/tag/rust-v0.172.0"
+      ],
+      "version": "rust-v0.172.0",
+      "availability": "stable",
+      "access": "Official dated release notes"
+    },
+    {
+      "title": "Claude Code 2.1.321 fixes OAuth and file-permission issues",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
+      "publication_date": "2026-11-09",
+      "source": "claudecode official releases",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.321"
+      ],
+      "version": "v2.1.321",
+      "availability": "stable",
+      "access": "Official dated release notes"
+    },
+    {
+      "title": "Scanpy 1.13 introduces new analysis APIs and integration tools",
+      "url": "https://github.com/scverse/scanpy/releases/tag/1.13.0",
+      "publication_date": "2026-11-13",
+      "source": "scanpy official releases",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/scverse/scanpy/releases/tag/1.13.0"
+      ],
+      "version": "1.13.0",
+      "availability": "stable",
+      "access": "Official dated release notes"
+    },
+    {
+      "title": "Polars 2.2 expands streaming joins and changes string and SQL behavior",
+      "url": "https://github.com/pola-rs/polars/releases/tag/py-2.2.0",
+      "publication_date": "2026-11-24",
+      "source": "polars official releases",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/pola-rs/polars/releases/tag/py-2.2.0"
+      ],
+      "version": "py-2.2.0",
+      "availability": "stable",
+      "access": "Official dated release notes"
+    },
+    {
+      "title": "DuckDB 2.0.1 fixes query correctness and secret redaction",
+      "url": "https://github.com/duckdb/duckdb/releases/tag/v2.0.1",
+      "publication_date": "2026-11-20",
+      "source": "duckdb official releases",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/duckdb/duckdb/releases/tag/v2.0.1"
+      ],
+      "version": "v2.0.1",
+      "availability": "stable",
+      "access": "Official dated release notes"
+    },
+    {
+      "title": "RStudio November release checks project R versions and renv restoration",
+      "url": "https://docs.posit.co/ide/news/index.html#rstudio-2026.11.0",
+      "publication_date": "2026-11-12",
+      "source": "Posit release notes",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://docs.posit.co/ide/news/index.html"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "VS Code 1.148 improves remote agent workspace management",
+      "url": "https://code.visualstudio.com/updates/v1_148",
+      "publication_date": "2026-11-25",
+      "source": "VS Code release notes",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://code.visualstudio.com/updates/v1_148"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "GPT-6.2 starts rolling out in the ChatGPT chat tab",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publication_date": "2026-11-23",
+      "source": "OpenAI release notes",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "Claude adds beta file transfers with connected apps",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886",
+      "publication_date": "2026-11-24",
+      "source": "Claude release notes",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "Bioconductor 3.24 expands the R genomics ecosystem",
+      "url": "https://bioconductor.org/news/bioc_3_24_release/",
+      "publication_date": "2026-11-25",
+      "source": "Bioconductor",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://bioconductor.org/news/bioc_3_24_release/"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "mizu previews shared-memory data exchange between R and Python",
+      "url": "https://opensource.posit.co/blog/2026-11-05_mizu-0-1-0/",
+      "publication_date": "2026-11-05",
+      "source": "Posit Open Source Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-05_mizu-0-1-0/"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "Tutorial compares data-validation libraries for Polars",
+      "url": "https://opensource.posit.co/blog/2026-11-30_validation-libs-2026/",
+      "publication_date": "2026-11-30",
+      "source": "Posit Open Source Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-30_validation-libs-2026/"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "Shiny for R 1.15 improves development and reconnection workflows",
+      "url": "https://opensource.posit.co/blog/2026-11-23_shiny-r-1-15/",
+      "publication_date": "2026-11-23",
+      "source": "Posit Open Source Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-23_shiny-r-1-15/"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "S7 1.0 advances R object-system interoperability",
+      "url": "https://opensource.posit.co/blog/2026-11-20_s7-1-0-0/",
+      "publication_date": "2026-11-20",
+      "source": "Posit Open Source Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-20_s7-1-0-0/"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "censored 0.4 extends survival-model options in tidymodels",
+      "url": "https://opensource.posit.co/blog/2026-11-20_censored-0-4-0/",
+      "publication_date": "2026-11-20",
+      "source": "Posit Open Source Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-20_censored-0-4-0/"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "commons 0.2 adds R workflows for reusable agent context",
+      "url": "https://opensource.posit.co/blog/2026-11-19_commons-0-2-0/",
+      "publication_date": "2026-11-19",
+      "source": "Posit Open Source Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-19_commons-0-2-0/"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "mvgam 2.0 combines brms observation models with latent dynamics",
+      "url": "https://ecogambler.netlify.app/blog/mvgam-2/",
+      "publication_date": "2026-11-27",
+      "source": "GAMbler; discovered via R-bloggers",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://ecogambler.netlify.app/blog/mvgam-2/"
+      ],
+      "access": "Official announcement or original full post",
+      "discovery_url": "https://www.r-bloggers.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1"
+    },
+    {
+      "title": "Tutorial shows what an average segmentation score can hide",
+      "url": "https://datascienceguts.com/posts/2026-11-06-nuclei-mean-dice/",
+      "publication_date": "2026-11-06",
+      "source": "Data Science Guts; discovered via R-bloggers",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://datascienceguts.com/posts/2026-11-06-nuclei-mean-dice/"
+      ],
+      "access": "Official announcement or original full post",
+      "discovery_url": "https://www.r-bloggers.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1"
+    },
+    {
+      "title": "rplatypus rebuilds medical-image deep learning around a shared Python engine",
+      "url": "https://datascienceguts.com/posts/2026-11-03-rplatypus/",
+      "publication_date": "2026-11-03",
+      "source": "Data Science Guts; discovered via R-bloggers",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://datascienceguts.com/posts/2026-11-03-rplatypus/"
+      ],
+      "access": "Official announcement or original full post",
+      "discovery_url": "https://www.r-bloggers.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1"
+    },
+    {
+      "title": "Clinical reporting packages move to pharmaverse governance",
+      "url": "https://pharmaverse.github.io/blog/posts/2026-11-03-roche-open-source-t/roche-open-source-tlg-packages-move-to-pharmaverse.html",
+      "publication_date": "2026-11-03",
+      "source": "pharmaverse; discovered via R-bloggers",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://pharmaverse.github.io/blog/posts/2026-11-03-roche-open-source-t/roche-open-source-tlg-packages-move-to-pharmaverse.html"
+      ],
+      "access": "Official announcement or original full post",
+      "discovery_url": "https://www.r-bloggers.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1"
+    },
+    {
+      "title": "Single-cell and spatial atlas maps glioblastoma state transitions",
+      "url": "https://www.nature.com/articles/s41586-026-11234-8",
+      "publication_date": "2026-11-04",
+      "source": "Nature",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41586-026-11234-8",
+        "https://doi.org/10.1038/s41586-026-11234-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41586-026-11234-8&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41586-026-11234-8",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-04"
+    },
+    {
+      "title": "Breast tumor profiling identifies basal-like epigenetic states within luminal cancers",
+      "url": "https://www.nature.com/articles/s41586-026-11230-y",
+      "publication_date": "2026-11-11",
+      "source": "Nature",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41586-026-11230-y",
+        "https://doi.org/10.1038/s41586-026-11230-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41586-026-11230-y&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41586-026-11230-y",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-11"
+    },
+    {
+      "title": "Spatial multi-omics connects colorectal architecture with cancer cell states",
+      "url": "https://www.nature.com/articles/s41586-026-11301-0",
+      "publication_date": "2026-11-25",
+      "source": "Nature",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41586-026-11301-0",
+        "https://doi.org/10.1038/s41586-026-11301-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41586-026-11301-0&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41586-026-11301-0",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-25"
+    },
+    {
+      "title": "GlioTrace tracks glioblastoma invasion in living brain slices",
+      "url": "https://www.nature.com/articles/s41467-026-78908-9",
+      "publication_date": "2026-11-02",
+      "source": "Nature communications",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41467-026-78908-9",
+        "https://doi.org/10.1038/s41467-026-78908-9",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41467-026-78908-9&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41467-026-78908-9",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-02"
+    },
+    {
+      "title": "scDORI links glioblastoma regulatory networks with cellular plasticity",
+      "url": "https://www.nature.com/articles/s41586-026-11177-0",
+      "publication_date": "2026-11-04",
+      "source": "Nature",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41586-026-11177-0",
+        "https://doi.org/10.1038/s41586-026-11177-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41586-026-11177-0&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41586-026-11177-0",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-04"
+    },
+    {
+      "title": "MEND uses mRNA-encoded helpers to improve DNA delivery",
+      "url": "https://www.nature.com/articles/s41587-026-03351-6",
+      "publication_date": "2026-11-24",
+      "source": "Nature Biotechnology",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41587-026-03351-6",
+        "https://doi.org/10.1038/s41587-026-03351-6",
+        "https://api.crossref.org/works/10.1038/s41587-026-03351-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41587-026-03351-6&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41587-026-03351-6",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-24"
+    },
+    {
+      "title": "TRACE expands the enzyme toolkit for recording RNA localization",
+      "url": "https://www.nature.com/articles/s41592-026-03306-4",
+      "publication_date": "2026-11-30",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03306-4",
+        "https://doi.org/10.1038/s41592-026-03306-4",
+        "https://api.crossref.org/works/10.1038/s41592-026-03306-4"
+      ],
+      "doi": "10.1038/s41592-026-03306-4",
+      "access": "Publisher abstract and data/code availability retrieved through web search; Crossref online date. Direct page retrieval failed.",
+      "paper_date": "2026-11-30"
+    },
+    {
+      "title": "Ruff 0.17.6 corrects automatic-fix and name-analysis behavior",
+      "url": "https://github.com/astral-sh/ruff/releases/tag/0.17.6",
+      "publication_date": "2026-11-19",
+      "source": "Ruff official releases",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/astral-sh/ruff/releases/tag/0.17.6"
+      ],
+      "version": "0.17.6",
+      "availability": "stable"
+    },
+    {
+      "title": "GPT-6.2 Astra and Sol become available in Work and Codex",
+      "url": "https://learn.chatgpt.com/docs/changelog",
+      "publication_date": "2026-11-17",
+      "source": "OpenAI product changelog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://learn.chatgpt.com/docs/changelog"
+      ],
+      "access": "Official dated product changelog"
+    },
+    {
+      "title": "ISOMPRA separates transcriptional effects from RNA stability changes",
+      "url": "https://www.nature.com/articles/s41592-026-03302-8",
+      "publication_date": "2026-11-24",
+      "source": "Nature Methods",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03302-8",
+        "https://doi.org/10.1038/s41592-026-03302-8",
+        "https://api.crossref.org/works/10.1038/s41592-026-03302-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03302-8&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03302-8",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-24"
+    },
+    {
+      "title": "CD7-targeted AAV variant improves T- and NK-cell engineering",
+      "url": "https://www.nature.com/articles/s41587-026-03344-5",
+      "publication_date": "2026-11-16",
+      "source": "Nature Biotechnology",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41587-026-03344-5",
+        "https://doi.org/10.1038/s41587-026-03344-5",
+        "https://api.crossref.org/works/10.1038/s41587-026-03344-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41587-026-03344-5&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41587-026-03344-5",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-16"
+    },
+    {
+      "title": "UMIche standardizes UMI correction and molecular-count benchmarking",
+      "url": "https://www.rna-seqblog.com/umiche-a-umi-centric-analysis-platform-for-enhancing-molecular-quantification-accuracy-in-bulk-and-single-cell-sequencing/",
+      "publication_date": "2026-11-13",
+      "source": "RNA-seq Blog",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/umiche-a-umi-centric-analysis-platform-for-enhancing-molecular-quantification-accuracy-in-bulk-and-single-cell-sequencing/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://www.nature.com/articles/s41467-026-79336-5",
+        "https://2003100127.github.io/umiche/"
+      ],
+      "doi": "10.1038/s41467-026-79336-5",
+      "blog_date": "2026-11-13",
+      "paper_date": "2026-11-11",
+      "paper_url": "https://doi.org/10.1038/s41467-026-79336-5",
+      "rna_id": 64258,
+      "access": "Blog full text and official project documentation; publisher search result supplies first-online date"
+    }
+  ],
+  "lessons": [
+    "Extract the DOI belonging to the featured study, not the first DOI hyperlink in a blog post: Superb-seq also links an older related preprint.",
+    "Retry timed-out Europe PMC queries: second requests recovered ISOMPRA and the CD7 AAV study.",
+    "Author-hosted full text can resolve important Nature commentary with no abstract: the FDR taxonomy was verified this way.",
+    "Distinguish API enumeration from abstract review. The bioRxiv inventory is complete for four categories; screening of all 1,586 unique records is not.",
+    "Current aggregator feeds omit early-month posts. Planet Python needs an independent historical archive for November 1–24.",
+    "Use original author dates rather than R-bloggers syndication dates; preserve release notes that distinguish an available R package from a forthcoming Python version."
+  ],
+  "followup_audit": "curation-2026-11-followup.json"
+}

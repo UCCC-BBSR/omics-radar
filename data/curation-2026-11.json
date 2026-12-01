@@ -1,0 +1,3843 @@
+{
+  "period_start": "2026-11-01",
+  "period_end": "2026-11-30",
+  "date_added": "2026-11-30",
+  "status": "completed",
+  "entries": [
+    {
+      "title": "Halo-seq protocol improves compartment-specific RNA profiling",
+      "summary": "November coverage describes an optimized Halo-seq workflow for labeling and sequencing RNA near proteins in defined cellular compartments. The HeLa-cell demonstrations and improved enrichment are useful for planning subcellular transcriptomics, but do not establish performance in every tissue.",
+      "url": "https://www.rna-seqblog.com/halo-seq-improves-rna-sequencing-analysis-of-subcellular-rna-localization/",
+      "publication_date": "2026-11-30",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "RNA-seq",
+        "RNA",
+        "methods"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/halo-seq-improves-rna-sequencing-analysis-of-subcellular-rna-localization/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1038/s41597-026-08951-0",
+        "https://api.crossref.org/works/10.1038/s41597-026-08951-0"
+      ],
+      "doi": "10.1038/s41597-026-08951-0",
+      "blog_date": "2026-11-30",
+      "paper_date": "2026-11-27",
+      "paper_url": "https://doi.org/10.1038/s41597-026-08951-0",
+      "discovery_url": "https://www.rna-seqblog.com/halo-seq-improves-rna-sequencing-analysis-of-subcellular-rna-localization/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64365,
+      "id": "e514c7e6-91cb-4567-896b-152f3cf5c5c3"
+    },
+    {
+      "title": "velotest checks whether RNA-velocity plots preserve inferred dynamics",
+      "summary": "velotest tests how faithfully low-dimensional velocity visualizations reflect the higher-dimensional estimates from which they were constructed. Its cell-level diagnostics help identify misleading regions in trajectory plots; a faithful projection still does not establish that the underlying velocity model is biologically correct.",
+      "url": "https://www.rna-seqblog.com/new-velotest-method-improves-accuracy-of-rna-velocity-analysis-in-single-cell-sequencing/",
+      "publication_date": "2026-11-23",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "single cell",
+        "RNA-seq",
+        "quality control"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/new-velotest-method-improves-accuracy-of-rna-velocity-analysis-in-single-cell-sequencing/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1038/s41467-026-78669-5",
+        "https://api.crossref.org/works/10.1038/s41467-026-78669-5"
+      ],
+      "doi": "10.1038/s41467-026-78669-5",
+      "blog_date": "2026-11-23",
+      "paper_date": "2026-11-20",
+      "paper_url": "https://doi.org/10.1038/s41467-026-78669-5",
+      "discovery_url": "https://www.rna-seqblog.com/new-velotest-method-improves-accuracy-of-rna-velocity-analysis-in-single-cell-sequencing/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64350,
+      "id": "5f4727d8-9858-4585-8be4-eb4bd26ad7b7"
+    },
+    {
+      "title": "Single-nucleus profiling links epigenetic priming to ovarian cancer resistance",
+      "summary": "This November post covers an October study of longitudinal transcriptomic and histone profiles in high-grade serous ovarian cancer. The work associates pre-existing epigenetic states with chemotherapy resistance, providing hypotheses for follow-up experiments rather than a clinically validated prediction test.",
+      "url": "https://www.rna-seqblog.com/single-cell-profiling-can-identify-which-ovarian-cancer-tumors-are-predisposed-to-chemotherapy-resistance/",
+      "publication_date": "2026-11-23",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "cancer",
+        "drug resistance",
+        "single cell",
+        "multi-omics"
+      ],
+      "primary_category": "Cancer Research",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/single-cell-profiling-can-identify-which-ovarian-cancer-tumors-are-predisposed-to-chemotherapy-resistance/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1158/2159-8290.CD-26-0180",
+        "https://api.crossref.org/works/10.1158/2159-8290.CD-26-0180"
+      ],
+      "doi": "10.1158/2159-8290.CD-26-0180",
+      "blog_date": "2026-11-23",
+      "paper_date": "2026-10-19",
+      "paper_url": "https://doi.org/10.1158/2159-8290.CD-26-0180",
+      "discovery_url": "https://www.rna-seqblog.com/single-cell-profiling-can-identify-which-ovarian-cancer-tumors-are-predisposed-to-chemotherapy-resistance/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64347,
+      "id": "3ef6f280-3891-4b95-971b-6d5e0bc88dd7"
+    },
+    {
+      "title": "BOB-seq preprint explores internal RNA barcoding for pooled sequencing",
+      "summary": "November coverage highlights a September preprint that attaches barcodes within RNA molecules to support pooled profiling while retaining information across transcripts. The approach could help multiplex perturbation experiments and recover splice-junction information, but its performance remains a preprint claim requiring independent evaluation.",
+      "url": "https://www.rna-seqblog.com/new-rna-sequencing-method-improves-detection-of-alternative-splicing-with-bioorthogonal-barcoding/",
+      "publication_date": "2026-11-20",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "preprint",
+        "RNA-seq",
+        "alternative splicing"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/new-rna-sequencing-method-improves-detection-of-alternative-splicing-with-bioorthogonal-barcoding/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.64898/2026.09.22.753383",
+        "https://api.crossref.org/works/10.64898/2026.09.22.753383"
+      ],
+      "doi": "10.64898/2026.09.22.753383",
+      "blog_date": "2026-11-20",
+      "paper_date": "2026-09-28",
+      "paper_url": "https://doi.org/10.64898/2026.09.22.753383",
+      "discovery_url": "https://www.rna-seqblog.com/new-rna-sequencing-method-improves-detection-of-alternative-splicing-with-bioorthogonal-barcoding/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64337,
+      "id": "9b8ffe85-3781-4399-b4a0-f2f9f63f4e8a"
+    },
+    {
+      "title": "Long-read RNA-seq expands rare-disease transcript interpretation",
+      "summary": "A study of 50 individuals evaluates long-read RNA sequencing alongside short-read data for interpreting transcripts, splice changes and fusion events in suspected Mendelian disease. The comparison is useful for designing complementary sequencing workflows, while diagnostic generalizability remains limited by the cohort and assay context.",
+      "url": "https://www.rna-seqblog.com/long-read-rna-sequencing-improves-diagnosis-of-rare-genetic-disorders/",
+      "publication_date": "2026-11-20",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "long reads",
+        "RNA-seq",
+        "alternative splicing"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/long-read-rna-sequencing-improves-diagnosis-of-rare-genetic-disorders/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1186/s13073-026-01830-8",
+        "https://api.crossref.org/works/10.1186/s13073-026-01830-8"
+      ],
+      "doi": "10.1186/s13073-026-01830-8",
+      "blog_date": "2026-11-20",
+      "paper_date": "2026-11-16",
+      "paper_url": "https://doi.org/10.1186/s13073-026-01830-8",
+      "discovery_url": "https://www.rna-seqblog.com/long-read-rna-sequencing-improves-diagnosis-of-rare-genetic-disorders/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64333,
+      "id": "f888c78f-6d56-40e1-810f-ef43da218b14"
+    },
+    {
+      "title": "Subject-specific viral references improve rare infected-cell detection",
+      "summary": "November coverage revisits an August study using multiple HIV references to detect rare infected cells in brain single-nucleus data. It illustrates how reference diversity and stringent filtering can change low-abundance pathogen calls, with findings derived from postmortem samples rather than a prospective clinical assay.",
+      "url": "https://www.rna-seqblog.com/single-nucleus-rna-sequencing-identifies-hiv-infected-cells-in-the-human-brain/",
+      "publication_date": "2026-11-19",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "single cell",
+        "RNA-seq",
+        "reference mapping"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/single-nucleus-rna-sequencing-identifies-hiv-infected-cells-in-the-human-brain/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1186/s12985-026-03285-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186/s12985-026-03285-0&format=json&resultType=core"
+      ],
+      "doi": "10.1186/s12985-026-03285-0",
+      "blog_date": "2026-11-19",
+      "paper_date": "2026-08-25",
+      "paper_url": "https://doi.org/10.1186/s12985-026-03285-0",
+      "discovery_url": "https://www.rna-seqblog.com/single-nucleus-rna-sequencing-identifies-hiv-infected-cells-in-the-human-brain/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64324,
+      "id": "034b4d20-0466-4dfd-b8ec-5663eecb6114"
+    },
+    {
+      "title": "Cell-type proteomics reveals limits of RNA as a protein proxy",
+      "summary": "A cell-type-resolved Alzheimer’s study compares protein profiles with transcript measurements and reports substantial discordance between the two. The resource supports multimodal experimental planning, with mouse-model results and human comparisons that should not be interpreted as diagnostic validation.",
+      "url": "https://www.rna-seqblog.com/alzheimers-disease-protein-atlas-reveals-hidden-cell-type-biology/",
+      "publication_date": "2026-11-18",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "proteomics",
+        "multi-omics",
+        "single cell"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/alzheimers-disease-protein-atlas-reveals-hidden-cell-type-biology/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1016/j.neuron.2026.10.019",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016/j.neuron.2026.10.019&format=json&resultType=core"
+      ],
+      "doi": "10.1016/j.neuron.2026.10.019",
+      "blog_date": "2026-11-18",
+      "paper_date": "2026-11-17",
+      "paper_url": "https://doi.org/10.1016/j.neuron.2026.10.019",
+      "discovery_url": "https://www.rna-seqblog.com/alzheimers-disease-protein-atlas-reveals-hidden-cell-type-biology/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64304,
+      "id": "cecc84e4-84c1-4aff-bf8c-a146c6198333"
+    },
+    {
+      "title": "Reference genome choice can change breast RNA-seq conclusions",
+      "summary": "This November post discusses an October comparison of GRCh37 and GRCh38 in a small breast RNA-seq example. It provides a practical reminder to document and harmonize references, while the limited cell-line and tissue comparison does not establish a universal ranking of genome builds.",
+      "url": "https://www.rna-seqblog.com/reference-genome-choice-can-influence-rna-sequencing-results-in-breast-cancer-research/",
+      "publication_date": "2026-11-18",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "RNA-seq",
+        "reference mapping",
+        "reproducibility"
+      ],
+      "primary_category": "Cancer Research",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/reference-genome-choice-can-influence-rna-sequencing-results-in-breast-cancer-research/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.3390/ijms27219398",
+        "https://api.crossref.org/works/10.3390/ijms27219398"
+      ],
+      "doi": "10.3390/ijms27219398",
+      "blog_date": "2026-11-18",
+      "paper_date": "2026-10-22",
+      "paper_url": "https://doi.org/10.3390/ijms27219398",
+      "discovery_url": "https://www.rna-seqblog.com/reference-genome-choice-can-influence-rna-sequencing-results-in-breast-cancer-research/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64309,
+      "id": "12cc9e76-fc11-48b9-b81d-b68379133e3e"
+    },
+    {
+      "title": "Dynamo protocol guides single-cell vector-field analysis",
+      "summary": "The Dynamo protocol describes workflows for reconstructing cellular dynamics from several single-cell data types and using learned vector fields for downstream analyses. It is a practical implementation guide, but trajectory and perturbation predictions depend on modeling assumptions and are not substitutes for experimental validation.",
+      "url": "https://www.rna-seqblog.com/dynamo-predictive-modeling-of-single-cell-transcriptomic-dynamics/",
+      "publication_date": "2026-11-17",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "single cell",
+        "RNA-seq",
+        "methods"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/dynamo-predictive-modeling-of-single-cell-transcriptomic-dynamics/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1038/s41596-026-01458-3",
+        "https://api.crossref.org/works/10.1038/s41596-026-01458-3"
+      ],
+      "doi": "10.1038/s41596-026-01458-3",
+      "blog_date": "2026-11-17",
+      "paper_date": "2026-11-16",
+      "paper_url": "https://doi.org/10.1038/s41596-026-01458-3",
+      "discovery_url": "https://www.rna-seqblog.com/dynamo-predictive-modeling-of-single-cell-transcriptomic-dynamics/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64287,
+      "id": "41713f3a-b614-451c-8f36-683131cac7cb"
+    },
+    {
+      "title": "scClustBench evaluates the stability of single-cell clusters",
+      "summary": "scClustBench compares clustering quality, stability and reproducibility rather than relying on a single attractive embedding. Its examples show how apparent cell subtypes can depend on analysis choices, helping teams assess whether fine-grained cluster claims are robust.",
+      "url": "https://www.rna-seqblog.com/scclustbench-label-free-multi-metric-pipeline-for-reproducible-clustering-of-single-cell-rna-seq-cell-types/",
+      "publication_date": "2026-11-17",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "single cell",
+        "benchmarking",
+        "quality control"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/scclustbench-label-free-multi-metric-pipeline-for-reproducible-clustering-of-single-cell-rna-seq-cell-types/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.26508/lsa.202603861",
+        "https://api.crossref.org/works/10.26508/lsa.202603861"
+      ],
+      "doi": "10.26508/lsa.202603861",
+      "blog_date": "2026-11-17",
+      "paper_date": "2026-11-16",
+      "paper_url": "https://doi.org/10.26508/lsa.202603861",
+      "discovery_url": "https://www.rna-seqblog.com/scclustbench-label-free-multi-metric-pipeline-for-reproducible-clustering-of-single-cell-rna-seq-cell-types/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64283,
+      "id": "6cc93001-1e73-4f99-99e8-2903a23010ea"
+    },
+    {
+      "title": "Superb-seq links CRISPR edits to single-cell transcriptomes",
+      "summary": "Superb-seq jointly captures Cas9 editing outcomes and gene expression, allowing researchers to connect on- and off-target edits with transcriptional effects. Demonstrations across three cell lines show the value of measuring actual edits rather than inferring them from guide assignment alone, without establishing universal sensitivity across tissues.",
+      "url": "https://www.rna-seqblog.com/can-genome-editing-be-safer-and-more-effective/",
+      "publication_date": "2026-11-16",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "single cell",
+        "RNA-seq",
+        "gene regulation"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/can-genome-editing-be-safer-and-more-effective/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://api.crossref.org/works/10.1038/s41592-026-03319-z",
+        "https://doi.org/10.1038/s41592-026-03319-z"
+      ],
+      "doi": "10.1038/s41592-026-03319-z",
+      "blog_date": "2026-11-16",
+      "paper_date": "2026-11-16",
+      "paper_url": "https://doi.org/10.1038/s41592-026-03319-z",
+      "discovery_url": "https://www.rna-seqblog.com/can-genome-editing-be-safer-and-more-effective/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64272,
+      "note": "Blog also links an older related preprint; the curated development is the 2026 Superb-seq journal paper.",
+      "also_in_journal_inventory": "Nature Methods",
+      "id": "69073a56-22ef-407a-8863-63951815c644"
+    },
+    {
+      "title": "TrAP combines read classification and quantification for LINE-1 RNA",
+      "summary": "November coverage of an October paper describes TrAP, which uses a sequence classifier with transcript quantification to distinguish LINE-1-related RNA signals. Synthetic and experimental benchmarks suggest a useful analysis option, but read classification alone does not prove autonomous retrotransposon activity.",
+      "url": "https://www.rna-seqblog.com/new-ai-powered-rna-sequencing-tool-improves-line-1-transcript-quantification/",
+      "publication_date": "2026-11-16",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "RNA-seq",
+        "machine learning",
+        "benchmarking"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/new-ai-powered-rna-sequencing-tool-improves-line-1-transcript-quantification/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.3390/ijms27219762",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.3390/ijms27219762&format=json&resultType=core"
+      ],
+      "doi": "10.3390/ijms27219762",
+      "blog_date": "2026-11-16",
+      "paper_date": "2026-10-30",
+      "paper_url": "https://doi.org/10.3390/ijms27219762",
+      "discovery_url": "https://www.rna-seqblog.com/new-ai-powered-rna-sequencing-tool-improves-line-1-transcript-quantification/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64276,
+      "id": "551c3529-cff8-4f78-a78b-e79125d5c1f7"
+    },
+    {
+      "title": "PANGEA provides a large reference for cell annotation across diseases",
+      "summary": "PANGEA combines harmonized single-cell references and hierarchical cell labels to support annotation across tissues and disease settings. The atlas and spatial examples offer a reusable starting point for tumor and immune profiling, while reference-based labels still require checks for tissue-specific states and dataset shifts.",
+      "url": "https://www.rna-seqblog.com/pangea-an-integrated-cell-atlas-across-diverse-biological-contexts-enables-systematic-profiling-of-multicellular-responses-in-human-diseases/",
+      "publication_date": "2026-11-13",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "cell atlas",
+        "cell annotation",
+        "single cell"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/pangea-an-integrated-cell-atlas-across-diverse-biological-contexts-enables-systematic-profiling-of-multicellular-responses-in-human-diseases/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1038/s41592-026-03295-4",
+        "https://api.crossref.org/works/10.1038/s41592-026-03295-4"
+      ],
+      "doi": "10.1038/s41592-026-03295-4",
+      "blog_date": "2026-11-13",
+      "paper_date": "2026-11-12",
+      "paper_url": "https://doi.org/10.1038/s41592-026-03295-4",
+      "discovery_url": "https://www.rna-seqblog.com/pangea-an-integrated-cell-atlas-across-diverse-biological-contexts-enables-systematic-profiling-of-multicellular-responses-in-human-diseases/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64262,
+      "also_in_journal_inventory": "Nature Methods",
+      "id": "74d983f3-2df1-47fa-96df-b95c3015e554"
+    },
+    {
+      "title": "ADInteractome proposes interpretable gene-interaction hypotheses",
+      "summary": "ADInteractome uses an interpretable neural model to infer gene interactions from Alzheimer’s single-nucleus data. Literature comparisons and computational perturbations help prioritize hypotheses, but they do not establish causal interactions or therapeutic effects.",
+      "url": "https://www.rna-seqblog.com/new-ai-tool-uses-rna-sequencing-to-uncover-gene-interactions-in-alzheimers-disease/",
+      "publication_date": "2026-11-12",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "single cell",
+        "interpretability",
+        "machine learning"
+      ],
+      "primary_category": "AI & Machine Learning",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/new-ai-tool-uses-rna-sequencing-to-uncover-gene-interactions-in-alzheimers-disease/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1093/bib/bbag601",
+        "https://api.crossref.org/works/10.1093/bib/bbag601"
+      ],
+      "doi": "10.1093/bib/bbag601",
+      "blog_date": "2026-11-12",
+      "paper_date": "2026-11-02",
+      "paper_url": "https://doi.org/10.1093/bib/bbag601",
+      "discovery_url": "https://www.rna-seqblog.com/new-ai-tool-uses-rna-sequencing-to-uncover-gene-interactions-in-alzheimers-disease/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64251,
+      "id": "5adb3203-0d7b-4526-8d68-ea2130c5c3bd"
+    },
+    {
+      "title": "Ribotools and Rp-Bp connect Ribo-seq quality control with translation analysis",
+      "summary": "Ribotools and Rp-Bp support quality control, translated open-reading-frame analysis and comparison of matched ribosome-profiling and RNA-seq data. Their workflow and benchmarks are useful for investigating translational regulation beyond transcript abundance.",
+      "url": "https://www.rna-seqblog.com/new-rna-sequencing-tool-reveals-how-stem-cells-develop-into-heart-cells/",
+      "publication_date": "2026-11-12",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "Ribo-seq",
+        "RNA-seq",
+        "quality control"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/new-rna-sequencing-tool-reveals-how-stem-cells-develop-into-heart-cells/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1093/nargab/lqag130",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093/nargab/lqag130&format=json&resultType=core"
+      ],
+      "doi": "10.1093/nargab/lqag130",
+      "blog_date": "2026-11-12",
+      "paper_date": "2026-11-03",
+      "paper_url": "https://doi.org/10.1093/nargab/lqag130",
+      "discovery_url": "https://www.rna-seqblog.com/new-rna-sequencing-tool-reveals-how-stem-cells-develop-into-heart-cells/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64246,
+      "id": "a489f6f0-8027-486e-8798-06e849c8adba"
+    },
+    {
+      "title": "Estimating cell-atlas completeness can guide sequencing effort",
+      "summary": "November coverage revisits an October method that adapts richness estimation to assess how much cellular diversity remains unsampled. The framework can inform study design and stopping decisions, although its estimates depend on how cell populations are defined and sampled.",
+      "url": "https://www.rna-seqblog.com/estimating-the-completeness-of-large-scale-single-cell-sequencing-projects/",
+      "publication_date": "2026-11-11",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "cell atlas",
+        "single cell",
+        "biostatistics"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/estimating-the-completeness-of-large-scale-single-cell-sequencing-projects/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1038/s41467-026-78221-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41467-026-78221-5&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41467-026-78221-5",
+      "blog_date": "2026-11-11",
+      "paper_date": "2026-10-08",
+      "paper_url": "https://doi.org/10.1038/s41467-026-78221-5",
+      "discovery_url": "https://www.rna-seqblog.com/estimating-the-completeness-of-large-scale-single-cell-sequencing-projects/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64236,
+      "id": "9267ef30-f584-4416-9e62-7755c1dc59c8"
+    },
+    {
+      "title": "TransGram assembles transcripts from heterogeneous long-read data",
+      "summary": "November coverage highlights an October transcript-assembly method combining splice graphs with machine learning to filter questionable models. Annotation-guided and annotation-free benchmarks make it relevant to long-read workflow selection, with accuracy still dependent on the data and benchmark setting.",
+      "url": "https://www.rna-seqblog.com/new-rna-sequencing-tool-improves-transcriptome-reconstruction-using-machine-learning/",
+      "publication_date": "2026-11-11",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "long reads",
+        "transcript assembly",
+        "machine learning"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/new-rna-sequencing-tool-improves-transcriptome-reconstruction-using-machine-learning/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1038/s41467-026-78013-x",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41467-026-78013-x&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41467-026-78013-x",
+      "blog_date": "2026-11-11",
+      "paper_date": "2026-10-05",
+      "paper_url": "https://doi.org/10.1038/s41467-026-78013-x",
+      "discovery_url": "https://www.rna-seqblog.com/new-rna-sequencing-tool-improves-transcriptome-reconstruction-using-machine-learning/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64232,
+      "id": "72ebe491-d4f0-491a-bc13-e96c1c4117c2"
+    },
+    {
+      "title": "DeMixNB models count mixtures for tumor RNA deconvolution",
+      "summary": "November coverage describes an August method for deconvolving RNA mixtures with a negative-binomial model and a normal reference component. Breast miRNA and lung spatial examples illustrate its use for separating tumor-associated signals, subject to reference quality and mixture-model assumptions.",
+      "url": "https://www.rna-seqblog.com/demixnb-deconvolution-of-sparse-count-rna-sequencing-data-for-tumor-cells-using-embedded-negative-binomial-distributions/",
+      "publication_date": "2026-11-10",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "deconvolution",
+        "spatial",
+        "RNA-seq"
+      ],
+      "primary_category": "Cancer Research",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/demixnb-deconvolution-of-sparse-count-rna-sequencing-data-for-tumor-cells-using-embedded-negative-binomial-distributions/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1186/s13059-026-04234-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186/s13059-026-04234-4&format=json&resultType=core"
+      ],
+      "doi": "10.1186/s13059-026-04234-4",
+      "blog_date": "2026-11-10",
+      "paper_date": "2026-08-10",
+      "paper_url": "https://doi.org/10.1186/s13059-026-04234-4",
+      "discovery_url": "https://www.rna-seqblog.com/demixnb-deconvolution-of-sparse-count-rna-sequencing-data-for-tumor-cells-using-embedded-negative-binomial-distributions/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64213,
+      "id": "3a4dec11-9943-4c15-bc49-054ca3f4641b"
+    },
+    {
+      "title": "Direct nanopore signals support tRNA classification and quantification",
+      "summary": "A nanopore workflow classifies tRNAs from electrical signals without requiring conventional basecalling. E. coli benchmarks and calibration experiments illustrate potential for abundance and modification analysis, while performance across other organisms and sample types remains to be established.",
+      "url": "https://www.rna-seqblog.com/new-rna-sequencing-method-improves-trna-analysis-using-deep-learning/",
+      "publication_date": "2026-11-10",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "RNA modifications",
+        "sequencing",
+        "small RNA"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/new-rna-sequencing-method-improves-trna-analysis-using-deep-learning/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1038/s41467-026-78563-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41467-026-78563-0&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41467-026-78563-0",
+      "blog_date": "2026-11-10",
+      "paper_date": "2026-11-09",
+      "paper_url": "https://doi.org/10.1038/s41467-026-78563-0",
+      "discovery_url": "https://www.rna-seqblog.com/new-rna-sequencing-method-improves-trna-analysis-using-deep-learning/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64217,
+      "id": "70b8759b-ae3c-4d19-a029-d2b80d19d2f8"
+    },
+    {
+      "title": "DigiFish links whole-animal single-cell and spatial profiles",
+      "summary": "November coverage revisits an October Science study mapping a whole adult vertebrate using region-resolved single-cell and spatial measurements. The public DigiFish resource offers a reference for cell diversity and regeneration studies, with biological conclusions specific to the model organism.",
+      "url": "https://www.rna-seqblog.com/researchers-create-first-whole-body-single-cell-atlas-of-an-adult-vertebrate/",
+      "publication_date": "2026-11-02",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "cell atlas",
+        "single cell",
+        "spatial"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/researchers-create-first-whole-body-single-cell-atlas-of-an-adult-vertebrate/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1126/science.aeg1125",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126/science.aeg1125&format=json&resultType=core"
+      ],
+      "doi": "10.1126/science.aeg1125",
+      "blog_date": "2026-11-02",
+      "paper_date": "2026-10-29",
+      "paper_url": "https://doi.org/10.1126/science.aeg1125",
+      "discovery_url": "https://www.rna-seqblog.com/researchers-create-first-whole-body-single-cell-atlas-of-an-adult-vertebrate/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64180,
+      "id": "0634e1fa-842a-4c8b-901b-9d1e283db285"
+    },
+    {
+      "title": "SpeciesOT aligns gene relationships across species",
+      "summary": "November coverage describes an October method that uses optimal transport to infer probabilistic gene correspondences across species from expression data. It offers an alternative for comparative transcriptomics, but inferred correspondences need biological validation and are not direct demonstrations of conserved function.",
+      "url": "https://www.rna-seqblog.com/rna-sequencing-reveals-functional-gene-similarities-across-species/",
+      "publication_date": "2026-11-02",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "cross-species",
+        "RNA-seq",
+        "methods"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/rna-sequencing-reveals-functional-gene-similarities-across-species/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://doi.org/10.1016/j.crmeth.2026.101643",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016/j.crmeth.2026.101643&format=json&resultType=core"
+      ],
+      "doi": "10.1016/j.crmeth.2026.101643",
+      "blog_date": "2026-11-02",
+      "paper_date": "2026-10-28",
+      "paper_url": "https://doi.org/10.1016/j.crmeth.2026.101643",
+      "discovery_url": "https://www.rna-seqblog.com/rna-sequencing-reveals-functional-gene-similarities-across-species/",
+      "access": "Blog full text; underlying publisher metadata and available author abstract",
+      "rna_id": 64175,
+      "id": "7a5391de-f435-483a-bd6c-9bf79fe5bedf"
+    },
+    {
+      "title": "RNA velocity review connects mechanistic models with newer learning approaches",
+      "summary": "This review examines the assumptions behind RNA velocity and how newer learning approaches extend its modeling toolkit. It is useful when choosing or interpreting trajectory methods, especially where kinetic assumptions and uncertainty limit biological conclusions.",
+      "url": "https://www.nature.com/articles/s41592-026-03387-1",
+      "publication_date": "2026-11-27",
+      "source": "Nature Methods",
+      "tags": [
+        "RNA-seq",
+        "single cell",
+        "methods"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03387-1",
+        "https://doi.org/10.1038/s41592-026-03387-1",
+        "https://api.crossref.org/works/10.1038/s41592-026-03387-1",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03387-1&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03387-1",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-27",
+      "id": "820d24b0-2180-4c1a-aac4-9e568953b99f"
+    },
+    {
+      "title": "FFPE multiplex-imaging benchmark tests staining and retrieval choices",
+      "summary": "A benchmark evaluates how experimental conditions affect a multiplex immune-marker panel in fixed tissue. The results support careful validation of staining and retrieval protocols before comparing cell phenotypes across samples or platforms.",
+      "url": "https://www.nature.com/articles/s41592-026-03317-1",
+      "publication_date": "2026-11-26",
+      "source": "Nature Methods",
+      "tags": [
+        "imaging",
+        "benchmarking",
+        "quality control"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03317-1",
+        "https://doi.org/10.1038/s41592-026-03317-1",
+        "https://api.crossref.org/works/10.1038/s41592-026-03317-1",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03317-1&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03317-1",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-26",
+      "id": "638a90b6-1593-4074-bb2c-d958b19e2926"
+    },
+    {
+      "title": "SpillOT reduces signal spillover in multiplexed tissue images",
+      "summary": "SpillOT uses optimal transport to denoise signal spillover from multiplexed images without a separate training dataset. Its Fiji and scripted workflows offer a practical option for improving cell-level measurements, with results that should be checked against image-specific artifacts.",
+      "url": "https://www.nature.com/articles/s41592-026-03263-y",
+      "publication_date": "2026-11-18",
+      "source": "Nature Methods",
+      "tags": [
+        "imaging",
+        "spatial",
+        "quality control"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03263-y",
+        "https://doi.org/10.1038/s41592-026-03263-y",
+        "https://api.crossref.org/works/10.1038/s41592-026-03263-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03263-y&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03263-y",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-18",
+      "id": "1219e596-d2f1-411f-87e6-8adbf3785f12"
+    },
+    {
+      "title": "Echidna integrates RNA and DNA to track tumor copy-number clones",
+      "summary": "Echidna combines single-cell RNA profiles with bulk whole-genome sequencing in a Bayesian framework for copy-number analysis across samples and time points. The approach helps connect genetic clones with transcriptional plasticity while retaining dependence on model assumptions and sampling.",
+      "url": "https://www.nature.com/articles/s41592-026-03279-4",
+      "publication_date": "2026-11-16",
+      "source": "Nature Methods",
+      "tags": [
+        "copy number",
+        "single cell",
+        "multi-omics"
+      ],
+      "primary_category": "Cancer Research",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03279-4",
+        "https://doi.org/10.1038/s41592-026-03279-4",
+        "https://api.crossref.org/works/10.1038/s41592-026-03279-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03279-4&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03279-4",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-16",
+      "id": "4a1af949-bdd5-4a12-bd73-b562ca4201f3"
+    },
+    {
+      "title": "Space-map reconstructs three-dimensional tissues from serial sections",
+      "summary": "Space-map aligns serial spatial molecular sections to reconstruct three-dimensional tissue organization. Large transcriptomic and imaging examples demonstrate its potential for studying tumor architecture, while registration accuracy remains an important quality-control step.",
+      "url": "https://www.nature.com/articles/s41592-026-03310-8",
+      "publication_date": "2026-11-19",
+      "source": "Nature Methods",
+      "tags": [
+        "spatial",
+        "imaging",
+        "single cell"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03310-8",
+        "https://doi.org/10.1038/s41592-026-03310-8",
+        "https://api.crossref.org/works/10.1038/s41592-026-03310-8"
+      ],
+      "doi": "10.1038/s41592-026-03310-8",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-19",
+      "id": "711bec2c-6424-4844-a0c5-53bd1470495b"
+    },
+    {
+      "title": "De novo peptide benchmark identifies limits imposed by missing fragments",
+      "summary": "A comparison of eight de novo peptide-sequencing models across three datasets examines where sequence errors arise. The study highlights missing fragment information as a major limitation and helps distinguish improvements in modeling from constraints inherent to the spectra.",
+      "url": "https://www.nature.com/articles/s41592-026-03301-9",
+      "publication_date": "2026-11-03",
+      "source": "Nature Methods",
+      "tags": [
+        "proteomics",
+        "mass spectrometry",
+        "benchmarking"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03301-9",
+        "https://doi.org/10.1038/s41592-026-03301-9",
+        "https://api.crossref.org/works/10.1038/s41592-026-03301-9"
+      ],
+      "doi": "10.1038/s41592-026-03301-9",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-03",
+      "id": "3a5ea4ad-c3fd-4319-924d-9603fe2e5308"
+    },
+    {
+      "title": "BCR-MERFISH maps antibody-related clone information in tissue",
+      "summary": "BCR-MERFISH combines spatial transcript measurements with B-cell receptor information to study plasma-cell organization in mouse gut. It connects clonal features to tissue context, while its targeted measurements should not be treated as complete receptor sequencing.",
+      "url": "https://www.nature.com/articles/s41592-026-03296-3",
+      "publication_date": "2026-11-10",
+      "source": "Nature Methods",
+      "tags": [
+        "spatial",
+        "immunology",
+        "single cell"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03296-3",
+        "https://doi.org/10.1038/s41592-026-03296-3",
+        "https://api.crossref.org/works/10.1038/s41592-026-03296-3"
+      ],
+      "doi": "10.1038/s41592-026-03296-3",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-10",
+      "id": "d9110bb3-2a18-4c9c-b788-60ab174c26d0"
+    },
+    {
+      "title": "DIRAC integrates spatial multi-omics with geometric deep learning",
+      "summary": "DIRAC uses geometric deep learning for spatial multi-omics integration and domain annotation across datasets. Brain disease and tumor examples illustrate its use in identifying tissue organization, with transfer performance dependent on the modalities and reference domains available.",
+      "url": "https://www.nature.com/articles/s41592-026-03282-9",
+      "publication_date": "2026-11-05",
+      "source": "Nature Methods",
+      "tags": [
+        "spatial",
+        "multi-omics",
+        "deep learning"
+      ],
+      "primary_category": "AI & Machine Learning",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03282-9",
+        "https://doi.org/10.1038/s41592-026-03282-9",
+        "https://api.crossref.org/works/10.1038/s41592-026-03282-9",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03282-9&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03282-9",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-05",
+      "id": "bbccc679-6129-4ddf-8d23-817b73310065"
+    },
+    {
+      "title": "tRIBO-seq profiles ribosome-associated tRNAs with nanopore sequencing",
+      "summary": "tRIBO-seq measures ribosome-associated tRNAs using nanopore sequencing, connecting abundance and modification information with translation-related states. It extends the information available beyond bulk tRNA measurements, but captures a selected ribosome-associated population.",
+      "url": "https://www.nature.com/articles/s41592-026-03277-6",
+      "publication_date": "2026-11-02",
+      "source": "Nature Methods",
+      "tags": [
+        "Ribo-seq",
+        "RNA modifications",
+        "sequencing"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03277-6",
+        "https://doi.org/10.1038/s41592-026-03277-6",
+        "https://api.crossref.org/works/10.1038/s41592-026-03277-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03277-6&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03277-6",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-02",
+      "id": "eb93e98b-9876-4339-bb93-7bdef3eea833"
+    },
+    {
+      "title": "abcFISH enables multiplexed circular-RNA imaging",
+      "summary": "abcFISH uses back-splice-junction targeting and amplification to visualize circular RNAs in cells. The approach supports localization and colocalization studies that complement sequencing, with probe specificity and assay validation remaining essential.",
+      "url": "https://www.nature.com/articles/s41592-026-03299-0",
+      "publication_date": "2026-11-05",
+      "source": "Nature Methods",
+      "tags": [
+        "RNA",
+        "imaging",
+        "spatial"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03299-0",
+        "https://doi.org/10.1038/s41592-026-03299-0",
+        "https://api.crossref.org/works/10.1038/s41592-026-03299-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03299-0&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03299-0",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-05",
+      "id": "784a4910-2a5a-44ce-b913-b5f37835fd68"
+    },
+    {
+      "title": "Review compares computational cell–cell communication methods",
+      "summary": "This review organizes 161 computational methods for studying cell–cell communication from single-cell data. Its comparison of modeling strategies and limitations helps teams select methods for tumor-microenvironment analysis without treating inferred signaling as experimentally proven communication.",
+      "url": "https://www.nature.com/articles/s41592-026-03287-4",
+      "publication_date": "2026-11-20",
+      "source": "Nature Methods",
+      "tags": [
+        "single cell",
+        "tumor microenvironment",
+        "methods"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03287-4",
+        "https://doi.org/10.1038/s41592-026-03287-4",
+        "https://api.crossref.org/works/10.1038/s41592-026-03287-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03287-4&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03287-4",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-20",
+      "id": "fdb50fc0-8216-403c-9bbf-91b4ef9412f4"
+    },
+    {
+      "title": "MACH2 represents uncertainty in metastatic migration histories",
+      "summary": "MACH2 reconstructs alternative optimal metastatic migration histories rather than reporting only one parsimonious solution. Its cancer analyses illustrate how uncertainty in inferred routes can be separated from more consistent migration events, subject to the underlying phylogenetic and sampling assumptions.",
+      "url": "https://www.nature.com/articles/s41592-026-03321-5",
+      "publication_date": "2026-11-19",
+      "source": "Nature Methods",
+      "tags": [
+        "cancer",
+        "phylogenetics",
+        "methods"
+      ],
+      "primary_category": "Cancer Research",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03321-5",
+        "https://doi.org/10.1038/s41592-026-03321-5",
+        "https://api.crossref.org/works/10.1038/s41592-026-03321-5"
+      ],
+      "doi": "10.1038/s41592-026-03321-5",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-19",
+      "id": "5905ca10-b16b-4a4c-898b-b33eabee8e19"
+    },
+    {
+      "title": "Review assesses protein foundation models for evolutionary analysis",
+      "summary": "This review examines how protein foundation models can support evolutionary analyses and how they relate to established sequence-alignment approaches. It provides a guide to opportunities and limitations rather than evidence that learned representations replace traditional evolutionary inference.",
+      "url": "https://www.nature.com/articles/s41592-026-03304-6",
+      "publication_date": "2026-11-18",
+      "source": "Nature Methods",
+      "tags": [
+        "AI",
+        "phylogenetics",
+        "proteomics"
+      ],
+      "primary_category": "AI & Machine Learning",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03304-6",
+        "https://doi.org/10.1038/s41592-026-03304-6",
+        "https://api.crossref.org/works/10.1038/s41592-026-03304-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03304-6&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03304-6",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-18",
+      "id": "b3e24ac4-a4f1-4746-bf01-8790e23f749f"
+    },
+    {
+      "title": "GeneSPOT compares spatial gene relationships across conditions",
+      "summary": "GeneSPOT uses optimal transport to investigate spatial relationships between genes across samples and conditions. The gene-centered approach complements expression-level comparisons and can help identify changes in tissue organization, with interpretations dependent on spatial sampling and measurement quality.",
+      "url": "https://www.nature.com/articles/s41592-026-03308-2",
+      "publication_date": "2026-11-09",
+      "source": "Nature Methods",
+      "tags": [
+        "spatial",
+        "RNA-seq",
+        "methods"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03308-2",
+        "https://doi.org/10.1038/s41592-026-03308-2",
+        "https://api.crossref.org/works/10.1038/s41592-026-03308-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03308-2&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03308-2",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-09",
+      "id": "d135ae33-3db0-4589-aa28-25ca79ba6716"
+    },
+    {
+      "title": "EpiPHR combines locus-specific chromatin measurements with spatial context",
+      "summary": "EpiPHR measures combinations of chromatin marks at many genomic loci while preserving three-dimensional nuclear organization. The technology offers a way to connect regulatory states with physical context, with targeted coverage and assay performance defining what can be inferred.",
+      "url": "https://www.nature.com/articles/s41592-026-03253-0",
+      "publication_date": "2026-11-05",
+      "source": "Nature Methods",
+      "tags": [
+        "gene regulation",
+        "multi-omics",
+        "imaging"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03253-0",
+        "https://doi.org/10.1038/s41592-026-03253-0",
+        "https://api.crossref.org/works/10.1038/s41592-026-03253-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03253-0&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03253-0",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-05",
+      "id": "0430aff1-32fa-4911-a1be-1d6411eec91d"
+    },
+    {
+      "title": "Review maps multimodal approaches for profiling organoids",
+      "summary": "This review surveys how complementary molecular and imaging measurements can characterize organoid systems. It is useful for planning experiments that connect cell states with tissue organization, while organoid measurements still require validation against the biological system being modeled.",
+      "url": "https://www.nature.com/articles/s41592-026-03320-6",
+      "publication_date": "2026-11-11",
+      "source": "Nature Methods",
+      "tags": [
+        "multi-omics",
+        "imaging",
+        "single cell"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03320-6",
+        "https://doi.org/10.1038/s41592-026-03320-6",
+        "https://api.crossref.org/works/10.1038/s41592-026-03320-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41592-026-03320-6&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03320-6",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-11",
+      "id": "200a3921-05e0-4d8c-9463-420e4c6aa49d"
+    },
+    {
+      "title": "spotGLM and SPARROW test spatial molecular differences",
+      "summary": "spotGLM and SPARROW support differential analysis of spatial measurements while accounting for mixtures and spatial context. Applications include gene expression, isoform usage and other molecular features, providing tools for comparisons beyond visual inspection of tissue maps.",
+      "url": "https://www.nature.com/articles/s41587-026-03284-0",
+      "publication_date": "2026-11-23",
+      "source": "Nature Biotechnology",
+      "tags": [
+        "spatial",
+        "differential expression",
+        "biostatistics"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41587-026-03284-0",
+        "https://doi.org/10.1038/s41587-026-03284-0",
+        "https://api.crossref.org/works/10.1038/s41587-026-03284-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41587-026-03284-0&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41587-026-03284-0",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-23",
+      "id": "0d69fc04-5045-4250-875f-7abff7c01562"
+    },
+    {
+      "title": "Cas12a double-knockout screen maps DNA-repair genetic interactions",
+      "summary": "A combinatorial Cas12a screen examines genetic interactions among DNA-damage-response genes. The resulting interaction map can prioritize mechanistic and synthetic-lethality experiments, but candidate vulnerabilities are not established cancer treatments.",
+      "url": "https://www.nature.com/articles/s41587-026-03339-2",
+      "publication_date": "2026-11-06",
+      "source": "Nature Biotechnology",
+      "tags": [
+        "cancer",
+        "gene regulation",
+        "drug discovery"
+      ],
+      "primary_category": "Cancer Research",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41587-026-03339-2",
+        "https://doi.org/10.1038/s41587-026-03339-2",
+        "https://api.crossref.org/works/10.1038/s41587-026-03339-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41587-026-03339-2&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41587-026-03339-2",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-06",
+      "id": "4f582aa1-5a26-4d45-911c-2808cf08d2c6"
+    },
+    {
+      "title": "RhoAgent and RDiff combine RNA design with experimental feedback",
+      "summary": "RhoAgent and RDiff apply generative design and experimental feedback to functional RNA engineering. Ribozymes and aptamer examples illustrate the approach, with performance claims limited to the authors’ evaluated design tasks.",
+      "url": "https://www.nature.com/articles/s41587-026-03362-3",
+      "publication_date": "2026-11-19",
+      "source": "Nature Biotechnology",
+      "tags": [
+        "RNA",
+        "sequence design",
+        "AI"
+      ],
+      "primary_category": "AI & Machine Learning",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41587-026-03362-3",
+        "https://doi.org/10.1038/s41587-026-03362-3",
+        "https://api.crossref.org/works/10.1038/s41587-026-03362-3",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41587-026-03362-3&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41587-026-03362-3",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-19",
+      "id": "c25c0734-105a-418b-a871-3b484fcd436c"
+    },
+    {
+      "title": "Pan-cancer atlas identifies conserved tumor-microenvironment programs",
+      "summary": "An analysis of public single-cell datasets compares stromal and immune programs across 42 cancer types and more than 2,000 human and mouse tumors. The accompanying atlas and scTME software support cross-study exploration of conserved tumor responses, without establishing a universal therapeutic target.",
+      "url": "https://www.nature.com/articles/s41586-026-11270-4",
+      "publication_date": "2026-11-18",
+      "source": "Nature",
+      "tags": [
+        "tumor microenvironment",
+        "cell atlas",
+        "single cell"
+      ],
+      "primary_category": "Cancer Research",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41586-026-11270-4",
+        "https://doi.org/10.1038/s41586-026-11270-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41586-026-11270-4&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41586-026-11270-4",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-18",
+      "id": "fe223092-d829-4e52-919c-f39c2f68366f"
+    },
+    {
+      "title": "Longitudinal breast multi-omics links cell states to endocrine response",
+      "summary": "Single-cell expression, immune-receptor and enhancer measurements from 25 patients characterize responses to neoadjuvant aromatase inhibition. Associations with regulatory programs and immune states generate hypotheses about sensitivity and resistance, with the cohort size limiting clinical generalization.",
+      "url": "https://www.nature.com/articles/s41588-026-02811-8",
+      "publication_date": "2026-11-04",
+      "source": "Nature genetics",
+      "tags": [
+        "cancer",
+        "single cell",
+        "multi-omics",
+        "drug resistance"
+      ],
+      "primary_category": "Cancer Research",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41588-026-02811-8",
+        "https://doi.org/10.1038/s41588-026-02811-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41588-026-02811-8&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41588-026-02811-8",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-04",
+      "id": "7f2e0776-4bda-4798-afe2-f175acb7dd2c"
+    },
+    {
+      "title": "Preprint: plate design can confound single-cell perturbation benchmarks",
+      "summary": "This preprint examines how technical structure in perturbation screens can be mistaken for donor variation or predictive model performance. Its design-aware analyses emphasize appropriate controls and evaluation splits before claiming that a model generalizes biological responses.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764088v1",
+      "publication_date": "2026-11-06",
+      "source": "bioRxiv",
+      "tags": [
+        "single cell",
+        "benchmarking",
+        "reproducibility",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.04.764088v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.04.764088"
+      ],
+      "doi": "10.64898/2026.11.04.764088",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-06",
+      "id": "1cb5bfc9-06b0-41da-863f-92700524d4e1"
+    },
+    {
+      "title": "Preprint: virtual knockout rankings can reflect network structure rather than causality",
+      "summary": "A benchmark preprint tests whether several zero-shot virtual-knockout approaches recover causal genes from observational single-cell data. The findings caution that strong-looking rankings may reflect network properties, reinforcing the need for perturbation-based validation.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.21.768293v1",
+      "publication_date": "2026-11-23",
+      "source": "bioRxiv",
+      "tags": [
+        "single cell",
+        "causal inference",
+        "benchmarking",
+        "preprint"
+      ],
+      "primary_category": "AI & Machine Learning",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.21.768293v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.21.768293"
+      ],
+      "doi": "10.64898/2026.11.21.768293",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-23",
+      "id": "3c78494f-f3d5-4f39-ad4a-380ad9302dac"
+    },
+    {
+      "title": "Preprint: Spindle indexes spatial gene coexpression for rapid queries",
+      "summary": "Spindle compresses spatial coexpression information to support repeated gene-relationship queries in large datasets. The preprint reports computational advantages on evaluated datasets, with approximation quality and performance requiring assessment for new applications.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766059v1",
+      "publication_date": "2026-11-13",
+      "source": "bioRxiv",
+      "tags": [
+        "spatial",
+        "RNA-seq",
+        "optimization",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.12.766059v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.12.766059"
+      ],
+      "doi": "10.64898/2026.11.12.766059",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-13",
+      "id": "ee831564-5b64-4d9f-9d4f-0c191f49978a"
+    },
+    {
+      "title": "Preprint: ImmunoCARAtlas integrates single-cell CAR-T study data",
+      "summary": "ImmunoCARAtlas brings together single-cell data from hundreds of patients and links immune states with available treatment-response information. The preprint provides a resource for comparative CAR-T research, but retrospective associations do not constitute a validated response predictor.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768526v1",
+      "publication_date": "2026-11-28",
+      "source": "bioRxiv",
+      "tags": [
+        "immunotherapy",
+        "single cell",
+        "cell atlas",
+        "preprint"
+      ],
+      "primary_category": "Cancer Research",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.23.768526v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768526"
+      ],
+      "doi": "10.64898/2026.11.23.768526",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-28",
+      "id": "9613e457-6e6a-4575-b2bf-dc2bcea4843d"
+    },
+    {
+      "title": "Preprint: IDC tests changes in within-donor gene covariance",
+      "summary": "IDC compares within-donor covariance patterns to identify cell populations affected by a condition. Simulations and disease examples suggest a complement to mean-expression testing, with findings dependent on sampling and statistical assumptions.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.06.764894v1",
+      "publication_date": "2026-11-09",
+      "source": "bioRxiv",
+      "tags": [
+        "single cell",
+        "biostatistics",
+        "methods",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.06.764894v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.06.764894"
+      ],
+      "doi": "10.64898/2026.11.06.764894",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-09",
+      "id": "df6f4742-bc57-4091-af50-228c152345ec"
+    },
+    {
+      "title": "Preprint: RNA-seq simulator rankings depend on the evaluation task",
+      "summary": "A preprint compares seven bulk RNA-seq simulation methods across several real datasets and multiple fidelity criteria. It argues for selecting simulators according to the intended benchmark rather than treating one overall ranking as universally applicable.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.25.768677v1",
+      "publication_date": "2026-11-28",
+      "source": "bioRxiv",
+      "tags": [
+        "RNA-seq",
+        "simulation",
+        "benchmarking",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.25.768677v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.25.768677"
+      ],
+      "doi": "10.64898/2026.11.25.768677",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-28",
+      "id": "b137bca0-4669-44f5-bbd7-b846fa9a3ede"
+    },
+    {
+      "title": "Preprint: Pycea and TreeData bring lineage trees into scverse workflows",
+      "summary": "Pycea and TreeData connect lineage-tree data with AnnData-oriented analysis and visualization. The preprint describes tools for clade and ancestral-state analyses, offering a route to combine cell relationships with molecular measurements.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.30.763227v1",
+      "publication_date": "2026-11-01",
+      "source": "bioRxiv",
+      "tags": [
+        "single cell",
+        "phylogenetics",
+        "python",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.10.30.763227v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.30.763227"
+      ],
+      "doi": "10.64898/2026.10.30.763227",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-01",
+      "id": "561118b2-93e5-48c8-97c2-7fd438a6622b"
+    },
+    {
+      "title": "Preprint: cell-label errors can inflate spatial niche claims",
+      "summary": "This preprint examines how annotation mistakes propagate into apparent cell-neighborhood relationships. Its nichepeek workflow and count-splitting analyses encourage sensitivity checks before interpreting spatial enrichment as a biological niche.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768633v1",
+      "publication_date": "2026-11-26",
+      "source": "bioRxiv",
+      "tags": [
+        "spatial",
+        "cell annotation",
+        "quality control",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.23.768633v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768633"
+      ],
+      "doi": "10.64898/2026.11.23.768633",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-26",
+      "id": "8937a09e-adf8-44c3-88c4-d4fc06497551"
+    },
+    {
+      "title": "Preprint: SampleDisco harmonizes sample-level single-cell comparisons",
+      "summary": "SampleDisco combines multiresolution cell composition with reference-relative profiles to compare samples across datasets and modalities. The preprint proposes a sample-centered analysis strategy, whose robustness depends on reference quality and cross-study differences.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769813v1",
+      "publication_date": "2026-11-30",
+      "source": "bioRxiv",
+      "tags": [
+        "single cell",
+        "multi-omics",
+        "batch correction",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.27.769813v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.27.769813"
+      ],
+      "doi": "10.64898/2026.11.27.769813",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-30",
+      "id": "29773d41-ce85-4794-9b87-70a30f7c72d9"
+    },
+    {
+      "title": "Preprint: GASTONVI models spatial gradients across samples",
+      "summary": "GASTONVI uses a variational model to learn spatial axes and molecular gradients across multiple samples and modalities. Disease and tissue examples illustrate differential-gradient analysis, with inferred spatial structure requiring biological interpretation and validation.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.24.769044v1",
+      "publication_date": "2026-11-25",
+      "source": "bioRxiv",
+      "tags": [
+        "spatial",
+        "multi-omics",
+        "machine learning",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.24.769044v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.769044"
+      ],
+      "doi": "10.64898/2026.11.24.769044",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-25",
+      "id": "6e2ef82c-d3ed-4d73-90f4-7a1f623900fe"
+    },
+    {
+      "title": "Preprint: ProClust tests whether single-cell clusters are statistically supported",
+      "summary": "ProClust uses projection-based tests under a log-concave null model to assess proposed clusters and merge unsupported subdivisions. The preprint provides an R implementation for checking cluster resolution, while its statistical guarantees depend on the stated assumptions.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.08.764985v1",
+      "publication_date": "2026-11-10",
+      "source": "bioRxiv",
+      "tags": [
+        "single cell",
+        "biostatistics",
+        "R",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.08.764985v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.08.764985"
+      ],
+      "doi": "10.64898/2026.11.08.764985",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-10",
+      "id": "12885862-3087-433b-b86b-141c9b176477"
+    },
+    {
+      "title": "Preprint: spicyR v2 extends cohort-level spatial association testing",
+      "summary": "spicyR v2 develops patient-level tests of spatial colocalization that account for image properties and measurement precision. Benchmarks and power-planning examples support cohort design, with reported advantages still requiring independent evaluation.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.17.767438v1",
+      "publication_date": "2026-11-18",
+      "source": "bioRxiv",
+      "tags": [
+        "spatial",
+        "biostatistics",
+        "R",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.17.767438v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767438"
+      ],
+      "doi": "10.64898/2026.11.17.767438",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-18",
+      "id": "590f927c-49eb-4a3a-bd9c-cefc96bae91c"
+    },
+    {
+      "title": "Preprint: RapidGLM accelerates count-regression workflows",
+      "summary": "RapidGLM implements count-regression routines in C++ with interfaces for common research workflows. The preprint reports speed improvements while comparing results with established methods; teams should validate numerical agreement on their own analyses before migration.",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.18.767389v1",
+      "publication_date": "2026-11-19",
+      "source": "bioRxiv",
+      "tags": [
+        "differential expression",
+        "optimization",
+        "RNA-seq",
+        "preprint"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.18.767389v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.18.767389"
+      ],
+      "doi": "10.64898/2026.11.18.767389",
+      "version": "1",
+      "access": "Official bioRxiv API author abstract",
+      "paper_date": "2026-11-19",
+      "id": "38c5f40b-edc2-4192-927d-a474c45831f1"
+    },
+    {
+      "title": "A practical taxonomy helps choose false-discovery-rate controls",
+      "summary": "This methods commentary organizes false-discovery-rate procedures by how their null references are constructed and shared across features. It connects sequencing and mass-spectrometry conventions to help researchers choose and sanity-check an appropriate procedure for their study design.",
+      "url": "https://www.nature.com/articles/s41587-026-03379-8",
+      "publication_date": "2026-11-13",
+      "source": "Nature Biotechnology",
+      "tags": [
+        "biostatistics",
+        "methods",
+        "proteomics"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41587-026-03379-8",
+        "https://doi.org/10.1038/s41587-026-03379-8",
+        "https://api.crossref.org/works/10.1038/s41587-026-03379-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41587-026-03379-8&format=json&resultType=core",
+        "https://jsb-lab.org/wp-content/uploads/2026/11/s41587-026-03379-8.pdf"
+      ],
+      "doi": "10.1038/s41587-026-03379-8",
+      "access": "Author-hosted full text; Crossref online date",
+      "paper_date": "2026-11-13",
+      "id": "a9d092f8-8200-4cd0-9b5e-d90e6560fc35"
+    },
+    {
+      "title": "uv 0.13.10 strengthens lockfile and wheel validation",
+      "summary": "uv 0.13.10 validates that locked dependency requirements match package versions and reports missing lockfile entries. It also rejects inconsistent wheel ZIP metadata and addresses a security advisory, making this a consequential reproducibility and installation-integrity update.",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.13.10",
+      "publication_date": "2026-11-24",
+      "source": "uv official releases",
+      "tags": [
+        "uv",
+        "python",
+        "reproducibility",
+        "security"
+      ],
+      "primary_category": "Security",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/astral-sh/uv/releases/tag/0.13.10"
+      ],
+      "version": "0.13.10",
+      "availability": "stable",
+      "access": "Official dated release notes",
+      "id": "f4eec6fe-b8b3-4700-8463-1d4fc6e27426"
+    },
+    {
+      "title": "Nextflow 26.10.7 updates GPU and cloud execution handling",
+      "summary": "Nextflow 26.10.7 includes fixes affecting CUDA accelerator handling, Wave prefetching and Azure identity behavior. These changes are relevant to teams validating reproducible workflow execution across containerized GPU and cloud environments.",
+      "url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.7",
+      "publication_date": "2026-11-20",
+      "source": "nextflow official releases",
+      "tags": [
+        "Nextflow",
+        "workflows",
+        "reproducibility"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.7"
+      ],
+      "version": "v26.10.7",
+      "availability": "stable",
+      "access": "Official dated release notes",
+      "id": "85bbaf33-5f6a-45d9-9a77-3ec4c1d53f71"
+    },
+    {
+      "title": "Positron November release adds an Object Explorer",
+      "summary": "Positron adds an Object Explorer for nested R lists, Python dictionaries, model objects and JSON, complementing its tabular Data Explorer. The release also improves project environment selection, helping analysts inspect complex results and work in the intended interpreter.",
+      "url": "https://github.com/posit-dev/positron/releases/tag/2026.11.0-308",
+      "publication_date": "2026-11-05",
+      "source": "positron official releases",
+      "tags": [
+        "Positron",
+        "R",
+        "python",
+        "data analysis"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/posit-dev/positron/releases/tag/2026.11.0-308"
+      ],
+      "version": "2026.11.0-308",
+      "availability": "stable",
+      "access": "Official dated release notes",
+      "id": "928625c1-d6d2-4cdd-9dab-1c9c8ea9c84d"
+    },
+    {
+      "title": "Codex CLI 0.172 preserves workspace permissions when resuming",
+      "summary": "Codex CLI 0.172 restores saved sandbox permissions, working directories and workspace roots when resuming execution unless explicitly overridden. It also adds per-connected-tool approval-reviewer configuration and improves remote-session path handling, making these changes relevant to controlled coding workflows.",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
+      "publication_date": "2026-11-24",
+      "source": "codex official releases",
+      "tags": [
+        "Codex",
+        "cli",
+        "agents",
+        "security"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/openai/codex/releases/tag/rust-v0.172.0"
+      ],
+      "version": "rust-v0.172.0",
+      "availability": "stable",
+      "access": "Official dated release notes",
+      "id": "b458e777-7e3c-4ccb-bfd1-6ccb60747997"
+    },
+    {
+      "title": "Claude Code 2.1.321 fixes OAuth and file-permission issues",
+      "summary": "Claude Code 2.1.321 fixes cases involving OAuth secrets sent across redirects and file operations evaluated against the wrong location or permission rules. It also corrects notebook-editing behavior on network paths, making the release relevant to teams using coding agents with research files and connected tools.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
+      "publication_date": "2026-11-09",
+      "source": "claudecode official releases",
+      "tags": [
+        "Claude Code",
+        "security",
+        "agents"
+      ],
+      "primary_category": "Security",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.321"
+      ],
+      "version": "v2.1.321",
+      "availability": "stable",
+      "access": "Official dated release notes",
+      "id": "808532ef-6ced-464b-987e-4a5e94f92b08"
+    },
+    {
+      "title": "Scanpy 1.13 introduces new analysis APIs and integration tools",
+      "summary": "Scanpy 1.13 adds native Harmony and BBKNN support alongside new data-access APIs and deprecations that may require workflow updates. Its opt-in V2 preview includes additional plotting and statistical capabilities; preview behavior should be distinguished from the stable default API when migrating analyses.",
+      "url": "https://github.com/scverse/scanpy/releases/tag/1.13.0",
+      "publication_date": "2026-11-13",
+      "source": "scanpy official releases",
+      "tags": [
+        "Scanpy",
+        "single cell",
+        "python"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/scverse/scanpy/releases/tag/1.13.0"
+      ],
+      "version": "1.13.0",
+      "availability": "stable",
+      "access": "Official dated release notes",
+      "id": "cca1b061-89a0-4da5-8cf0-cba147bf3ad9"
+    },
+    {
+      "title": "Polars 2.2 expands streaming joins and changes string and SQL behavior",
+      "summary": "Polars 2.2 extends streaming and out-of-core processing, including spillable join execution, alongside broader SQL functionality. Changes to string-position semantics and SQL table operations warrant regression checks before upgrading established data pipelines.",
+      "url": "https://github.com/pola-rs/polars/releases/tag/py-2.2.0",
+      "publication_date": "2026-11-24",
+      "source": "polars official releases",
+      "tags": [
+        "Polars",
+        "python",
+        "SQL",
+        "data analysis"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/pola-rs/polars/releases/tag/py-2.2.0"
+      ],
+      "version": "py-2.2.0",
+      "availability": "stable",
+      "access": "Official dated release notes",
+      "id": "fbec0384-5b0b-4c70-8a51-54d9bd59b63b"
+    },
+    {
+      "title": "DuckDB 2.0.1 fixes query correctness and secret redaction",
+      "summary": "DuckDB 2.0.1 corrects array comparison behavior in ANY and ALL queries and fixes handling of Parquet statistics for all-null row groups. It also redacts refresh information in safe-mode secret output, making the patch relevant to analytical correctness and credential handling.",
+      "url": "https://github.com/duckdb/duckdb/releases/tag/v2.0.1",
+      "publication_date": "2026-11-20",
+      "source": "duckdb official releases",
+      "tags": [
+        "DuckDB",
+        "SQL",
+        "security",
+        "data analysis"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/duckdb/duckdb/releases/tag/v2.0.1"
+      ],
+      "version": "v2.0.1",
+      "availability": "stable",
+      "access": "Official dated release notes",
+      "id": "bc7a1ba7-4f80-4d3e-a2b9-335205aa4ade"
+    },
+    {
+      "title": "RStudio November release checks project R versions and renv restoration",
+      "summary": "RStudio Desktop now detects when a project requests a different R version and can offer to install or switch through rig. It also offers renv restoration for an empty project library, reducing setup friction while helping analysts recreate the intended environment.",
+      "url": "https://docs.posit.co/ide/news/index.html#rstudio-2026.11.0",
+      "publication_date": "2026-11-12",
+      "source": "Posit release notes",
+      "tags": [
+        "RStudio",
+        "R",
+        "renv",
+        "reproducibility"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://docs.posit.co/ide/news/index.html"
+      ],
+      "access": "Official announcement or original full post",
+      "id": "07a1fca9-bfac-4a6f-bd4d-1949e9b4976d"
+    },
+    {
+      "title": "VS Code 1.148 improves remote agent workspace management",
+      "summary": "VS Code 1.148 adds cleanup of inactive agent worktrees on remote hosts and improvements to agent chat responsiveness. Keep-awake behavior remains a preview, while sandbox profiles and automatic Dev Container creation are experimental, so those features require separate evaluation before routine use.",
+      "url": "https://code.visualstudio.com/updates/v1_148",
+      "publication_date": "2026-11-25",
+      "source": "VS Code release notes",
+      "tags": [
+        "VS Code",
+        "agents",
+        "workflows"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://code.visualstudio.com/updates/v1_148"
+      ],
+      "access": "Official announcement or original full post",
+      "id": "e3788715-e697-4b20-a685-f6edd3698145"
+    },
+    {
+      "title": "GPT-6.2 starts rolling out in the ChatGPT chat tab",
+      "summary": "OpenAI announced a ChatGPT chat-tab rollout of GPT-6.2 for Plus, Pro, Business and Enterprise, with Enterprise access subject to administrator settings. The announcement reports improvements in instruction following and image understanding; it explicitly does not change the models powering Work or Codex.",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publication_date": "2026-11-23",
+      "source": "OpenAI release notes",
+      "tags": [
+        "ChatGPT",
+        "AI",
+        "data analysis"
+      ],
+      "primary_category": "AI & Machine Learning",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ],
+      "access": "Official announcement or original full post",
+      "id": "8b2aeaac-2505-4672-ace3-d75f52c397d7"
+    },
+    {
+      "title": "Claude adds beta file transfers with connected apps",
+      "summary": "Claude can send files to connected apps and save files returned by them in a gradual beta rollout. Access is offered on Pro, Max and Ultra, and on Team and Enterprise when enabled by an owner, making availability and connector permissions important for research document workflows.",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886",
+      "publication_date": "2026-11-24",
+      "source": "Claude release notes",
+      "tags": [
+        "Claude",
+        "agents",
+        "workflows"
+      ],
+      "primary_category": "AI & Machine Learning",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886"
+      ],
+      "access": "Official announcement or original full post",
+      "id": "bf62af92-6736-40e7-a135-62cb6d133cf4"
+    },
+    {
+      "title": "Bioconductor 3.24 expands the R genomics ecosystem",
+      "summary": "Bioconductor 3.24 adds 149 software packages and provides a coordinated release of software, experiment data and annotation resources for R 4.6. It offers a new baseline for reproducible genomics environments, with package-level changes to review before updating existing workflows.",
+      "url": "https://bioconductor.org/news/bioc_3_24_release/",
+      "publication_date": "2026-11-25",
+      "source": "Bioconductor",
+      "tags": [
+        "Bioconductor",
+        "R",
+        "genomics",
+        "reproducibility"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://bioconductor.org/news/bioc_3_24_release/"
+      ],
+      "access": "Official announcement or original full post",
+      "id": "9bddc02d-9302-4a17-983c-a12d99cce113"
+    },
+    {
+      "title": "mizu previews shared-memory data exchange between R and Python",
+      "summary": "Posit introduces mizu as an experimental approach to sharing data between R and Python processes through shared memory. The project may reduce copying in local mixed-language workflows, but its preview status and developer-reported performance call for workload-specific validation.",
+      "url": "https://opensource.posit.co/blog/2026-11-05_mizu-0-1-0/",
+      "publication_date": "2026-11-05",
+      "source": "Posit Open Source Blog",
+      "tags": [
+        "R",
+        "python",
+        "optimization"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-05_mizu-0-1-0/"
+      ],
+      "access": "Official announcement or original full post",
+      "id": "f6780454-dec5-4bd2-bb3e-ebcf02934547"
+    },
+    {
+      "title": "Tutorial compares data-validation libraries for Polars",
+      "summary": "This practical comparison surveys several libraries for validating Polars data, with examples of schema and value checks. It helps teams choose a validation approach for analysis pipelines rather than treating a fast dataframe engine as a substitute for data-quality checks.",
+      "url": "https://opensource.posit.co/blog/2026-11-30_validation-libs-2026/",
+      "publication_date": "2026-11-30",
+      "source": "Posit Open Source Blog",
+      "tags": [
+        "Polars",
+        "python",
+        "quality control"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-30_validation-libs-2026/"
+      ],
+      "access": "Official announcement or original full post",
+      "id": "e540389e-208a-4914-9dc9-10ceda18ed2a"
+    },
+    {
+      "title": "Shiny for R 1.15 improves development and reconnection workflows",
+      "summary": "Shiny for R 1.15 makes automatic reload the default and adds a bundled skill for coding assistants. Reconnection fixes also address application behavior, making the release relevant to teams maintaining interactive analytical tools.",
+      "url": "https://opensource.posit.co/blog/2026-11-23_shiny-r-1-15/",
+      "publication_date": "2026-11-23",
+      "source": "Posit Open Source Blog",
+      "tags": [
+        "Shiny",
+        "R",
+        "development"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-23_shiny-r-1-15/"
+      ],
+      "access": "Official announcement or original full post",
+      "id": "f78559ec-af48-4c91-8bb1-bc99bbc6ee27"
+    },
+    {
+      "title": "S7 1.0 advances R object-system interoperability",
+      "summary": "S7 1.0 adds support for inheriting from S4 classes and improves object construction and memory behavior. These changes are useful for package authors connecting newer interfaces with established R and Bioconductor class systems.",
+      "url": "https://opensource.posit.co/blog/2026-11-20_s7-1-0-0/",
+      "publication_date": "2026-11-20",
+      "source": "Posit Open Source Blog",
+      "tags": [
+        "R",
+        "development",
+        "Bioconductor"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-20_s7-1-0-0/"
+      ],
+      "access": "Official announcement or original full post",
+      "id": "a9a15872-8888-4b79-8d67-b263834bca71"
+    },
+    {
+      "title": "censored 0.4 extends survival-model options in tidymodels",
+      "summary": "censored 0.4 adds survival-forest support through ranger and randomForestSRC and a null-model option. The release broadens reproducible survival-analysis comparisons and improves tuning workflows, with model suitability still determined by study design and censoring assumptions.",
+      "url": "https://opensource.posit.co/blog/2026-11-20_censored-0-4-0/",
+      "publication_date": "2026-11-20",
+      "source": "Posit Open Source Blog",
+      "tags": [
+        "R",
+        "biostatistics",
+        "machine learning"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-20_censored-0-4-0/"
+      ],
+      "access": "Official announcement or original full post",
+      "id": "eadd16c9-3233-41f8-8e10-51fd7618a87e"
+    },
+    {
+      "title": "commons 0.2 adds R workflows for reusable agent context",
+      "summary": "The R release of commons 0.2 supports packaging and sharing analytical context and artifacts for use with agents. The announcement separates the available R package from a Python 0.2 release still planned for later, so the two should not be treated as simultaneously available.",
+      "url": "https://opensource.posit.co/blog/2026-11-19_commons-0-2-0/",
+      "publication_date": "2026-11-19",
+      "source": "Posit Open Source Blog",
+      "tags": [
+        "R",
+        "agents",
+        "reproducibility"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-19_commons-0-2-0/"
+      ],
+      "access": "Official announcement or original full post",
+      "id": "e0fdfdbb-7d58-4b61-824c-63b398a2c38c"
+    },
+    {
+      "title": "mvgam 2.0 combines brms observation models with latent dynamics",
+      "summary": "mvgam 2.0 uses brms to specify observation models while adding latent state-space dynamics for time-series analysis. The release supports richer response families and correlated effects, with interface changes to review when migrating version 1 analyses.",
+      "url": "https://ecogambler.netlify.app/blog/mvgam-2/",
+      "publication_date": "2026-11-27",
+      "source": "GAMbler; discovered via R-bloggers",
+      "tags": [
+        "R",
+        "biostatistics",
+        "methods"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://ecogambler.netlify.app/blog/mvgam-2/"
+      ],
+      "access": "Official announcement or original full post",
+      "discovery_url": "https://www.r-bloggers.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+      "id": "95dc353b-b07c-468f-a441-9e4daed59190"
+    },
+    {
+      "title": "Tutorial shows what an average segmentation score can hide",
+      "summary": "A worked R/Python example evaluates a nuclei-segmentation model image by image rather than reporting only mean Dice. It demonstrates checks for split leakage and subgroup failures, providing a practical guide to more informative imaging-model evaluation.",
+      "url": "https://datascienceguts.com/posts/2026-11-06-nuclei-mean-dice/",
+      "publication_date": "2026-11-06",
+      "source": "Data Science Guts; discovered via R-bloggers",
+      "tags": [
+        "imaging",
+        "segmentation",
+        "benchmarking"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://datascienceguts.com/posts/2026-11-06-nuclei-mean-dice/"
+      ],
+      "access": "Official announcement or original full post",
+      "discovery_url": "https://www.r-bloggers.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+      "id": "191c1f0d-c4f3-4923-925a-7fedca6fb8fe"
+    },
+    {
+      "title": "rplatypus rebuilds medical-image deep learning around a shared Python engine",
+      "summary": "The rebuilt rplatypus connects R medical-image workflows to a PyTorch-based Python engine with a shared experiment format. The original post describes GitHub availability, and a November 14 update records CRAN availability; explicit engine versioning and environment isolation aim to improve reproducibility.",
+      "url": "https://datascienceguts.com/posts/2026-11-03-rplatypus/",
+      "publication_date": "2026-11-03",
+      "source": "Data Science Guts; discovered via R-bloggers",
+      "tags": [
+        "R",
+        "python",
+        "imaging",
+        "deep learning"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://datascienceguts.com/posts/2026-11-03-rplatypus/"
+      ],
+      "access": "Official announcement or original full post",
+      "discovery_url": "https://www.r-bloggers.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+      "id": "e437b796-48c4-4368-8178-1e78a2b8c501"
+    },
+    {
+      "title": "Clinical reporting packages move to pharmaverse governance",
+      "summary": "A pharmaverse update documents the migration of clinical reporting and exploration packages including rtables, tern and teal. Released CRAN versions remain usable, while developers are advised to update repository references and use the new issue-tracking locations.",
+      "url": "https://pharmaverse.github.io/blog/posts/2026-11-03-roche-open-source-t/roche-open-source-tlg-packages-move-to-pharmaverse.html",
+      "publication_date": "2026-11-03",
+      "source": "pharmaverse; discovered via R-bloggers",
+      "tags": [
+        "R",
+        "Shiny",
+        "biostatistics"
+      ],
+      "primary_category": "Community",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://pharmaverse.github.io/blog/posts/2026-11-03-roche-open-source-t/roche-open-source-tlg-packages-move-to-pharmaverse.html"
+      ],
+      "access": "Official announcement or original full post",
+      "discovery_url": "https://www.r-bloggers.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+      "id": "cf46656d-ebaa-4dd3-9854-ae55d1cdbde8"
+    },
+    {
+      "title": "Single-cell and spatial atlas maps glioblastoma state transitions",
+      "summary": "A multi-region atlas combines transcriptomic, epigenomic and genomic measurements from 12 glioblastomas to study how cancer-cell states vary across tissue. The study connects developmental-like states with injury and hypoxia programs and tests aspects of the trajectory in experimental models, without establishing a treatment-selection assay.",
+      "url": "https://www.nature.com/articles/s41586-026-11234-8",
+      "publication_date": "2026-11-04",
+      "source": "Nature",
+      "tags": [
+        "single cell",
+        "spatial",
+        "multi-omics",
+        "cancer"
+      ],
+      "primary_category": "Cancer Research",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41586-026-11234-8",
+        "https://doi.org/10.1038/s41586-026-11234-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41586-026-11234-8&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41586-026-11234-8",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-04",
+      "id": "c0899df4-0301-4928-8ccd-e62a060b9860"
+    },
+    {
+      "title": "Breast tumor profiling identifies basal-like epigenetic states within luminal cancers",
+      "summary": "Single-cell epigenetic profiling identifies a recurring basal-like population within treatment-naive luminal breast tumors. Related blood measurements suggest a route toward epigenetic biomarker research, but the reported associations should not be treated as a validated screening or prognostic test.",
+      "url": "https://www.nature.com/articles/s41586-026-11230-y",
+      "publication_date": "2026-11-11",
+      "source": "Nature",
+      "tags": [
+        "cancer",
+        "single cell",
+        "liquid biopsy"
+      ],
+      "primary_category": "Cancer Research",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41586-026-11230-y",
+        "https://doi.org/10.1038/s41586-026-11230-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41586-026-11230-y&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41586-026-11230-y",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-11",
+      "id": "e3f71742-c773-434b-85df-6e51f33d92f8"
+    },
+    {
+      "title": "Spatial multi-omics connects colorectal architecture with cancer cell states",
+      "summary": "A deep-learning framework combines tissue morphology with spatial transcriptomics, multiplex imaging and organoid experiments to study colorectal cancer heterogeneity. The work links architectural changes to cell-state diversification and outcome-associated features, with clinical use requiring further validation.",
+      "url": "https://www.nature.com/articles/s41586-026-11301-0",
+      "publication_date": "2026-11-25",
+      "source": "Nature",
+      "tags": [
+        "cancer",
+        "spatial",
+        "multi-omics",
+        "imaging"
+      ],
+      "primary_category": "Cancer Research",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41586-026-11301-0",
+        "https://doi.org/10.1038/s41586-026-11301-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41586-026-11301-0&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41586-026-11301-0",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-25",
+      "id": "9588467d-8bb5-49ff-9d22-060e1b374806"
+    },
+    {
+      "title": "GlioTrace tracks glioblastoma invasion in living brain slices",
+      "summary": "GlioTrace combines confocal imaging, morphology classification and probabilistic state-transition modeling to track invasion in patient-derived brain-slice models. Six-model experiments reveal context- and treatment-associated changes, offering a research framework rather than a validated predictor of patient response.",
+      "url": "https://www.nature.com/articles/s41467-026-78908-9",
+      "publication_date": "2026-11-02",
+      "source": "Nature communications",
+      "tags": [
+        "cancer",
+        "imaging",
+        "machine learning"
+      ],
+      "primary_category": "Cancer Research",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41467-026-78908-9",
+        "https://doi.org/10.1038/s41467-026-78908-9",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41467-026-78908-9&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41467-026-78908-9",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-02",
+      "id": "6e8a0f88-c6c2-48e8-8c85-ca7cb9175b91"
+    },
+    {
+      "title": "scDORI links glioblastoma regulatory networks with cellular plasticity",
+      "summary": "scDORI infers enhancer-driven regulatory networks from single-nucleus multi-omics and combines these predictions with transcription-factor perturbation experiments. The study identifies mechanisms maintaining low-plasticity states in glioblastoma, with proposed therapeutic targets remaining preclinical.",
+      "url": "https://www.nature.com/articles/s41586-026-11177-0",
+      "publication_date": "2026-11-04",
+      "source": "Nature",
+      "tags": [
+        "cancer",
+        "single cell",
+        "gene regulation",
+        "multi-omics"
+      ],
+      "primary_category": "Cancer Research",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41586-026-11177-0",
+        "https://doi.org/10.1038/s41586-026-11177-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41586-026-11177-0&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41586-026-11177-0",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-04",
+      "id": "6ec1413d-db01-469e-a071-fe3c0f9174e1"
+    },
+    {
+      "title": "MEND uses mRNA-encoded helpers to improve DNA delivery",
+      "summary": "MEND co-delivers mRNAs encoding helper proteins intended to improve DNA transport and intracellular processing. The modular system improves transgene expression in experimental settings, including lipid-nanoparticle delivery, but has not established clinical safety or efficacy.",
+      "url": "https://www.nature.com/articles/s41587-026-03351-6",
+      "publication_date": "2026-11-24",
+      "source": "Nature Biotechnology",
+      "tags": [
+        "RNA",
+        "synthetic biology",
+        "methods"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41587-026-03351-6",
+        "https://doi.org/10.1038/s41587-026-03351-6",
+        "https://api.crossref.org/works/10.1038/s41587-026-03351-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41587-026-03351-6&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41587-026-03351-6",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-24",
+      "id": "cb4a7128-1086-4218-8ad6-52b5a6bd95ce"
+    },
+    {
+      "title": "TRACE expands the enzyme toolkit for recording RNA localization",
+      "summary": "A screen of RNA-modifying enzymes identifies additional ways to record RNA localization and protein interactions, supported by the TRACE analysis pipeline. Proof-of-concept multiplexed measurements extend beyond deaminase-only recording, with specificity and cellular effects still requiring assay-specific validation.",
+      "url": "https://www.nature.com/articles/s41592-026-03306-4",
+      "publication_date": "2026-11-30",
+      "source": "Nature Methods",
+      "tags": [
+        "RNA modifications",
+        "RNA",
+        "molecular recording"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03306-4",
+        "https://doi.org/10.1038/s41592-026-03306-4",
+        "https://api.crossref.org/works/10.1038/s41592-026-03306-4"
+      ],
+      "doi": "10.1038/s41592-026-03306-4",
+      "access": "Publisher abstract and data/code availability retrieved through web search; Crossref online date. Direct page retrieval failed.",
+      "paper_date": "2026-11-30",
+      "id": "f6284256-0cec-4dd6-b42a-6819e31434c0"
+    },
+    {
+      "title": "Ruff 0.17.6 corrects automatic-fix and name-analysis behavior",
+      "summary": "Ruff 0.17.6 fixes an automatic rewrite that could produce invalid syntax for inline try bodies and improves handling of reassigned names. These corrections matter for teams applying automated lint fixes across scientific codebases, where formatting automation should preserve executable behavior.",
+      "url": "https://github.com/astral-sh/ruff/releases/tag/0.17.6",
+      "publication_date": "2026-11-19",
+      "source": "Ruff official releases",
+      "tags": [
+        "Ruff",
+        "python",
+        "quality control"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://github.com/astral-sh/ruff/releases/tag/0.17.6"
+      ],
+      "version": "0.17.6",
+      "availability": "stable",
+      "id": "eecc1d2a-bc36-4957-a4e4-25d1f5272db0"
+    },
+    {
+      "title": "GPT-6.2 Astra and Sol become available in Work and Codex",
+      "summary": "OpenAI announced GPT-6.2 Astra and Sol availability in ChatGPT Work and Codex on November 17. The release offers different model and speed choices for coding and multi-step tasks, with premium speed modes dependent on plan and workspace access.",
+      "url": "https://learn.chatgpt.com/docs/changelog",
+      "publication_date": "2026-11-17",
+      "source": "OpenAI product changelog",
+      "tags": [
+        "AI",
+        "Codex",
+        "agents"
+      ],
+      "primary_category": "AI & Machine Learning",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://learn.chatgpt.com/docs/changelog"
+      ],
+      "access": "Official dated product changelog",
+      "id": "1711ae85-5efc-451c-a3ce-560fb88e4aa0"
+    },
+    {
+      "title": "ISOMPRA separates transcriptional effects from RNA stability changes",
+      "summary": "ISOMPRA compares pre-spliced and spliced reporter RNA to distinguish transcriptional regulation from post-transcriptional effects on stability. Benchmarks and cell-type-specific in vivo examples show why conflating these mechanisms can create misleading variant interpretations.",
+      "url": "https://www.nature.com/articles/s41592-026-03302-8",
+      "publication_date": "2026-11-24",
+      "source": "Nature Methods",
+      "tags": [
+        "gene regulation",
+        "RNA",
+        "methods"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41592-026-03302-8",
+        "https://doi.org/10.1038/s41592-026-03302-8",
+        "https://api.crossref.org/works/10.1038/s41592-026-03302-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41592-026-03302-8&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41592-026-03302-8",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-24",
+      "id": "3fb3ce05-0f76-4001-af0c-34a85165d104"
+    },
+    {
+      "title": "CD7-targeted AAV variant improves T- and NK-cell engineering",
+      "summary": "Directed evolution identifies an AAV variant that improves delivery to T and NK cells and supports several genome-engineering approaches. Cell experiments and mouse tumor models demonstrate preclinical potential, without establishing safety or efficacy in patients.",
+      "url": "https://www.nature.com/articles/s41587-026-03344-5",
+      "publication_date": "2026-11-16",
+      "source": "Nature Biotechnology",
+      "tags": [
+        "immunotherapy",
+        "cancer",
+        "synthetic biology"
+      ],
+      "primary_category": "Technology Platforms",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.nature.com/articles/s41587-026-03344-5",
+        "https://doi.org/10.1038/s41587-026-03344-5",
+        "https://api.crossref.org/works/10.1038/s41587-026-03344-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41587-026-03344-5&format=json&resultType=core"
+      ],
+      "doi": "10.1038/s41587-026-03344-5",
+      "access": "Publisher-deposited online date; author abstract via Europe PMC where available",
+      "paper_date": "2026-11-16",
+      "id": "96887842-842b-4599-b556-716a82016994"
+    },
+    {
+      "title": "UMIche standardizes UMI correction and molecular-count benchmarking",
+      "summary": "UMIche brings multiple UMI deduplication and error-correction approaches into a common analysis platform for bulk and single-cell sequencing. November coverage and project documentation highlight tools for comparing correction choices rather than assuming one algorithm performs best under every error pattern.",
+      "url": "https://www.rna-seqblog.com/umiche-a-umi-centric-analysis-platform-for-enhancing-molecular-quantification-accuracy-in-bulk-and-single-cell-sequencing/",
+      "publication_date": "2026-11-13",
+      "source": "RNA-seq Blog",
+      "tags": [
+        "RNA-seq",
+        "single cell",
+        "quality control"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://www.rna-seqblog.com/umiche-a-umi-centric-analysis-platform-for-enhancing-molecular-quantification-accuracy-in-bulk-and-single-cell-sequencing/",
+        "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+        "https://www.nature.com/articles/s41467-026-79336-5",
+        "https://2003100127.github.io/umiche/"
+      ],
+      "doi": "10.1038/s41467-026-79336-5",
+      "blog_date": "2026-11-13",
+      "paper_date": "2026-11-11",
+      "paper_url": "https://doi.org/10.1038/s41467-026-79336-5",
+      "rna_id": 64258,
+      "access": "Blog full text and official project documentation; publisher search result supplies first-online date",
+      "id": "e46059cc-0b0a-4d43-b453-53d79f20df4f"
+    }
+  ],
+  "source_coverage": [
+    {
+      "source": "RNA-seq Blog",
+      "status": "checked",
+      "detail": "All 26 original November post titles screened; plausible posts read in full. REST API inventory reconciled with X-WP-Total=26 and X-WP-TotalPages=1, one page, 26 unique IDs. Original date and date_gmt agree; treated as UTC. Archive HTML returned 403. Both blog and paper dates retained; modified timestamps not used.",
+      "routes": [
+        {
+          "url": "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+          "final_url": "https://www.rna-seqblog.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1"
+        },
+        {
+          "url": "https://www.rna-seqblog.com/2026/11/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "source": "Nature Methods",
+      "status": "partial",
+      "detail": "All 43 records in publisher-deposited Crossref online-date inventory enumerated and title-screened, all content types. Selected papers verified with author abstracts or public full text. Direct publisher listings/pages returned JavaScript challenges or cookie redirects; this is a metadata fallback, not a claim of completed publisher HTML pagination. Unresolved substantive candidates are listed separately.",
+      "routes": [
+        {
+          "url": "https://api.crossref.org/journals/1548-7091/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000",
+          "final_url": "https://api.crossref.org/journals/1548-7091/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000"
+        },
+        {
+          "url": "https://www.nature.com/nmeth/articles?year=2026&page=1",
+          "final_url": "https://idp.nature.com/transit?redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnmeth%2Farticles%3Fyear%3D2026%26page%3D1&code=c671b069-aed2-4104-830d-b6e6e7be0b39"
+        }
+      ]
+    },
+    {
+      "source": "Nature Biotechnology",
+      "status": "partial",
+      "detail": "All 32 records in publisher-deposited Crossref online-date inventory enumerated and title-screened, all content types. Selected papers verified with author abstracts or public full text. Direct publisher listings/pages returned JavaScript challenges or cookie redirects; this is a metadata fallback, not a claim of completed publisher HTML pagination. Unresolved substantive candidates are listed separately.",
+      "routes": [
+        {
+          "url": "https://api.crossref.org/journals/1087-0156/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000",
+          "final_url": "https://api.crossref.org/journals/1087-0156/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000"
+        },
+        {
+          "url": "https://www.nature.com/nbt/articles?year=2026&page=1",
+          "final_url": "https://www.nature.com/nbt/articles?year=2026&page=1"
+        }
+      ]
+    },
+    {
+      "source": "bioRxiv",
+      "status": "partial",
+      "detail": "Official API pagination completed for genomics (326 version records), cancer biology (306), bioinformatics (942), and systems biology (117): 1,691 version records, 1,586 distinct DOI records after keeping latest in-window versions. Thirteen priority abstracts selected. Broad title filtering is not exhaustive abstract review; the evidence file records the remaining review queue explicitly. All selected records are v1; preprints are labeled.",
+      "routes": [
+        {
+          "url": "https://api.biorxiv.org/details/biorxiv/2026-11-01/2026-11-30/0?category=genomics",
+          "final_url": "https://api.biorxiv.org/details/biorxiv/2026-11-01/2026-11-30/0?category=genomics"
+        },
+        {
+          "url": "https://api.biorxiv.org/details/biorxiv/2026-11-01/2026-11-30/0?category=cancer_biology",
+          "final_url": "https://api.biorxiv.org/details/biorxiv/2026-11-01/2026-11-30/0?category=cancer_biology"
+        },
+        {
+          "url": "https://api.biorxiv.org/details/biorxiv/2026-11-01/2026-11-30/0?category=bioinformatics",
+          "final_url": "https://api.biorxiv.org/details/biorxiv/2026-11-01/2026-11-30/0?category=bioinformatics"
+        },
+        {
+          "url": "https://api.biorxiv.org/details/biorxiv/2026-11-01/2026-11-30/0?category=systems_biology",
+          "final_url": "https://api.biorxiv.org/details/biorxiv/2026-11-01/2026-11-30/0?category=systems_biology"
+        }
+      ]
+    },
+    {
+      "source": "Other Nature journals",
+      "status": "partial",
+      "detail": "Targeted cancer, spatial and single-cell searches plus DOI/Europe PMC verification. Selected Nature, Nature Genetics and Nature Communications studies; no exhaustive journal-wide enumeration.",
+      "routes": [
+        {
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41586-026-11270-4&format=json&resultType=core",
+          "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41586-026-11270-4&format=json&resultType=core"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41588-026-02811-8&format=json&resultType=core",
+          "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41588-026-02811-8&format=json&resultType=core"
+        }
+      ]
+    },
+    {
+      "source": "Science",
+      "status": "partial",
+      "detail": "Direct journal listing was inaccessible. Targeted searches did not establish full November coverage. November RNA-seq Blog coverage of the October DigiFish Science study was verified separately.",
+      "routes": [
+        {
+          "url": "https://www.science.org/toc/sciadv/12/48",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126/science.aeg1125&format=json&resultType=core",
+          "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126/science.aeg1125&format=json&resultType=core"
+        }
+      ]
+    },
+    {
+      "source": "Python Weekly",
+      "status": "partial",
+      "detail": "Archive listed November 5, 12 and 19 issues (770–772); original issue fetches returned 403. No November 26 issue was established. No entry inserted solely from newsletter links.",
+      "routes": [
+        {
+          "url": "https://www.pythonweekly.com/archive/",
+          "final_url": "https://www.pythonweekly.com/archive/"
+        },
+        {
+          "url": "https://www.pythonweekly.com/p/python-weekly-issue-772-november-19-2026",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.pythonweekly.com/p/python-weekly-issue-771-november-12-2026",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.pythonweekly.com/p/python-weekly-issue-770-november-5-2026",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "source": "Planet Python",
+      "status": "partial",
+      "detail": "Current feed contained only November 25–30 (25 items); homepage and feed cannot establish November 1–24 coverage. No new item selected solely from aggregator coverage.",
+      "routes": [
+        {
+          "url": "https://planetpython.org/rss20.xml",
+          "final_url": "https://planetpython.org/rss20.xml"
+        },
+        {
+          "url": "https://planetpython.org/",
+          "final_url": "https://planetpython.org/"
+        }
+      ]
+    },
+    {
+      "source": "R-bloggers",
+      "status": "checked",
+      "detail": "Public WordPress API returned 61 November posts on one page; all titles screened. Four original author posts selected with original dates, which differ from aggregator timestamps in some cases. Other general finance/news/tutorial items were lower priority.",
+      "routes": [
+        {
+          "url": "https://www.r-bloggers.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1",
+          "final_url": "https://www.r-bloggers.com/wp-json/wp/v2/posts?after=2026-10-31T23:59:59&before=2026-12-01T00:00:00&per_page=100&page=1"
+        },
+        {
+          "url": "https://ecogambler.netlify.app/blog/mvgam-2/",
+          "final_url": "https://ecogambler.netlify.app/blog/mvgam-2/"
+        },
+        {
+          "url": "https://datascienceguts.com/posts/2026-11-06-nuclei-mean-dice/",
+          "final_url": "https://datascienceguts.com/posts/2026-11-06-nuclei-mean-dice/"
+        },
+        {
+          "url": "https://datascienceguts.com/posts/2026-11-03-rplatypus/",
+          "final_url": "https://datascienceguts.com/posts/2026-11-03-rplatypus/"
+        },
+        {
+          "url": "https://pharmaverse.github.io/blog/posts/2026-11-03-roche-open-source-t/roche-open-source-tlg-packages-move-to-pharmaverse.html",
+          "final_url": "https://pharmaverse.github.io/blog/posts/2026-11-03-roche-open-source-t/roche-open-source-tlg-packages-move-to-pharmaverse.html"
+        }
+      ]
+    },
+    {
+      "source": "Posit Open Source Blog",
+      "status": "checked",
+      "detail": "November archive screened and 12 posts retrieved. Selected six substantive release/tutorial posts. October Quarto and Positron recaps were not re-dated or duplicated. GreatDocs, cost-monitoring and Assistant auto-mode posts remain lower-priority product coverage; no claim of independent vendor-performance validation.",
+      "routes": [
+        {
+          "url": "https://opensource.posit.co/blog/",
+          "final_url": "https://opensource.posit.co/blog/"
+        },
+        {
+          "url": "https://opensource.posit.co/blog/2026-11-05_mizu-0-1-0/",
+          "final_url": "https://opensource.posit.co/blog/2026-11-05_mizu-0-1-0/"
+        },
+        {
+          "url": "https://opensource.posit.co/blog/2026-11-30_validation-libs-2026/",
+          "final_url": "https://opensource.posit.co/blog/2026-11-30_validation-libs-2026/"
+        },
+        {
+          "url": "https://opensource.posit.co/blog/2026-11-23_shiny-r-1-15/",
+          "final_url": "https://opensource.posit.co/blog/2026-11-23_shiny-r-1-15/"
+        },
+        {
+          "url": "https://opensource.posit.co/blog/2026-11-20_s7-1-0-0/",
+          "final_url": "https://opensource.posit.co/blog/2026-11-20_s7-1-0-0/"
+        },
+        {
+          "url": "https://opensource.posit.co/blog/2026-11-20_censored-0-4-0/",
+          "final_url": "https://opensource.posit.co/blog/2026-11-20_censored-0-4-0/"
+        },
+        {
+          "url": "https://opensource.posit.co/blog/2026-11-19_commons-0-2-0/",
+          "final_url": "https://opensource.posit.co/blog/2026-11-19_commons-0-2-0/"
+        },
+        {
+          "url": "https://opensource.posit.co/blog/2026-11-12_great-docs-general-update/",
+          "final_url": "https://opensource.posit.co/blog/2026-11-12_great-docs-general-update/"
+        },
+        {
+          "url": "https://opensource.posit.co/blog/2026-11-12_ai-newsletter/",
+          "final_url": "https://opensource.posit.co/blog/2026-11-12_ai-newsletter/"
+        },
+        {
+          "url": "https://opensource.posit.co/blog/2026-11-06_ai-newsletter/",
+          "final_url": "https://opensource.posit.co/blog/2026-11-06_ai-newsletter/"
+        },
+        {
+          "url": "https://opensource.posit.co/blog/2026-11-04_glimpse-2026-11/",
+          "final_url": "https://opensource.posit.co/blog/2026-11-04_glimpse-2026-11/"
+        },
+        {
+          "url": "https://opensource.posit.co/blog/2026-11-04_positron-mcp/",
+          "final_url": "https://opensource.posit.co/blog/2026-11-04_positron-mcp/"
+        },
+        {
+          "url": "https://opensource.posit.co/blog/2026-11-02_quarto-1-11/",
+          "final_url": "https://opensource.posit.co/blog/2026-11-02_quarto-1-11/"
+        }
+      ]
+    },
+    {
+      "source": "Bioconductor community blog",
+      "status": "checked",
+      "detail": "November community/translation/workshop updates screened; the major 3.24 software release is selected separately.",
+      "routes": [
+        {
+          "url": "https://blog.bioconductor.org/",
+          "final_url": "https://blog.bioconductor.org/"
+        },
+        {
+          "url": "https://bioconductor.org/news/bioc_3_24_release/",
+          "final_url": "https://bioconductor.org/news/bioc_3_24_release/"
+        }
+      ]
+    },
+    {
+      "source": "scverse blog",
+      "status": "checked",
+      "detail": "November HoloViews preview covered within the Scanpy entry; no duplicate standalone entry.",
+      "routes": [
+        {
+          "url": "https://scverse.org/blog/",
+          "final_url": "https://scverse.org/blog/"
+        },
+        {
+          "url": "https://scanpy.scverse.org/en/stable/release-notes/",
+          "final_url": "https://scanpy.scverse.org/en/stable/release-notes/"
+        }
+      ]
+    },
+    {
+      "source": "nf-core",
+      "status": "partial",
+      "detail": "Blog and three recent posts checked; no exhaustive per-pipeline release enumeration.",
+      "routes": [
+        {
+          "url": "https://nf-co.re/blog",
+          "final_url": "https://nf-co.re/blog"
+        },
+        {
+          "url": "https://nf-co.re/blog/2026/community-milestones",
+          "final_url": "https://nf-co.re/blog/2026/community-milestones"
+        },
+        {
+          "url": "https://nf-co.re/blog/2026/types-and-records",
+          "final_url": "https://nf-co.re/blog/2026/types-and-records"
+        },
+        {
+          "url": "https://nf-co.re/blog/2026/parameter-types",
+          "final_url": "https://nf-co.re/blog/2026/parameter-types"
+        }
+      ]
+    },
+    {
+      "source": "Ming Tang’s blog",
+      "status": "partial",
+      "detail": "Homepage retrieved, but no complete dated November post archive established.",
+      "routes": [
+        {
+          "url": "https://divingintogeneticsandgenomics.com/",
+          "final_url": "https://divingintogeneticsandgenomics.com/"
+        }
+      ]
+    },
+    {
+      "source": "Genome Biology",
+      "status": "partial",
+      "detail": "Direct listing challenge; specific RNA-seq Blog-linked paper checked. No full journal inventory.",
+      "routes": [
+        {
+          "url": "https://genomebiology.biomedcentral.com/articles",
+          "final_url": "https://genomebiology.biomedcentral.com/articles"
+        },
+        {
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186/s13059-026-04234-4&format=json&resultType=core",
+          "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186/s13059-026-04234-4&format=json&resultType=core"
+        }
+      ]
+    },
+    {
+      "source": "BMC Bioinformatics",
+      "status": "inaccessible",
+      "detail": "Listing retrieval did not yield a usable monthly inventory.",
+      "routes": [
+        {
+          "url": "https://bmcbioinformatics.biomedcentral.com/articles",
+          "final_url": "https://link.springer.com/journal/12859/articles"
+        }
+      ]
+    },
+    {
+      "source": "Bioinformatics",
+      "status": "inaccessible",
+      "detail": "OUP listing returned 403.",
+      "routes": [
+        {
+          "url": "https://academic.oup.com/bioinformatics/issue/42/11",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "source": "PLOS Computational Biology",
+      "status": "partial",
+      "detail": "Attempted monthly issue URL returned 404; historical inventory not established.",
+      "routes": [
+        {
+          "url": "https://journals.plos.org/ploscompbiol/issue?id=10.1371/issue.pcbi.v22.i11",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "source": "PyCoder’s Weekly",
+      "status": "inaccessible",
+      "detail": "Direct retrieval failed; no November archive established.",
+      "routes": [
+        {
+          "url": "https://pycoders.com/issues",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    }
+  ],
+  "software_watchlist": [
+    {
+      "product": "Python",
+      "status": "partial",
+      "outcome": "Official download/all-release indexes showed latest stable releases in October. No qualifying November stable release verified; uv lists refreshed interpreter builds, which do not establish Python release dates. Index freshness limits absence claims.",
+      "routes": [
+        {
+          "url": "https://www.python.org/downloads/",
+          "final_url": "https://www.python.org/downloads/"
+        },
+        {
+          "url": "https://www.python.org/downloads/?all=1",
+          "final_url": "https://www.python.org/downloads/?all=1"
+        },
+        {
+          "url": "https://blog.python.org/",
+          "final_url": "https://blog.python.org/"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "product": "R",
+      "status": "partial",
+      "outcome": "R NEWS and announcement archive point to R 4.6.2 on October 29; no November release established. Archive ended October 29, so no-update finding is limited to retrieved records.",
+      "routes": [
+        {
+          "url": "https://cran.r-project.org/doc/manuals/r-release/NEWS.html",
+          "final_url": "https://cran.r-project.org/doc/manuals/r-release/NEWS.html"
+        },
+        {
+          "url": "https://stat.ethz.ch/pipermail/r-announce/2026/date.html",
+          "final_url": "https://stat.ethz.ch/pipermail/r-announce/2026/date.html"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "product": "uv",
+      "status": "checked",
+      "outcome": "Four November stable releases enumerated; selected 0.13.10 for consequential lockfile/wheel validation and security. Earlier minor changes not separate entries.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/astral-sh/uv/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/astral-sh/uv/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "0.13.10",
+          "published_at": "2026-11-24T21:15:44Z",
+          "html_url": "https://github.com/astral-sh/uv/releases/tag/0.13.10",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "0.13.9",
+          "published_at": "2026-11-17T09:57:55Z",
+          "html_url": "https://github.com/astral-sh/uv/releases/tag/0.13.9",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "0.13.8",
+          "published_at": "2026-11-12T17:03:07Z",
+          "html_url": "https://github.com/astral-sh/uv/releases/tag/0.13.8",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "0.13.7",
+          "published_at": "2026-11-03T02:45:04Z",
+          "html_url": "https://github.com/astral-sh/uv/releases/tag/0.13.7",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "renv",
+      "status": "checked",
+      "outcome": "Changelog latest release 1.3.1 on October 6, already covered. No new dated November release found.",
+      "routes": [
+        {
+          "url": "https://rstudio.github.io/renv/news/index.html",
+          "final_url": "https://rstudio.github.io/renv/news/index.html"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "product": "Nextflow",
+      "status": "checked",
+      "outcome": "Stable 26.10.5–26.10.7 checked; selected 26.10.7. Edge release excluded as a development preview.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/nextflow-io/nextflow/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/nextflow-io/nextflow/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "v26.10.7",
+          "published_at": "2026-11-20T17:55:38Z",
+          "html_url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.7",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v26.11.0-edge",
+          "published_at": "2026-11-17T17:19:49Z",
+          "html_url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.11.0-edge",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "v26.10.6",
+          "published_at": "2026-11-12T23:24:49Z",
+          "html_url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.6",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v26.10.5",
+          "published_at": "2026-11-02T17:43:07Z",
+          "html_url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.5",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "RStudio",
+      "status": "checked",
+      "outcome": "Selected November 12 release. November 24 Workbench Snowflake-role patch not a separate broad IDE update.",
+      "routes": [
+        {
+          "url": "https://docs.posit.co/ide/news/index.html",
+          "final_url": "https://docs.posit.co/ide/news/index.html"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "product": "Positron",
+      "status": "checked",
+      "outcome": "Selected stable November 5 release; November 9 Workbench patch not a separate entry.",
+      "routes": [
+        {
+          "url": "https://positron.posit.co/release-notes",
+          "final_url": "https://positron.posit.co/release-notes"
+        },
+        {
+          "url": "https://api.github.com/repos/posit-dev/positron/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/posit-dev/positron/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "2026.11.1-4",
+          "published_at": "2026-11-09T16:19:48Z",
+          "html_url": "https://github.com/posit-dev/positron/releases/tag/2026.11.1-4",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "2026.11.0-308",
+          "published_at": "2026-11-05T18:40:13Z",
+          "html_url": "https://github.com/posit-dev/positron/releases/tag/2026.11.0-308",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "VS Code",
+      "status": "checked",
+      "outcome": "Official GitHub November versions and version-specific 1.148 page checked. Selected November 25 stable release; preview/experimental features labeled.",
+      "routes": [
+        {
+          "url": "https://code.visualstudio.com/updates/archive",
+          "final_url": "https://code.visualstudio.com/updates/archive"
+        },
+        {
+          "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=100&page=1"
+        },
+        {
+          "url": "https://code.visualstudio.com/updates/v1_148",
+          "final_url": "https://code.visualstudio.com/updates/v1_148"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "1.148.0",
+          "published_at": "2026-11-25T09:44:02Z",
+          "html_url": "https://github.com/microsoft/vscode/releases/tag/1.148.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.147.0",
+          "published_at": "2026-11-18T09:45:23Z",
+          "html_url": "https://github.com/microsoft/vscode/releases/tag/1.147.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.146.0",
+          "published_at": "2026-11-11T10:07:14Z",
+          "html_url": "https://github.com/microsoft/vscode/releases/tag/1.146.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.145.3",
+          "published_at": "2026-11-10T18:53:52Z",
+          "html_url": "https://github.com/microsoft/vscode/releases/tag/1.145.3",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.145.2",
+          "published_at": "2026-11-06T10:21:07Z",
+          "html_url": "https://github.com/microsoft/vscode/releases/tag/1.145.2",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.145.1",
+          "published_at": "2026-11-06T00:11:36Z",
+          "html_url": "https://github.com/microsoft/vscode/releases/tag/1.145.1",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.145.0",
+          "published_at": "2026-11-04T08:36:49Z",
+          "html_url": "https://github.com/microsoft/vscode/releases/tag/1.145.0",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "ChatGPT",
+      "status": "checked",
+      "outcome": "Dated November history checked. Selected November 23 chat-tab rollout; distinct November 17 Work/Codex model announcement separately recorded. Plan/admin restrictions retained.",
+      "routes": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "final_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/changelog",
+          "final_url": "https://learn.chatgpt.com/docs/changelog"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "product": "Codex",
+      "status": "checked",
+      "outcome": "Official product changelog and GitHub release history checked. Selected CLI 0.172 and distinct November 17 model availability; routine app patches and alpha builds not separate entries.",
+      "routes": [
+        {
+          "url": "https://developers.openai.com/codex/changelog",
+          "final_url": "https://learn.chatgpt.com/docs/changelog"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/changelog",
+          "final_url": "https://learn.chatgpt.com/docs/changelog"
+        },
+        {
+          "url": "https://api.github.com/repos/openai/codex/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/openai/codex/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "rust-v0.174.0-alpha.10",
+          "published_at": "2026-11-30T23:02:56Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.10",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.9",
+          "published_at": "2026-11-27T16:56:00Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.8",
+          "published_at": "2026-11-26T21:56:07Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.8",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.7",
+          "published_at": "2026-11-26T04:36:47Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.7",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.6",
+          "published_at": "2026-11-25T19:35:37Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.6",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.5",
+          "published_at": "2026-11-25T01:11:35Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.5",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.4",
+          "published_at": "2026-11-24T23:01:51Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.4",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.3",
+          "published_at": "2026-11-24T20:14:27Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.2",
+          "published_at": "2026-11-24T16:14:14Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.1",
+          "published_at": "2026-11-24T01:46:17Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.172.0",
+          "published_at": "2026-11-24T00:03:55Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.173.0-alpha.5",
+          "published_at": "2026-11-24T06:44:18Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.5",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.172.0-alpha.2.1",
+          "published_at": "2026-11-23T18:02:51Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.2.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.13.2",
+          "published_at": "2026-11-23T19:38:30Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.173.0-alpha.4",
+          "published_at": "2026-11-21T00:35:19Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.4",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.173.0-alpha.3",
+          "published_at": "2026-11-20T22:23:53Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.173.0-alpha.2",
+          "published_at": "2026-11-20T20:44:46Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.173.0-alpha.1",
+          "published_at": "2026-11-20T02:50:37Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0",
+          "published_at": "2026-11-20T00:44:47Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.172.0-alpha.2",
+          "published_at": "2026-11-19T15:40:25Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.13.1",
+          "published_at": "2026-11-19T22:01:34Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.170.0",
+          "published_at": "2026-11-18T03:40:48Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.172.0-alpha.1",
+          "published_at": "2026-11-18T17:54:54Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.13",
+          "published_at": "2026-11-18T05:47:55Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.170.0-alpha.4.2",
+          "published_at": "2026-11-18T01:52:33Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.1",
+          "published_at": "2026-11-17T22:21:10Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.1",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.12",
+          "published_at": "2026-11-17T14:26:49Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.12",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.11",
+          "published_at": "2026-11-17T04:24:57Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.11",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.170.0-alpha.4.1",
+          "published_at": "2026-11-17T02:19:17Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.9",
+          "published_at": "2026-11-16T19:13:19Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.9",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.8",
+          "published_at": "2026-11-16T16:25:46Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.8",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.10",
+          "published_at": "2026-11-16T23:32:43Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.10",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.7",
+          "published_at": "2026-11-15T23:13:50Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.7",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.6",
+          "published_at": "2026-11-15T18:58:35Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.6",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0",
+          "published_at": "2026-11-13T08:37:05Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.5",
+          "published_at": "2026-11-14T01:20:37Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.5",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.4",
+          "published_at": "2026-11-13T18:52:02Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.4",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.2",
+          "published_at": "2026-11-13T07:59:06Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.168.0",
+          "published_at": "2026-11-13T03:54:29Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.1",
+          "published_at": "2026-11-13T04:15:28Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.170.0-alpha.4",
+          "published_at": "2026-11-12T22:59:08Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.170.0-alpha.3",
+          "published_at": "2026-11-12T19:32:20Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.170.0-alpha.2",
+          "published_at": "2026-11-12T01:30:28Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.2",
+          "published_at": "2026-11-11T22:44:46Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.2",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.170.0-alpha.1",
+          "published_at": "2026-11-11T20:06:13Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.11.1",
+          "published_at": "2026-11-11T22:22:11Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.11.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.11",
+          "published_at": "2026-11-11T10:11:06Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.11",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.4.3",
+          "published_at": "2026-11-11T23:54:59Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.1",
+          "published_at": "2026-11-10T21:32:01Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.1",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.9",
+          "published_at": "2026-11-10T22:09:09Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.9",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.10",
+          "published_at": "2026-11-11T03:33:09Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.10",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.4.2",
+          "published_at": "2026-11-11T01:29:15Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.7",
+          "published_at": "2026-11-09T21:55:10Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.7",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.6",
+          "published_at": "2026-11-09T19:25:26Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.6",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.4.1",
+          "published_at": "2026-11-09T23:45:38Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.3",
+          "published_at": "2026-11-07T19:31:41Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.2",
+          "published_at": "2026-11-06T22:13:30Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0",
+          "published_at": "2026-11-06T01:40:00Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.168.0-alpha.7",
+          "published_at": "2026-11-05T22:55:03Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.7",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.168.0-alpha.6",
+          "published_at": "2026-11-05T19:52:28Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.6",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.168.0-alpha.3",
+          "published_at": "2026-11-05T02:34:18Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.3.2",
+          "published_at": "2026-11-05T13:16:05Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.3.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.168.0-alpha.2",
+          "published_at": "2026-11-04T20:47:50Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.168.0-alpha.1",
+          "published_at": "2026-11-04T02:54:53Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.5",
+          "published_at": "2026-11-04T18:09:02Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.5",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.3.1",
+          "published_at": "2026-11-04T19:05:21Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.3.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.4",
+          "published_at": "2026-11-03T02:24:00Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "libcap-v2.75",
+          "published_at": "2026-11-03T23:04:31Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/libcap-v2.75",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.3",
+          "published_at": "2026-11-01T22:26:17Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.2",
+          "published_at": "2026-11-01T19:00:13Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "Claude",
+      "status": "checked",
+      "outcome": "Dated November help-center history checked. Selected connector file-transfer beta with plan/owner restrictions. Meeting, mobile, recap and artifact-app changes not separate entries for this research-focused selection.",
+      "routes": [
+        {
+          "url": "https://support.claude.com/en/articles/12138966-release-notes",
+          "final_url": "https://support.claude.com/en/articles/12138966-release-notes"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "product": "Claude Code",
+      "status": "checked",
+      "outcome": "Fifteen dated November releases checked; selected 2.1.321 for consequential OAuth, permission and notebook issues. Routine later patches not separate entries.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/anthropics/claude-code/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/anthropics/claude-code/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "v2.1.333",
+          "published_at": "2026-11-30T22:30:49Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.332",
+          "published_at": "2026-11-25T01:32:14Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.331",
+          "published_at": "2026-11-23T21:34:41Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.330",
+          "published_at": "2026-11-20T22:32:56Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.329",
+          "published_at": "2026-11-19T22:14:41Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.328",
+          "published_at": "2026-11-19T01:14:04Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.327",
+          "published_at": "2026-11-17T23:17:45Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.326",
+          "published_at": "2026-11-16T22:11:05Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.325",
+          "published_at": "2026-11-13T20:40:01Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.325",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.323",
+          "published_at": "2026-11-12T22:12:13Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.322",
+          "published_at": "2026-11-10T02:29:43Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.322",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.321",
+          "published_at": "2026-11-09T19:22:30Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.319",
+          "published_at": "2026-11-06T17:04:01Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.318",
+          "published_at": "2026-11-04T00:01:03Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.317",
+          "published_at": "2026-11-03T01:25:46Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "Bioconductor",
+      "status": "checked",
+      "outcome": "3.24 release selected, November 25, R 4.6.",
+      "routes": [
+        {
+          "url": "https://bioconductor.org/news/bioc_3_24_release/",
+          "final_url": "https://bioconductor.org/news/bioc_3_24_release/"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "product": "Quarto",
+      "status": "checked",
+      "outcome": "1.12 builds marked prerelease; November blog recap of 1.11 covers an already-curated October release.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/quarto-dev/quarto-cli/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/quarto-dev/quarto-cli/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "v1.12.3",
+          "published_at": "2026-11-17T15:08:11Z",
+          "html_url": "https://github.com/quarto-dev/quarto-cli/releases/tag/v1.12.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "v1.12.2",
+          "published_at": "2026-11-12T17:29:41Z",
+          "html_url": "https://github.com/quarto-dev/quarto-cli/releases/tag/v1.12.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "v1.12.1",
+          "published_at": "2026-11-06T16:48:36Z",
+          "html_url": "https://github.com/quarto-dev/quarto-cli/releases/tag/v1.12.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "v1.12.0",
+          "published_at": "2026-11-02T10:36:02Z",
+          "html_url": "https://github.com/quarto-dev/quarto-cli/releases/tag/v1.12.0",
+          "prerelease": true,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "Snakemake",
+      "status": "checked",
+      "outcome": "9.27.2 record concerns documentation/development-environment maintenance; excluded. Textual release date and GitHub publication timestamp differ.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/snakemake/snakemake/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/snakemake/snakemake/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "v9.27.2",
+          "published_at": "2026-11-15T12:11:23Z",
+          "html_url": "https://github.com/snakemake/snakemake/releases/tag/v9.27.2",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "Scanpy",
+      "status": "checked",
+      "outcome": "1.13 selected; release-tag notes used to avoid stale stable docs. V2 plotting/statistics preview labeled.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/scverse/scanpy/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/scverse/scanpy/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "1.13.0",
+          "published_at": "2026-11-13T15:02:56Z",
+          "html_url": "https://github.com/scverse/scanpy/releases/tag/1.13.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.12.6",
+          "published_at": "2026-11-13T14:41:38Z",
+          "html_url": "https://github.com/scverse/scanpy/releases/tag/1.12.6",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.13.0b1",
+          "published_at": "2026-11-05T13:38:04Z",
+          "html_url": "https://github.com/scverse/scanpy/releases/tag/1.13.0b1",
+          "prerelease": true,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "Ruff",
+      "status": "checked",
+      "outcome": "0.17.6 selected for automatic-rewrite correctness.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/astral-sh/ruff/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/astral-sh/ruff/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "0.17.6",
+          "published_at": "2026-11-19T15:57:37Z",
+          "html_url": "https://github.com/astral-sh/ruff/releases/tag/0.17.6",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "0.17.5",
+          "published_at": "2026-11-12T17:55:55Z",
+          "html_url": "https://github.com/astral-sh/ruff/releases/tag/0.17.5",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "0.17.4",
+          "published_at": "2026-11-05T18:53:24Z",
+          "html_url": "https://github.com/astral-sh/ruff/releases/tag/0.17.4",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "Polars",
+      "status": "checked",
+      "outcome": "2.2 selected for substantial streaming/SQL changes; migration caveats retained.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/pola-rs/polars/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/pola-rs/polars/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "py-2.2.0",
+          "published_at": "2026-11-24T18:19:22Z",
+          "html_url": "https://github.com/pola-rs/polars/releases/tag/py-2.2.0",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "DuckDB",
+      "status": "checked",
+      "outcome": "2.0.1 selected for query correctness and secret handling. Announcement blog failed; official release notes used.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "v2.0.1",
+          "published_at": "2026-11-20T13:34:16Z",
+          "html_url": "https://github.com/duckdb/duckdb/releases/tag/v2.0.1",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "nf-core pipelines",
+      "status": "partial",
+      "outcome": "Blog checked; exhaustive pipeline-by-pipeline release history remains unestablished.",
+      "routes": [
+        {
+          "url": "https://nf-co.re/blog",
+          "final_url": "https://nf-co.re/blog"
+        }
+      ],
+      "releases": []
+    }
+  ],
+  "unresolved_candidates": [
+    {
+      "doi": "10.1038/s41592-026-03297-2",
+      "title": "More is more: why cell number matters in microscopy",
+      "date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41592-026-03297-2",
+      "decision": "unresolved",
+      "reason": "Cell-number guidance in microscopy: substantive text not retrieved."
+    },
+    {
+      "doi": "10.1038/s41592-026-03315-3",
+      "title": "Interpreting MS-based imaging analyses of lipids",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.1038/s41592-026-03315-3",
+      "decision": "unresolved",
+      "reason": "Lipid imaging interpretation correspondence: substantive text not retrieved."
+    },
+    {
+      "doi": "10.1038/s41592-026-03269-6",
+      "title": "Biological foundation models",
+      "date": "2026-11-05",
+      "url": "https://doi.org/10.1038/s41592-026-03269-6",
+      "decision": "unresolved",
+      "reason": "Biological foundation models: no substantive abstract retrieved; need full educational text to assess novelty."
+    },
+    {
+      "doi": "10.1038/s41592-026-03377-3",
+      "title": "Reply to: Interpreting MS-based imaging analyses of lipids",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.1038/s41592-026-03377-3",
+      "decision": "unresolved",
+      "reason": "Reply on lipid imaging: substantive text not retrieved."
+    },
+    {
+      "doi": "10.1038/s41587-026-03390-z",
+      "title": "Searching perturbation dictionaries with RNA fingerprints",
+      "date": "2026-11-10",
+      "url": "https://doi.org/10.1038/s41587-026-03390-z",
+      "decision": "unresolved",
+      "reason": "Perturbation-dictionary highlight: underlying study and distinct contribution still need verification."
+    },
+    {
+      "doi": "10.1038/s41587-026-03388-7",
+      "title": "UK Biobank adds immune and brain health layers",
+      "date": "2026-11-10",
+      "url": "https://doi.org/10.1038/s41587-026-03388-7",
+      "decision": "unresolved",
+      "reason": "UK Biobank update: underlying official dataset announcement and availability not verified."
+    }
+  ],
+  "broader_biorxiv_review_queue": {
+    "not reviewed": 1272,
+    "unresolved": 301,
+    "selected": 13
+  },
+  "rna_inventory_counts": {
+    "selected": 22,
+    "excluded": 4
+  },
+  "nature_inventory_counts": {
+    "Nature Methods": {
+      "already covered": 5,
+      "selected": 20,
+      "excluded": 14,
+      "unresolved": 4
+    },
+    "Nature Biotechnology": {
+      "excluded": 24,
+      "selected": 6,
+      "unresolved": 2
+    }
+  },
+  "duplicates_note": "PANGEA and Superb-seq counted once through RNA-seq Blog despite also appearing in Nature Methods. Research briefings consolidated with their primary studies. No exact existing-record DOI or canonical URL duplicates remained. Similar software titles concern distinct verified releases.",
+  "evidence_files": [
+    "curation-2026-11-evidence.json",
+    "curation-2026-11-biorxiv-evidence.json",
+    "curation-2026-11-software-evidence.json"
+  ],
+  "backup": "/Users/mkaufman/BBSR_Projects/Misc/omics-radar/data/backups/omics_radar-before-2026-11-20261201T032850Z.duckdb",
+  "before_count": 172,
+  "inserted_ids": [
+    "e514c7e6-91cb-4567-896b-152f3cf5c5c3",
+    "5f4727d8-9858-4585-8be4-eb4bd26ad7b7",
+    "3ef6f280-3891-4b95-971b-6d5e0bc88dd7",
+    "9b8ffe85-3781-4399-b4a0-f2f9f63f4e8a",
+    "f888c78f-6d56-40e1-810f-ef43da218b14",
+    "034b4d20-0466-4dfd-b8ec-5663eecb6114",
+    "cecc84e4-84c1-4aff-bf8c-a146c6198333",
+    "12cc9e76-fc11-48b9-b81d-b68379133e3e",
+    "41713f3a-b614-451c-8f36-683131cac7cb",
+    "6cc93001-1e73-4f99-99e8-2903a23010ea",
+    "69073a56-22ef-407a-8863-63951815c644",
+    "551c3529-cff8-4f78-a78b-e79125d5c1f7",
+    "74d983f3-2df1-47fa-96df-b95c3015e554",
+    "5adb3203-0d7b-4526-8d68-ea2130c5c3bd",
+    "a489f6f0-8027-486e-8798-06e849c8adba",
+    "9267ef30-f584-4416-9e62-7755c1dc59c8",
+    "72ebe491-d4f0-491a-bc13-e96c1c4117c2",
+    "3a4dec11-9943-4c15-bc49-054ca3f4641b",
+    "70b8759b-ae3c-4d19-a029-d2b80d19d2f8",
+    "0634e1fa-842a-4c8b-901b-9d1e283db285",
+    "7a5391de-f435-483a-bd6c-9bf79fe5bedf",
+    "820d24b0-2180-4c1a-aac4-9e568953b99f",
+    "638a90b6-1593-4074-bb2c-d958b19e2926",
+    "1219e596-d2f1-411f-87e6-8adbf3785f12",
+    "4a1af949-bdd5-4a12-bd73-b562ca4201f3",
+    "711bec2c-6424-4844-a0c5-53bd1470495b",
+    "3a5ea4ad-c3fd-4319-924d-9603fe2e5308",
+    "d9110bb3-2a18-4c9c-b788-60ab174c26d0",
+    "bbccc679-6129-4ddf-8d23-817b73310065",
+    "eb93e98b-9876-4339-bb93-7bdef3eea833",
+    "784a4910-2a5a-44ce-b913-b5f37835fd68",
+    "fdb50fc0-8216-403c-9bbf-91b4ef9412f4",
+    "5905ca10-b16b-4a4c-898b-b33eabee8e19",
+    "b3e24ac4-a4f1-4746-bf01-8790e23f749f",
+    "d135ae33-3db0-4589-aa28-25ca79ba6716",
+    "0430aff1-32fa-4911-a1be-1d6411eec91d",
+    "200a3921-05e0-4d8c-9463-420e4c6aa49d",
+    "0d69fc04-5045-4250-875f-7abff7c01562",
+    "4f582aa1-5a26-4d45-911c-2808cf08d2c6",
+    "c25c0734-105a-418b-a871-3b484fcd436c",
+    "fe223092-d829-4e52-919c-f39c2f68366f",
+    "7f2e0776-4bda-4798-afe2-f175acb7dd2c",
+    "1cb5bfc9-06b0-41da-863f-92700524d4e1",
+    "3c78494f-f3d5-4f39-ad4a-380ad9302dac",
+    "ee831564-5b64-4d9f-9d4f-0c191f49978a",
+    "9613e457-6e6a-4575-b2bf-dc2bcea4843d",
+    "df6f4742-bc57-4091-af50-228c152345ec",
+    "b137bca0-4669-44f5-bbd7-b846fa9a3ede",
+    "561118b2-93e5-48c8-97c2-7fd438a6622b",
+    "8937a09e-adf8-44c3-88c4-d4fc06497551",
+    "29773d41-ce85-4794-9b87-70a30f7c72d9",
+    "6e2ef82c-d3ed-4d73-90f4-7a1f623900fe",
+    "12885862-3087-433b-b86b-141c9b176477",
+    "590f927c-49eb-4a3a-bd9c-cefc96bae91c",
+    "38c5f40b-edc2-4192-927d-a474c45831f1",
+    "a9d092f8-8200-4cd0-9b5e-d90e6560fc35",
+    "f4eec6fe-b8b3-4700-8463-1d4fc6e27426",
+    "85bbaf33-5f6a-45d9-9a77-3ec4c1d53f71",
+    "928625c1-d6d2-4cdd-9dab-1c9c8ea9c84d",
+    "b458e777-7e3c-4ccb-bfd1-6ccb60747997",
+    "808532ef-6ced-464b-987e-4a5e94f92b08",
+    "cca1b061-89a0-4da5-8cf0-cba147bf3ad9",
+    "fbec0384-5b0b-4c70-8a51-54d9bd59b63b",
+    "bc7a1ba7-4f80-4d3e-a2b9-335205aa4ade",
+    "07a1fca9-bfac-4a6f-bd4d-1949e9b4976d",
+    "e3788715-e697-4b20-a685-f6edd3698145",
+    "8b2aeaac-2505-4672-ace3-d75f52c397d7",
+    "bf62af92-6736-40e7-a135-62cb6d133cf4",
+    "9bddc02d-9302-4a17-983c-a12d99cce113",
+    "f6780454-dec5-4bd2-bb3e-ebcf02934547",
+    "e540389e-208a-4914-9dc9-10ceda18ed2a",
+    "f78559ec-af48-4c91-8bb1-bc99bbc6ee27",
+    "a9a15872-8888-4b79-8d67-b263834bca71",
+    "eadd16c9-3233-41f8-8e10-51fd7618a87e",
+    "e0fdfdbb-7d58-4b61-824c-63b398a2c38c",
+    "95dc353b-b07c-468f-a441-9e4daed59190",
+    "191c1f0d-c4f3-4923-925a-7fedca6fb8fe",
+    "e437b796-48c4-4368-8178-1e78a2b8c501",
+    "cf46656d-ebaa-4dd3-9854-ae55d1cdbde8",
+    "c0899df4-0301-4928-8ccd-e62a060b9860",
+    "e3f71742-c773-434b-85df-6e51f33d92f8",
+    "9588467d-8bb5-49ff-9d22-060e1b374806",
+    "6e8a0f88-c6c2-48e8-8c85-ca7cb9175b91",
+    "6ec1413d-db01-469e-a071-fe3c0f9174e1",
+    "cb4a7128-1086-4218-8ad6-52b5a6bd95ce",
+    "f6284256-0cec-4dd6-b42a-6819e31434c0",
+    "eecc1d2a-bc36-4957-a4e4-25d1f5272db0",
+    "1711ae85-5efc-451c-a3ce-560fb88e4aa0",
+    "3fb3ce05-0f76-4001-af0c-34a85165d104",
+    "96887842-842b-4599-b556-716a82016994",
+    "e46059cc-0b0a-4d43-b453-53d79f20df4f"
+  ],
+  "added": 91,
+  "updated": 0,
+  "after_count": 263,
+  "verification": {
+    "new_entries_read_back": true,
+    "existing_articles_unchanged": true,
+    "published_report_tables_unchanged": true,
+    "docs_unchanged": true,
+    "backup_opened_and_count_verified": true
+  },
+  "source_counts": {
+    "RNA-seq Blog": 22,
+    "Nature Methods": 18,
+    "Nature Biotechnology": 6,
+    "Nature": 5,
+    "Nature genetics": 1,
+    "bioRxiv": 13,
+    "uv official releases": 1,
+    "nextflow official releases": 1,
+    "positron official releases": 1,
+    "codex official releases": 1,
+    "claudecode official releases": 1,
+    "scanpy official releases": 1,
+    "polars official releases": 1,
+    "duckdb official releases": 1,
+    "Posit release notes": 1,
+    "VS Code release notes": 1,
+    "OpenAI release notes": 1,
+    "Claude release notes": 1,
+    "Bioconductor": 1,
+    "Posit Open Source Blog": 6,
+    "GAMbler; discovered via R-bloggers": 1,
+    "Data Science Guts; discovered via R-bloggers": 2,
+    "pharmaverse; discovered via R-bloggers": 1,
+    "Nature communications": 1,
+    "Ruff official releases": 1,
+    "OpenAI product changelog": 1
+  },
+  "followups": [
+    {
+      "audit": "curation-2026-11-followup.json",
+      "html": "curation-2026-11-followup.html",
+      "added": 38,
+      "november_total": 129,
+      "biorxiv_total_selected": 39,
+      "biorxiv_remaining_priority_queue": 275
+    }
+  ]
+}

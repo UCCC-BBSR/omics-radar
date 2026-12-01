@@ -1,0 +1,1207 @@
+{
+  "watchlist": [
+    {
+      "product": "Python",
+      "status": "partial",
+      "outcome": "Official download/all-release indexes showed latest stable releases in October. No qualifying November stable release verified; uv lists refreshed interpreter builds, which do not establish Python release dates. Index freshness limits absence claims.",
+      "routes": [
+        {
+          "url": "https://www.python.org/downloads/",
+          "final_url": "https://www.python.org/downloads/"
+        },
+        {
+          "url": "https://www.python.org/downloads/?all=1",
+          "final_url": "https://www.python.org/downloads/?all=1"
+        },
+        {
+          "url": "https://blog.python.org/",
+          "final_url": "https://blog.python.org/"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "product": "R",
+      "status": "partial",
+      "outcome": "R NEWS and announcement archive point to R 4.6.2 on October 29; no November release established. Archive ended October 29, so no-update finding is limited to retrieved records.",
+      "routes": [
+        {
+          "url": "https://cran.r-project.org/doc/manuals/r-release/NEWS.html",
+          "final_url": "https://cran.r-project.org/doc/manuals/r-release/NEWS.html"
+        },
+        {
+          "url": "https://stat.ethz.ch/pipermail/r-announce/2026/date.html",
+          "final_url": "https://stat.ethz.ch/pipermail/r-announce/2026/date.html"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "product": "uv",
+      "status": "checked",
+      "outcome": "Four November stable releases enumerated; selected 0.13.10 for consequential lockfile/wheel validation and security. Earlier minor changes not separate entries.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/astral-sh/uv/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/astral-sh/uv/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "0.13.10",
+          "published_at": "2026-11-24T21:15:44Z",
+          "html_url": "https://github.com/astral-sh/uv/releases/tag/0.13.10",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "0.13.9",
+          "published_at": "2026-11-17T09:57:55Z",
+          "html_url": "https://github.com/astral-sh/uv/releases/tag/0.13.9",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "0.13.8",
+          "published_at": "2026-11-12T17:03:07Z",
+          "html_url": "https://github.com/astral-sh/uv/releases/tag/0.13.8",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "0.13.7",
+          "published_at": "2026-11-03T02:45:04Z",
+          "html_url": "https://github.com/astral-sh/uv/releases/tag/0.13.7",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "renv",
+      "status": "checked",
+      "outcome": "Changelog latest release 1.3.1 on October 6, already covered. No new dated November release found.",
+      "routes": [
+        {
+          "url": "https://rstudio.github.io/renv/news/index.html",
+          "final_url": "https://rstudio.github.io/renv/news/index.html"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "product": "Nextflow",
+      "status": "checked",
+      "outcome": "Stable 26.10.5–26.10.7 checked; selected 26.10.7. Edge release excluded as a development preview.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/nextflow-io/nextflow/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/nextflow-io/nextflow/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "v26.10.7",
+          "published_at": "2026-11-20T17:55:38Z",
+          "html_url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.7",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v26.11.0-edge",
+          "published_at": "2026-11-17T17:19:49Z",
+          "html_url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.11.0-edge",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "v26.10.6",
+          "published_at": "2026-11-12T23:24:49Z",
+          "html_url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.6",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v26.10.5",
+          "published_at": "2026-11-02T17:43:07Z",
+          "html_url": "https://github.com/nextflow-io/nextflow/releases/tag/v26.10.5",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "RStudio",
+      "status": "checked",
+      "outcome": "Selected November 12 release. November 24 Workbench Snowflake-role patch not a separate broad IDE update.",
+      "routes": [
+        {
+          "url": "https://docs.posit.co/ide/news/index.html",
+          "final_url": "https://docs.posit.co/ide/news/index.html"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "product": "Positron",
+      "status": "checked",
+      "outcome": "Selected stable November 5 release; November 9 Workbench patch not a separate entry.",
+      "routes": [
+        {
+          "url": "https://positron.posit.co/release-notes",
+          "final_url": "https://positron.posit.co/release-notes"
+        },
+        {
+          "url": "https://api.github.com/repos/posit-dev/positron/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/posit-dev/positron/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "2026.11.1-4",
+          "published_at": "2026-11-09T16:19:48Z",
+          "html_url": "https://github.com/posit-dev/positron/releases/tag/2026.11.1-4",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "2026.11.0-308",
+          "published_at": "2026-11-05T18:40:13Z",
+          "html_url": "https://github.com/posit-dev/positron/releases/tag/2026.11.0-308",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "VS Code",
+      "status": "checked",
+      "outcome": "Official GitHub November versions and version-specific 1.148 page checked. Selected November 25 stable release; preview/experimental features labeled.",
+      "routes": [
+        {
+          "url": "https://code.visualstudio.com/updates/archive",
+          "final_url": "https://code.visualstudio.com/updates/archive"
+        },
+        {
+          "url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/microsoft/vscode/releases?per_page=100&page=1"
+        },
+        {
+          "url": "https://code.visualstudio.com/updates/v1_148",
+          "final_url": "https://code.visualstudio.com/updates/v1_148"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "1.148.0",
+          "published_at": "2026-11-25T09:44:02Z",
+          "html_url": "https://github.com/microsoft/vscode/releases/tag/1.148.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.147.0",
+          "published_at": "2026-11-18T09:45:23Z",
+          "html_url": "https://github.com/microsoft/vscode/releases/tag/1.147.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.146.0",
+          "published_at": "2026-11-11T10:07:14Z",
+          "html_url": "https://github.com/microsoft/vscode/releases/tag/1.146.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.145.3",
+          "published_at": "2026-11-10T18:53:52Z",
+          "html_url": "https://github.com/microsoft/vscode/releases/tag/1.145.3",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.145.2",
+          "published_at": "2026-11-06T10:21:07Z",
+          "html_url": "https://github.com/microsoft/vscode/releases/tag/1.145.2",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.145.1",
+          "published_at": "2026-11-06T00:11:36Z",
+          "html_url": "https://github.com/microsoft/vscode/releases/tag/1.145.1",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.145.0",
+          "published_at": "2026-11-04T08:36:49Z",
+          "html_url": "https://github.com/microsoft/vscode/releases/tag/1.145.0",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "ChatGPT",
+      "status": "checked",
+      "outcome": "Dated November history checked. Selected November 23 chat-tab rollout; distinct November 17 Work/Codex model announcement separately recorded. Plan/admin restrictions retained.",
+      "routes": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "final_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/changelog",
+          "final_url": "https://learn.chatgpt.com/docs/changelog"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "product": "Codex",
+      "status": "checked",
+      "outcome": "Official product changelog and GitHub release history checked. Selected CLI 0.172 and distinct November 17 model availability; routine app patches and alpha builds not separate entries.",
+      "routes": [
+        {
+          "url": "https://developers.openai.com/codex/changelog",
+          "final_url": "https://learn.chatgpt.com/docs/changelog"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/changelog",
+          "final_url": "https://learn.chatgpt.com/docs/changelog"
+        },
+        {
+          "url": "https://api.github.com/repos/openai/codex/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/openai/codex/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "rust-v0.174.0-alpha.10",
+          "published_at": "2026-11-30T23:02:56Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.10",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.9",
+          "published_at": "2026-11-27T16:56:00Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.8",
+          "published_at": "2026-11-26T21:56:07Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.8",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.7",
+          "published_at": "2026-11-26T04:36:47Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.7",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.6",
+          "published_at": "2026-11-25T19:35:37Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.6",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.5",
+          "published_at": "2026-11-25T01:11:35Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.5",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.4",
+          "published_at": "2026-11-24T23:01:51Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.4",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.3",
+          "published_at": "2026-11-24T20:14:27Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.2",
+          "published_at": "2026-11-24T16:14:14Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.174.0-alpha.1",
+          "published_at": "2026-11-24T01:46:17Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.172.0",
+          "published_at": "2026-11-24T00:03:55Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.173.0-alpha.5",
+          "published_at": "2026-11-24T06:44:18Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.5",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.172.0-alpha.2.1",
+          "published_at": "2026-11-23T18:02:51Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.2.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.13.2",
+          "published_at": "2026-11-23T19:38:30Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.173.0-alpha.4",
+          "published_at": "2026-11-21T00:35:19Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.4",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.173.0-alpha.3",
+          "published_at": "2026-11-20T22:23:53Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.173.0-alpha.2",
+          "published_at": "2026-11-20T20:44:46Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.173.0-alpha.1",
+          "published_at": "2026-11-20T02:50:37Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0",
+          "published_at": "2026-11-20T00:44:47Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.172.0-alpha.2",
+          "published_at": "2026-11-19T15:40:25Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.13.1",
+          "published_at": "2026-11-19T22:01:34Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.170.0",
+          "published_at": "2026-11-18T03:40:48Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.172.0-alpha.1",
+          "published_at": "2026-11-18T17:54:54Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.13",
+          "published_at": "2026-11-18T05:47:55Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.170.0-alpha.4.2",
+          "published_at": "2026-11-18T01:52:33Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.1",
+          "published_at": "2026-11-17T22:21:10Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.1",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.12",
+          "published_at": "2026-11-17T14:26:49Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.12",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.11",
+          "published_at": "2026-11-17T04:24:57Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.11",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.170.0-alpha.4.1",
+          "published_at": "2026-11-17T02:19:17Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.9",
+          "published_at": "2026-11-16T19:13:19Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.9",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.8",
+          "published_at": "2026-11-16T16:25:46Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.8",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.10",
+          "published_at": "2026-11-16T23:32:43Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.10",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.7",
+          "published_at": "2026-11-15T23:13:50Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.7",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.6",
+          "published_at": "2026-11-15T18:58:35Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.6",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0",
+          "published_at": "2026-11-13T08:37:05Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.5",
+          "published_at": "2026-11-14T01:20:37Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.5",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.4",
+          "published_at": "2026-11-13T18:52:02Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.4",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.2",
+          "published_at": "2026-11-13T07:59:06Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.168.0",
+          "published_at": "2026-11-13T03:54:29Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.171.0-alpha.1",
+          "published_at": "2026-11-13T04:15:28Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.170.0-alpha.4",
+          "published_at": "2026-11-12T22:59:08Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.170.0-alpha.3",
+          "published_at": "2026-11-12T19:32:20Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.170.0-alpha.2",
+          "published_at": "2026-11-12T01:30:28Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.2",
+          "published_at": "2026-11-11T22:44:46Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.2",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.170.0-alpha.1",
+          "published_at": "2026-11-11T20:06:13Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.11.1",
+          "published_at": "2026-11-11T22:22:11Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.11.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.11",
+          "published_at": "2026-11-11T10:11:06Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.11",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.4.3",
+          "published_at": "2026-11-11T23:54:59Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.1",
+          "published_at": "2026-11-10T21:32:01Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.1",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.9",
+          "published_at": "2026-11-10T22:09:09Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.9",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.10",
+          "published_at": "2026-11-11T03:33:09Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.10",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.4.2",
+          "published_at": "2026-11-11T01:29:15Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.7",
+          "published_at": "2026-11-09T21:55:10Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.7",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.6",
+          "published_at": "2026-11-09T19:25:26Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.6",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.4.1",
+          "published_at": "2026-11-09T23:45:38Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.3",
+          "published_at": "2026-11-07T19:31:41Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.169.0-alpha.2",
+          "published_at": "2026-11-06T22:13:30Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0",
+          "published_at": "2026-11-06T01:40:00Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.168.0-alpha.7",
+          "published_at": "2026-11-05T22:55:03Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.7",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.168.0-alpha.6",
+          "published_at": "2026-11-05T19:52:28Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.6",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.168.0-alpha.3",
+          "published_at": "2026-11-05T02:34:18Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.3.2",
+          "published_at": "2026-11-05T13:16:05Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.3.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.168.0-alpha.2",
+          "published_at": "2026-11-04T20:47:50Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.168.0-alpha.1",
+          "published_at": "2026-11-04T02:54:53Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.5",
+          "published_at": "2026-11-04T18:09:02Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.5",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.3.1",
+          "published_at": "2026-11-04T19:05:21Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.3.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.4",
+          "published_at": "2026-11-03T02:24:00Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "libcap-v2.75",
+          "published_at": "2026-11-03T23:04:31Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/libcap-v2.75",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.3",
+          "published_at": "2026-11-01T22:26:17Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "rust-v0.167.0-alpha.2",
+          "published_at": "2026-11-01T19:00:13Z",
+          "html_url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.2",
+          "prerelease": true,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "Claude",
+      "status": "checked",
+      "outcome": "Dated November help-center history checked. Selected connector file-transfer beta with plan/owner restrictions. Meeting, mobile, recap and artifact-app changes not separate entries for this research-focused selection.",
+      "routes": [
+        {
+          "url": "https://support.claude.com/en/articles/12138966-release-notes",
+          "final_url": "https://support.claude.com/en/articles/12138966-release-notes"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "product": "Claude Code",
+      "status": "checked",
+      "outcome": "Fifteen dated November releases checked; selected 2.1.321 for consequential OAuth, permission and notebook issues. Routine later patches not separate entries.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/anthropics/claude-code/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/anthropics/claude-code/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "v2.1.333",
+          "published_at": "2026-11-30T22:30:49Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.332",
+          "published_at": "2026-11-25T01:32:14Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.331",
+          "published_at": "2026-11-23T21:34:41Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.330",
+          "published_at": "2026-11-20T22:32:56Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.329",
+          "published_at": "2026-11-19T22:14:41Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.328",
+          "published_at": "2026-11-19T01:14:04Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.327",
+          "published_at": "2026-11-17T23:17:45Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.326",
+          "published_at": "2026-11-16T22:11:05Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.325",
+          "published_at": "2026-11-13T20:40:01Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.325",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.323",
+          "published_at": "2026-11-12T22:12:13Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.322",
+          "published_at": "2026-11-10T02:29:43Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.322",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.321",
+          "published_at": "2026-11-09T19:22:30Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.319",
+          "published_at": "2026-11-06T17:04:01Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.318",
+          "published_at": "2026-11-04T00:01:03Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "v2.1.317",
+          "published_at": "2026-11-03T01:25:46Z",
+          "html_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "Bioconductor",
+      "status": "checked",
+      "outcome": "3.24 release selected, November 25, R 4.6.",
+      "routes": [
+        {
+          "url": "https://bioconductor.org/news/bioc_3_24_release/",
+          "final_url": "https://bioconductor.org/news/bioc_3_24_release/"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "product": "Quarto",
+      "status": "checked",
+      "outcome": "1.12 builds marked prerelease; November blog recap of 1.11 covers an already-curated October release.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/quarto-dev/quarto-cli/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/quarto-dev/quarto-cli/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "v1.12.3",
+          "published_at": "2026-11-17T15:08:11Z",
+          "html_url": "https://github.com/quarto-dev/quarto-cli/releases/tag/v1.12.3",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "v1.12.2",
+          "published_at": "2026-11-12T17:29:41Z",
+          "html_url": "https://github.com/quarto-dev/quarto-cli/releases/tag/v1.12.2",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "v1.12.1",
+          "published_at": "2026-11-06T16:48:36Z",
+          "html_url": "https://github.com/quarto-dev/quarto-cli/releases/tag/v1.12.1",
+          "prerelease": true,
+          "draft": false
+        },
+        {
+          "tag_name": "v1.12.0",
+          "published_at": "2026-11-02T10:36:02Z",
+          "html_url": "https://github.com/quarto-dev/quarto-cli/releases/tag/v1.12.0",
+          "prerelease": true,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "Snakemake",
+      "status": "checked",
+      "outcome": "9.27.2 record concerns documentation/development-environment maintenance; excluded. Textual release date and GitHub publication timestamp differ.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/snakemake/snakemake/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/snakemake/snakemake/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "v9.27.2",
+          "published_at": "2026-11-15T12:11:23Z",
+          "html_url": "https://github.com/snakemake/snakemake/releases/tag/v9.27.2",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "Scanpy",
+      "status": "checked",
+      "outcome": "1.13 selected; release-tag notes used to avoid stale stable docs. V2 plotting/statistics preview labeled.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/scverse/scanpy/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/scverse/scanpy/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "1.13.0",
+          "published_at": "2026-11-13T15:02:56Z",
+          "html_url": "https://github.com/scverse/scanpy/releases/tag/1.13.0",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.12.6",
+          "published_at": "2026-11-13T14:41:38Z",
+          "html_url": "https://github.com/scverse/scanpy/releases/tag/1.12.6",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "1.13.0b1",
+          "published_at": "2026-11-05T13:38:04Z",
+          "html_url": "https://github.com/scverse/scanpy/releases/tag/1.13.0b1",
+          "prerelease": true,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "Ruff",
+      "status": "checked",
+      "outcome": "0.17.6 selected for automatic-rewrite correctness.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/astral-sh/ruff/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/astral-sh/ruff/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "0.17.6",
+          "published_at": "2026-11-19T15:57:37Z",
+          "html_url": "https://github.com/astral-sh/ruff/releases/tag/0.17.6",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "0.17.5",
+          "published_at": "2026-11-12T17:55:55Z",
+          "html_url": "https://github.com/astral-sh/ruff/releases/tag/0.17.5",
+          "prerelease": false,
+          "draft": false
+        },
+        {
+          "tag_name": "0.17.4",
+          "published_at": "2026-11-05T18:53:24Z",
+          "html_url": "https://github.com/astral-sh/ruff/releases/tag/0.17.4",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "Polars",
+      "status": "checked",
+      "outcome": "2.2 selected for substantial streaming/SQL changes; migration caveats retained.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/pola-rs/polars/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/pola-rs/polars/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "py-2.2.0",
+          "published_at": "2026-11-24T18:19:22Z",
+          "html_url": "https://github.com/pola-rs/polars/releases/tag/py-2.2.0",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "DuckDB",
+      "status": "checked",
+      "outcome": "2.0.1 selected for query correctness and secret handling. Announcement blog failed; official release notes used.",
+      "routes": [
+        {
+          "url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=100&page=1",
+          "final_url": "https://api.github.com/repos/duckdb/duckdb/releases?per_page=100&page=1"
+        }
+      ],
+      "releases": [
+        {
+          "tag_name": "v2.0.1",
+          "published_at": "2026-11-20T13:34:16Z",
+          "html_url": "https://github.com/duckdb/duckdb/releases/tag/v2.0.1",
+          "prerelease": false,
+          "draft": false
+        }
+      ]
+    },
+    {
+      "product": "nf-core pipelines",
+      "status": "partial",
+      "outcome": "Blog checked; exhaustive pipeline-by-pipeline release history remains unestablished.",
+      "routes": [
+        {
+          "url": "https://nf-co.re/blog",
+          "final_url": "https://nf-co.re/blog"
+        }
+      ],
+      "releases": []
+    }
+  ],
+  "additional_blog_entries": [
+    {
+      "title": "mizu previews shared-memory data exchange between R and Python",
+      "summary": "Posit introduces mizu as an experimental approach to sharing data between R and Python processes through shared memory. The project may reduce copying in local mixed-language workflows, but its preview status and developer-reported performance call for workload-specific validation.",
+      "url": "https://opensource.posit.co/blog/2026-11-05_mizu-0-1-0/",
+      "publication_date": "2026-11-05",
+      "source": "Posit Open Source Blog",
+      "tags": [
+        "R",
+        "python",
+        "optimization"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-05_mizu-0-1-0/"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "Tutorial compares data-validation libraries for Polars",
+      "summary": "This practical comparison surveys several libraries for validating Polars data, with examples of schema and value checks. It helps teams choose a validation approach for analysis pipelines rather than treating a fast dataframe engine as a substitute for data-quality checks.",
+      "url": "https://opensource.posit.co/blog/2026-11-30_validation-libs-2026/",
+      "publication_date": "2026-11-30",
+      "source": "Posit Open Source Blog",
+      "tags": [
+        "Polars",
+        "python",
+        "quality control"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-30_validation-libs-2026/"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "Shiny for R 1.15 improves development and reconnection workflows",
+      "summary": "Shiny for R 1.15 makes automatic reload the default and adds a bundled skill for coding assistants. Reconnection fixes also address application behavior, making the release relevant to teams maintaining interactive analytical tools.",
+      "url": "https://opensource.posit.co/blog/2026-11-23_shiny-r-1-15/",
+      "publication_date": "2026-11-23",
+      "source": "Posit Open Source Blog",
+      "tags": [
+        "Shiny",
+        "R",
+        "development"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-23_shiny-r-1-15/"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "S7 1.0 advances R object-system interoperability",
+      "summary": "S7 1.0 adds support for inheriting from S4 classes and improves object construction and memory behavior. These changes are useful for package authors connecting newer interfaces with established R and Bioconductor class systems.",
+      "url": "https://opensource.posit.co/blog/2026-11-20_s7-1-0-0/",
+      "publication_date": "2026-11-20",
+      "source": "Posit Open Source Blog",
+      "tags": [
+        "R",
+        "development",
+        "Bioconductor"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-20_s7-1-0-0/"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "censored 0.4 extends survival-model options in tidymodels",
+      "summary": "censored 0.4 adds survival-forest support through ranger and randomForestSRC and a null-model option. The release broadens reproducible survival-analysis comparisons and improves tuning workflows, with model suitability still determined by study design and censoring assumptions.",
+      "url": "https://opensource.posit.co/blog/2026-11-20_censored-0-4-0/",
+      "publication_date": "2026-11-20",
+      "source": "Posit Open Source Blog",
+      "tags": [
+        "R",
+        "biostatistics",
+        "machine learning"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-20_censored-0-4-0/"
+      ],
+      "access": "Official announcement or original full post"
+    },
+    {
+      "title": "commons 0.2 adds R workflows for reusable agent context",
+      "summary": "The R release of commons 0.2 supports packaging and sharing analytical context and artifacts for use with agents. The announcement separates the available R package from a Python 0.2 release still planned for later, so the two should not be treated as simultaneously available.",
+      "url": "https://opensource.posit.co/blog/2026-11-19_commons-0-2-0/",
+      "publication_date": "2026-11-19",
+      "source": "Posit Open Source Blog",
+      "tags": [
+        "R",
+        "agents",
+        "reproducibility"
+      ],
+      "primary_category": "Software & Tools",
+      "date_added": "2026-11-30",
+      "evidence_urls": [
+        "https://opensource.posit.co/blog/2026-11-19_commons-0-2-0/"
+      ],
+      "access": "Official announcement or original full post"
+    }
+  ]
+}

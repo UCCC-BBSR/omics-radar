@@ -7,7 +7,7 @@ from pathlib import Path
 
 import streamlit as st
 
-from omics_radar.database import update_article
+from omics_radar.database import PRIMARY_CATEGORIES, ordered_categories, update_article
 
 
 def select_issue_entries(
@@ -32,7 +32,7 @@ def select_issue_entries(
     ).strip().casefold()
     category = category_col.selectbox(
         "Filter by category",
-        ["All categories", *sorted({a["primary_category"] for a in candidates})],
+        ["All categories", *ordered_categories(sorted({a["primary_category"] for a in candidates}))],
         key=f"{prefix}_category",
     )
     visible = [
@@ -97,6 +97,15 @@ def select_issue_entries(
                                 summary = st.text_area(
                                     "Summary", value=article["summary"], height=150, key=f"{form_key}_summary"
                                 )
+                                category_options = list(PRIMARY_CATEGORIES)
+                                if article["primary_category"] not in category_options:
+                                    category_options.append(article["primary_category"])
+                                edit_category = st.selectbox(
+                                    "Primary category", category_options,
+                                    index=category_options.index(article["primary_category"]),
+                                    help="Choose the main reader benefit; use tags for overlapping topics.",
+                                    key=f"{form_key}_category",
+                                )
                                 tags = st.text_input(
                                     "Tags", value=", ".join(article["tags"]),
                                     help="Separate tags with commas.", key=f"{form_key}_tags"
@@ -105,7 +114,8 @@ def select_issue_entries(
                             if saved:
                                 try:
                                     update_article(
-                                        database_path, article_id, title=title, summary=summary, tags=tags
+                                        database_path, article_id, title=title, summary=summary, tags=tags,
+                                        primary_category=edit_category
                                     )
                                 except Exception as error:
                                     st.error(str(error))

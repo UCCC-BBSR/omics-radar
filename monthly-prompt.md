@@ -125,6 +125,52 @@ follow-up. Enumeration means collecting the dated inventory; screening means
 reading titles and relevant abstracts/posts. Neither implies a full-text review
 of every item.
 
+**bioRxiv — enumerate, screen, and resolve the review queue**
+
+1. Enumerate the requested interval through the official API for bioinformatics,
+   genomics, cancer biology and systems biology, adding categories when relevant
+   to the requested topic. Follow all pages to each reported total. Preserve raw
+   version records, reconcile counts, and group versions by DOI for screening.
+   Use the API routes described under **Source coverage lessons and fallback
+   instructions**; adapt dates and pagination to the current response.
+2. Read **every unique in-window manuscript title**, including titles outside any
+   keyword filter. Keywords may prioritize the order of review, but must not be
+   the sole exclusion criterion. Read the abstract whenever relevance is plausible
+   or unclear. Include statistical methods, quality control, benchmarks, mapping,
+   annotation, regulatory inference, lineage tracing, study design, privacy,
+   reproducible workflows and practical resources—not just papers explicitly
+   titled “single-cell,” “spatial,” or “RNA-seq.”
+3. Work through the resulting priority queue in manageable batches within this
+   run. Read each candidate's substantive abstract or manuscript and assess its
+   contribution, evidence, limitations and overlap with existing entries. The
+   official API author abstract is acceptable when a landing page fails; disclose
+   abstract-only access. Do not stop after a small convenience sample or after
+   reaching the entry target. Save decisions between batches so work can resume
+   without losing or repeatedly reviewing candidates.
+4. Before selecting a manuscript, query its DOI version history. Record first
+   posting date, reviewed version and that version's posting date; use only
+   versions available within the requested window. A paper first posted in the
+   month remains eligible when reviewing a later in-month revision. For a paper
+   first posted earlier, establish the substantive change in the in-window revision
+   before treating it as eligible. The date-like DOI string is not date evidence.
+5. Check linked journal DOIs, titles, authors and method/study contributions against
+   all database dates and other candidates. A missing journal link does not prove
+   that a manuscript has never been peer reviewed. Label the curated version a
+   preprint, distinguish new studies from revisions, and avoid duplicate entries
+   for a journal version or later coverage of the same development.
+6. Maintain a per-DOI ledger with category, title, dates/version, review depth
+   (title, abstract or full text), decision and reason. Use selected, already
+   covered, excluded, unresolved or **not reviewed**. An unreviewed item is not an
+   exclusion; an unresolved item must state the missing evidence or lineage check.
+   Report counts separately for enumeration, title screening, abstract review,
+   selection and remaining work. Do not describe filtered-out titles as screened.
+7. Before insertion, revisit the priority queue and attempt the available evidence
+   fallbacks for remaining plausible candidates. First-pass screening is complete
+   only when all unique titles and all plausible/unclear abstracts have been
+   assessed. If access or execution limits leave work unfinished, preserve the
+   exact remaining queue, mark coverage partial and explain the limitation.
+   Add the verified subset without claiming the entire inventory was reviewed.
+
 **RNA-seq Blog**
 
 1. Attempt the public WordPress REST API on every run, alongside the dated HTML
@@ -178,6 +224,24 @@ of every item.
    abstract-only access and date disagreements, and leave unverified candidates
    unresolved. Topic searches supplement the inventory; they do not replace it.
 
+**Additional methods journals — required monthly checks**
+
+- Check Genome Biology, BMC Bioinformatics, Bioinformatics and PLOS Computational
+  Biology on every monthly run. Attempt dated publisher listings, then use
+  journal-level publisher-deposited Crossref metadata when listings fail. Confirm
+  the journal identity and ISSN, filter by online publication dates, paginate to
+  the reported total, and retain the query, counts and returned date span.
+- Screen all recovered titles and read available abstracts for plausible priority
+  candidates, including benchmarks, statistical analyses and software resources.
+  Use publisher abstracts, Europe PMC/PubMed and public author/project resources
+  to resolve missing text. Record metadata inventory coverage separately from
+  publisher-listing coverage and substantive review.
+- A zero-result online-date query is not proof of no publications: check alternate
+  journal identifiers and publisher listings, or broaden the metadata date query
+  and verify each candidate's first-online date individually. Do not substitute
+  issue, deposit or indexing dates for publication dates. Preserve disagreements
+  and unresolved records rather than silently discarding them.
+
 **Other archive and evidence fallbacks**
 
 - Fetch RSS directly when the web reader rejects XML, but inspect its oldest and
@@ -186,6 +250,16 @@ of every item.
 - For other WordPress aggregators such as R-bloggers, try their public REST API
   when HTML archives fail. Record 403s or other failures without assuming the
   RNA-seq Blog fallback works for every site.
+- Inspect response contents, not just HTTP status: a 200 response containing a
+  JavaScript or cookie challenge is not usable article text. Retry transient
+  timeouts or rate limits with bounded backoff, then try a different public
+  evidence route. Distinguish an empty metadata result from a retrieved abstract.
+  Public author-hosted manuscripts can resolve correspondence or commentary that
+  has no abstract; titles and search snippets alone cannot establish the substance.
+- For blogs, try the posts index and its RSS archive as well as the homepage.
+  Record the oldest/newest dates and pagination. A short Planet Python feed or
+  blocked newsletter issue leaves an explicit historical gap. Report “no posts
+  in the retrieved archive” with its date span when freshness is uncertain.
 - Resolve plausible candidates within the same run using the available primary
   evidence routes. Do not stop after a failed landing-page request or defer a
   strong candidate merely because the selection target has been reached.
@@ -197,11 +271,17 @@ of every item.
 - Nature Methods and Nature Biotechnology each have a separate paginated monthly
   inventory and boundary evidence, or an explicit retrieval limitation.
 - Every inventory item has a screening decision: selected, already covered,
-  excluded with a reason, or unresolved with the missing evidence stated. Plausible
+  excluded with a reason, unresolved with the missing evidence stated, or explicitly
+  not reviewed with a remaining-work record. Plausible
   priority candidates have received abstract/post review and primary verification
   attempts; “title screened” is not “paper reviewed.”
-- bioRxiv pagination, all other core-source checks and every required software
-  product check are also complete or explicitly marked partial/inaccessible.
+- bioRxiv counts reconcile from raw version records to unique manuscripts, with
+  all titles screened and all plausible/unclear abstracts assessed—or an explicit
+  partial-coverage report and saved remaining queue. Keyword-filter misses and
+  unreviewed records must not disappear from the completion report.
+- The four additional methods journals have inventory and screening outcomes.
+  All other core-source checks and every required software product check,
+  including Seurat, are complete or explicitly marked partial/inaccessible.
 - No verified priority candidate is omitted solely to stay within 15–25 entries.
   If I supplied an explicit cap, rank the candidates and report the remainder.
 
@@ -218,6 +298,7 @@ duplicating URLs elsewhere. Follow official redirects if a source moves.
 | R | [R NEWS](https://cran.r-project.org/doc/manuals/r-release/NEWS.html) | Statistical behavior, runtime changes, package compatibility, reproducibility |
 | uv | [GitHub releases](https://github.com/astral-sh/uv/releases) | Environments, locking, dependency resolution, packaging, Python management |
 | renv | [Changelog](https://rstudio.github.io/renv/news/index.html) | Lockfiles, restoration, repositories, portability, reproducibility |
+| Seurat | [GitHub releases](https://github.com/satijalab/seurat/releases) and [official release notes](https://satijalab.org/seurat/news/) | Single-cell and sample-level inference, spatial-data readers, SeuratObject compatibility, sketching/reproducibility changes and consequential coordinate or data-integrity fixes |
 | Nextflow | [GitHub releases](https://github.com/nextflow-io/nextflow/releases) | Workflow syntax, execution, containers, HPC/cloud support, migration requirements |
 | RStudio | [RStudio / Workbench release notes](https://docs.posit.co/ide/news/index.html) | RStudio IDE changes; distinguish Workbench-only features and licensing |
 | Positron | [Release notes](https://positron.posit.co/release-notes) and [GitHub releases](https://github.com/posit-dev/positron/releases) | R/Python analysis, notebooks, data exploration, debugging, assistants |
@@ -259,6 +340,9 @@ an entry when the month contains only routine maintenance.
    record; otherwise leave timing unresolved. A later blog recap does not redate
    a software release. A genuinely useful tutorial can qualify separately by its
    own posting date under the blog rules, with an explicit tutorial label.
+   A vignette's “compiled” timestamp is not its original publication date. Dataset
+   announcements must distinguish current access from planned future releases;
+   do not describe data expected next year as available this month.
 3. **Select by impact.** Include major stable releases and meaningful features,
    breaking changes, deprecations, end-of-support notices, substantial performance
    improvements, and consequential fixes affecting security, data integrity,
@@ -282,8 +366,10 @@ an entry when the month contains only routine maintenance.
    evidence URL exists, flag that limitation; do not invent tracking URLs to evade it.
 6. **Explain practical value.** Write 2–3 sentences covering what changed, why
    it matters for the team's analysis/development workflow, and any material
-   migration requirement or limitation. Use `Software & Tools`, `AI & Machine
-   Learning`, or `Security` as appropriate, with a product tag and focused topic tags.
+   migration requirement or limitation. Use `Software & Workflow Updates` for analysis software and
+   consequential security fixes, or `AI & Research Assistants` for general-purpose
+   assistants and agent workflows. Include a product tag and a `security` tag when
+   relevant. Categorize AI-based scientific methods by their scientific purpose.
    Checking for updates means researching them, not installing or upgrading software.
 7. **Audit every required product.** Record product, source checked, date span,
    versions/features considered, release date, channel, selection decision and
@@ -295,7 +381,7 @@ an entry when the month contains only routine maintenance.
 
 ### Source coverage lessons and fallback instructions
 
-These notes reflect the September and October 2026 passes. Treat observed failures as limits
+These notes reflect the September–November 2026 passes. Treat observed failures as limits
 of those retrieval attempts, not proof that a source is permanently unavailable.
 
 - **bioRxiv:** It was optional in the first pass; a targeted search found a PBMC
@@ -383,6 +469,34 @@ October follow-up lessons:
   entry; hold uncertain publication lineage for review rather than automatically
   treating a different DOI as new research.
 
+November follow-up lessons:
+
+- The first November run enumerated 1,586 unique bioRxiv manuscripts but selected
+  only 13 after reviewing a small subset. The follow-up verified 26 more, while
+  substantial review work still remained. These are historical counts, not a
+  monthly target. The required bioRxiv procedure above now separates complete
+  enumeration from title and abstract screening and requires working the queue
+  during the initial run.
+- Seurat was absent from the maintained watchlist, so its major release and
+  consequential spatial-coordinate patch were missed. It is now a **required**
+  monthly check. Review stable releases and relevant companion dependencies;
+  consolidate related releases while retaining their individual dates and any
+  changes to seeded results, data readers or compatibility.
+- Publisher-metadata fallbacks recovered useful Genome Biology, BMC Bioinformatics
+  and PLOS Computational Biology papers after direct archives failed. Apply these
+  fallbacks during the first pass, and do not treat an empty Bioinformatics query
+  as evidence that the journal published nothing.
+- Check which DOI in a blog belongs to the featured study. The Superb-seq post
+  also linked an older related preprint; taking the first DOI hyperlink would
+  have attached the wrong publication lineage to the entry.
+- Current coverage can describe older research: keep both dates and verify the
+  primary work, as with November RNA-fingerprinting coverage of an October study.
+  A tutorial compilation date cannot establish eligibility, and a planned UK
+  Biobank dataset release cannot be counted as newly available data.
+- Preserve each pass's original audit and append follow-up resolutions, entry IDs
+  and current queue counts. This keeps incomplete screening visible and prevents
+  later passes from repeating completed work or claiming historical completeness.
+
 ### Research and prepare entries
 
 1. Read repository instructions, `README.md`, and the current database helpers in
@@ -403,10 +517,38 @@ October follow-up lessons:
 4. Give each entry a faithful, readable title and a **2–3 sentence summary** of
    what is new and why it matters. Include material limitations or preprint status.
    Paraphrase; do not copy abstracts or marketing text.
-5. Choose exactly one category from the current `PRIMARY_CATEGORIES` constant:
-   `Software & Tools`, `Cancer Research`, `AI & Machine Learning`,
-   `Technology Platforms`, `Security`, `Community`, or `Other`.
-   Add 2–5 focused tags, reusing existing spelling and capitalization where possible.
+5. Choose exactly one of the seven categories below, matching
+   `PRIMARY_CATEGORIES` in the app. Assign by the main reader benefit, using tags
+   for overlapping subjects. Add 2–5 focused tags, reusing established spelling.
+   Legacy categories remain on older records but must not be used for new entries.
+
+| Category (newsletter order) | Use for |
+| --- | --- |
+| Cancer & Translational Research | Tumor biology, treatment response, resistance, biomarkers and translational findings; distinguish clinical validation from preliminary results |
+| Single-Cell & Spatial Omics | Cell annotation, integration, neighborhoods, trajectories, lineage analysis and computational single-cell/spatial methods |
+| Statistics, Benchmarks & Study Design | Statistical inference, differential testing, confounding, power, quality-control studies, model evaluation and privacy benchmarks |
+| Sequencing & Molecular Technologies | New assays, molecular measurements, long reads, RNA modifications, imaging platforms and sequencing-specific processing methods |
+| Software & Workflow Updates | Software releases, R/Python tooling, reproducible pipelines, development environments and consequential security fixes |
+| AI & Research Assistants | General-purpose AI assistants, coding agents and practical agent-assisted research workflows |
+| Resources, Tutorials & Community | Reference atlases and databases, practical tutorials, reviews/guides, training and community announcements |
+
+Category tie-breakers:
+
+- A spatial method using deep learning belongs under Single-Cell & Spatial Omics,
+  with an AI/machine-learning tag. AI is not a catch-all for scientific algorithms.
+- A study primarily evaluating methods or exposing bias belongs under Statistics,
+  Benchmarks & Study Design, even when its data are single-cell or cancer-related.
+- Put new experimental assays under Sequencing & Molecular Technologies; put
+  cancer findings under Cancer & Translational Research. Use the main contribution
+  to distinguish general methods demonstrated in tumors from cancer discoveries.
+- A release announcement for Seurat or Scanpy belongs under Software & Workflow
+  Updates; a new scientific analysis method using them belongs in its topic section.
+- Treat an atlas/database primarily offered for reuse as a resource; a study whose
+  central result is new tumor biology belongs in Cancer & Translational Research.
+- Keep preprint status visible in the title/summary and `preprint` tag. Review,
+  tutorial and release status describe content type, not an alternative taxonomy.
+  Security belongs with software updates and a `security` tag. Do not duplicate
+  an entry across sections.
 
 ### Insert and verify
 
@@ -437,6 +579,10 @@ Return:
    archive limitations. Distinguish “no qualifying items found” from “unable to check.”
    Include the RNA-seq Blog inventory/pagination totals and separate Nature Methods
    and Nature Biotechnology inventories, boundary evidence and screening decisions.
+   Report the additional methods-journal checks and bioRxiv's version-record,
+   unique-manuscript, title-screened, abstract-reviewed and remaining-queue counts.
+   Link the per-item decision ledger; separate unresolved evidence from not-yet-
+   reviewed candidates and do not present either group as verified overflow.
    Include the software watchlist audit with an outcome for every required product,
    selected release versions/dates, availability restrictions, and skipped-update reasons.
 4. Notable duplicates, uncertain dates, excluded candidates, and useful overflow,

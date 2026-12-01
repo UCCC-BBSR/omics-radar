@@ -84,3 +84,29 @@ def test_republishing_slug_replaces_snapshot(tmp_path):
     entries = get_report_entries(database, report_id)
     assert replaced_id == report_id
     assert [entry["title"] for entry in entries] == ["Second"]
+
+
+def test_editorial_section_order_and_legacy_categories():
+    from omics_radar.publishing import render_issue_body
+
+    def entry(title, category):
+        return dict(title=title, summary="Summary", url="https://example.org/" + title,
+                    primary_category=category, tags=[])
+
+    report = dict(title="November", period_start=date(2026, 11, 1),
+                  period_end=date(2026, 11, 30))
+    body = render_issue_body(report, [
+        entry("software-one", "Software & Workflow Updates"),
+        entry("spatial", "Single-Cell & Spatial Omics"),
+        entry("cancer", "Cancer & Translational Research"),
+        entry("software-two", "Software & Workflow Updates"),
+        entry("legacy", "Other"),
+    ])
+    assert body.index("cancer</a>") < body.index("spatial</a>") < body.index("software-one</a>")
+    assert body.index("software-one</a>") < body.index("software-two</a>")
+    assert body.count('class="category"') == 4
+    assert '>Other</h2>' in body
+    # An entirely historical issue retains the supplied section order.
+    legacy = render_issue_body(report, [entry("tools", "Software & Tools"),
+                                        entry("old-cancer", "Cancer Research")])
+    assert legacy.index("Software &amp; Tools") < legacy.index("Cancer Research")

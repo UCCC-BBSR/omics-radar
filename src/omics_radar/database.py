@@ -11,14 +11,23 @@ import duckdb
 
 
 PRIMARY_CATEGORIES = (
-    "Software & Tools",
-    "Cancer Research",
-    "AI & Machine Learning",
-    "Technology Platforms",
-    "Security",
-    "Community",
-    "Other",
+    "Cancer & Translational Research",
+    "Single-Cell & Spatial Omics",
+    "Statistics, Benchmarks & Study Design",
+    "Sequencing & Molecular Technologies",
+    "Software & Workflow Updates",
+    "AI & Research Assistants",
+    "Resources, Tutorials & Community",
 )
+DEFAULT_CATEGORY = "Software & Workflow Updates"
+
+
+def ordered_categories(categories: Iterable[str]) -> list[str]:
+    """Use editorial order while retaining legacy categories in their input order."""
+    present = list(dict.fromkeys(categories))
+    return [category for category in PRIMARY_CATEGORIES if category in present] + [
+        category for category in present if category not in PRIMARY_CATEGORIES
+    ]
 
 
 def _now() -> datetime:
@@ -168,7 +177,7 @@ def create_article(
     summary: str,
     date_added: date,
     url: str,
-    primary_category: str = "Other",
+    primary_category: str = DEFAULT_CATEGORY,
     tags: str | Iterable[str] = (),
 ) -> str:
     if not title.strip() or not summary.strip():
@@ -186,7 +195,7 @@ def create_article(
                 summary.strip(),
                 date_added,
                 validate_url(url),
-                primary_category.strip() or "Other",
+                primary_category.strip() or DEFAULT_CATEGORY,
                 json.dumps(normalize_tags(tags)),
                 timestamp,
                 timestamp,
@@ -215,7 +224,7 @@ def update_article(database_path: str | Path, article_id: str, **values: Any) ->
         if required in values and not str(values[required]).strip():
             raise ValueError(f"{required.title()} is required.")
     if "primary_category" in values:
-        values["primary_category"] = str(values["primary_category"]).strip() or "Other"
+        values["primary_category"] = str(values["primary_category"]).strip() or DEFAULT_CATEGORY
     for field in ("title", "summary"):
         if field in values:
             values[field] = str(values[field]).strip()

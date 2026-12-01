@@ -1,0 +1,2288 @@
+{
+  "biorxiv_review": [
+    {
+      "index": 42,
+      "doi": "10.64898/2026.11.04.764463",
+      "original_title": "DisCell: Separating Spillover from Niche Response in Spatial Transcriptomics",
+      "first_posted": "2026-11-06",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-06",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.04.764463v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.04.764463"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 49,
+      "doi": "10.64898/2026.11.05.764594",
+      "original_title": "Rapid, accurate, and memory-frugal sub-gene-level quantification of probe-based, multiplexed single-cell data",
+      "first_posted": "2026-11-06",
+      "version_reviewed": "2",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-06",
+          "published": "NA"
+        },
+        {
+          "version": "2",
+          "date": "2026-11-25",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.05.764594v2",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.05.764594"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 53,
+      "doi": "10.64898/2026.11.05.764698",
+      "original_title": "spearfish: ultrafast Δ-mapping of long reads to redundant transcriptomes",
+      "first_posted": "2026-11-06",
+      "version_reviewed": "4",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-06",
+          "published": "NA"
+        },
+        {
+          "version": "2",
+          "date": "2026-11-10",
+          "published": "NA"
+        },
+        {
+          "version": "3",
+          "date": "2026-11-15",
+          "published": "NA"
+        },
+        {
+          "version": "4",
+          "date": "2026-11-25",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.05.764698v4",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.05.764698"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 138,
+      "doi": "10.64898/2026.11.11.765974",
+      "original_title": "Single-cell transfer RNA sequencing reveals principles of translational regulation",
+      "first_posted": "2026-11-13",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-13",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.11.765974v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.11.765974"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 190,
+      "doi": "10.64898/2026.11.20.768241",
+      "original_title": "A harmonized human glioblastoma single-cell chromatin accessibility atlas (snATAC-seq, 10 studies, 67 patients, 1.65M nuclei, 2.08M peaks)",
+      "first_posted": "2026-11-28",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-28",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.20.768241v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.20.768241"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 232,
+      "doi": "10.64898/2026.11.07.765042",
+      "original_title": "LUCID: joint cell typing and neighbour-aware decontamination of segmented spatial transcriptomics",
+      "first_posted": "2026-11-09",
+      "version_reviewed": "3",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-09",
+          "published": "NA"
+        },
+        {
+          "version": "2",
+          "date": "2026-11-19",
+          "published": "NA"
+        },
+        {
+          "version": "3",
+          "date": "2026-11-26",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.07.765042v3",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.07.765042"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 254,
+      "doi": "10.64898/2026.11.25.769159",
+      "original_title": "exploreSE: interactive exploration of RNA-Seq data in the context of human genetic evidence",
+      "first_posted": "2026-11-30",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-30",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.25.769159v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.25.769159"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 275,
+      "doi": "10.64898/2026.11.04.764373",
+      "original_title": "Protify: A Benchmarking Platform Revealing Task Dependence and Homology Leakage in Protein Language Model Evaluation",
+      "first_posted": "2026-11-05",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-05",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.04.764373v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.04.764373"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 355,
+      "doi": "10.64898/2026.11.17.767312",
+      "original_title": "ARC-Impute: robust reference-guided spatial gene imputation through regularised cell-to-spot mapping",
+      "first_posted": "2026-11-19",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-19",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.17.767312v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767312"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 486,
+      "doi": "10.64898/2026.11.24.768897",
+      "original_title": "Standard benchmarking inflates gene-prioritization accuracy estimates",
+      "first_posted": "2026-11-27",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-27",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.24.768897v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768897"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 602,
+      "doi": "10.64898/2026.11.05.764757",
+      "original_title": "scPolyA enables efficient, interactive and agent-guided alternative polyadenylation analysis in single-cell and spatial transcriptomes",
+      "first_posted": "2026-11-09",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-09",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.05.764757v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.05.764757"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 630,
+      "doi": "10.64898/2026.10.30.763100",
+      "original_title": "SpaceBlocks: an expert-supervised workflow for cohort-level spatial transcriptomics analysis",
+      "first_posted": "2026-11-02",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-02",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.10.30.763100v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.30.763100"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 647,
+      "doi": "10.64898/2026.11.23.768643",
+      "original_title": "Measuring and reducing segmentation-driven cell-type labeling errors in imaging spatial transcriptomics",
+      "first_posted": "2026-11-27",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-27",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.23.768643v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768643"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 651,
+      "doi": "10.64898/2026.11.23.768628",
+      "original_title": "A systematic benchmark evaluation of algorithms for 3D tissue alignment and registration with spatial omics",
+      "first_posted": "2026-11-27",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-27",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.23.768628v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768628"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 1040,
+      "doi": "10.64898/2026.11.23.768692",
+      "original_title": "Benchmarking sample mispairing detection tools in complex cancer datasets",
+      "first_posted": "2026-11-24",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-24",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.23.768692v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768692"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 1121,
+      "doi": "10.64898/2026.11.24.768923",
+      "original_title": "A method to disentangle enhancer-gene interactions from latent factors in single-cell multi-omics data",
+      "first_posted": "2026-11-25",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-25",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.24.768923v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768923"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 1142,
+      "doi": "10.64898/2026.11.07.765075",
+      "original_title": "Statistical significance testing for spatial domain detection in spatial transcriptomics",
+      "first_posted": "2026-11-10",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-10",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.07.765075v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.07.765075"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 1164,
+      "doi": "10.64898/2026.11.24.768840",
+      "original_title": "A noise-corrected metric for evaluating spatial transcriptomics predicted from histology",
+      "first_posted": "2026-11-24",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-24",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.24.768840v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768840"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 1201,
+      "doi": "10.64898/2026.10.28.762703",
+      "original_title": "ARCADE disentangles cell abundance from continuous transcriptional state in spatial transcriptomics",
+      "first_posted": "2026-11-03",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-03",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.10.28.762703v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.28.762703"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 1221,
+      "doi": "10.64898/2026.11.17.767299",
+      "original_title": "FULL-seq reveals isoform-specific regulatory architecture in single cells",
+      "first_posted": "2026-11-18",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-18",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.17.767299v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767299"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 1282,
+      "doi": "10.64898/2026.11.16.763092",
+      "original_title": "SpaceMACE: Spatially-Aware Tumour Cell Annotation for Spatial Transcriptomics",
+      "first_posted": "2026-11-17",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-17",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.16.763092v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.16.763092"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 1364,
+      "doi": "10.64898/2026.11.24.769033",
+      "original_title": "Benchmarking sequence-to-function models and mapping enhancer-gene interactions with E2GScore",
+      "first_posted": "2026-11-26",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-26",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.24.769033v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.769033"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 1397,
+      "doi": "10.64898/2026.11.09.765522",
+      "original_title": "DE-Rigor-Agent: An Agentic Workflow for Assumption-Aware Differential Expression Analysis of Bulk RNA-seq Data",
+      "first_posted": "2026-11-11",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-11",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.09.765522v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.09.765522"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 1448,
+      "doi": "10.64898/2026.11.03.763929",
+      "original_title": "Marker-specific pixel attribution for single-cell protein quantification with PixAQ",
+      "first_posted": "2026-11-04",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-04",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.03.763929v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.03.763929"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 1449,
+      "doi": "10.64898/2026.11.02.763572",
+      "original_title": "BioTrajX: evaluating biological plausibility in single-cell trajectory inference",
+      "first_posted": "2026-11-04",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-04",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.02.763572v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.02.763572"
+      ],
+      "decision": "selected"
+    },
+    {
+      "index": 1564,
+      "doi": "10.64898/2026.11.19.767955",
+      "original_title": "SOUR Disentangles Heritable and Microenvironmental Contributions to Intratumoral Heterogeneity in Spatial Lineage Tracing Data",
+      "first_posted": "2026-11-20",
+      "version_reviewed": "1",
+      "version_history": [
+        {
+          "version": "1",
+          "date": "2026-11-20",
+          "published": "NA"
+        }
+      ],
+      "evidence_urls": [
+        "https://www.biorxiv.org/content/10.64898/2026.11.19.767955v1",
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.19.767955"
+      ],
+      "decision": "selected"
+    }
+  ],
+  "previous_unresolved_resolutions": [
+    {
+      "doi": "10.1038/s41592-026-03297-2",
+      "title": "More is more: why cell number matters in microscopy",
+      "date": "2026-11-04",
+      "url": "https://doi.org/10.1038/s41592-026-03297-2",
+      "decision": "selected",
+      "reason": "Substantive publisher text recovered; primary evidence and dates checked. Added in follow-up."
+    },
+    {
+      "doi": "10.1038/s41592-026-03315-3",
+      "title": "Interpreting MS-based imaging analyses of lipids",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.1038/s41592-026-03315-3",
+      "decision": "unresolved",
+      "reason": "Publisher date recovered, but correspondence/reply substance remains unavailable after ordinary retrieval and search. Title alone is insufficient."
+    },
+    {
+      "doi": "10.1038/s41592-026-03269-6",
+      "title": "Biological foundation models",
+      "date": "2026-11-05",
+      "url": "https://doi.org/10.1038/s41592-026-03269-6",
+      "decision": "excluded",
+      "reason": "Publisher confirms a short introductory foundation-model explanation. Available content does not establish an actionable new method; not added as a research development."
+    },
+    {
+      "doi": "10.1038/s41592-026-03377-3",
+      "title": "Reply to: Interpreting MS-based imaging analyses of lipids",
+      "date": "2026-11-30",
+      "url": "https://doi.org/10.1038/s41592-026-03377-3",
+      "decision": "unresolved",
+      "reason": "Publisher date recovered, but correspondence/reply substance remains unavailable after ordinary retrieval and search. Title alone is insufficient."
+    },
+    {
+      "doi": "10.1038/s41587-026-03390-z",
+      "title": "Searching perturbation dictionaries with RNA fingerprints",
+      "date": "2026-11-10",
+      "url": "https://doi.org/10.1038/s41587-026-03390-z",
+      "decision": "selected",
+      "reason": "Substantive publisher text recovered; primary evidence and dates checked. Added in follow-up."
+    },
+    {
+      "doi": "10.1038/s41587-026-03388-7",
+      "title": "UK Biobank adds immune and brain health layers",
+      "date": "2026-11-10",
+      "url": "https://doi.org/10.1038/s41587-026-03388-7",
+      "decision": "unresolved",
+      "reason": "Official brain-health project announcement found, but data availability is expected from 2027. Immune-layer availability and the complete highlighted development remain unverified; not inserted as a November data release.",
+      "additional_evidence": "https://www.ukbiobank.ac.uk/news/scientists-aim-to-uncover-the-earliest-signs-of-dementia-and-parkinsons/"
+    }
+  ],
+  "new_journal_inventories": {
+    "genome-biology": {
+      "query": "https://api.crossref.org/journals/1474-760X/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000",
+      "reported_total": 42,
+      "retrieved": 42,
+      "records": [
+        {
+          "doi": "10.1186/s13059-026-04356-9",
+          "title": "Unsupervised multi-omics analysis reveals potential interactions and candidate features for phenotype classification in equine pituitary pars intermedia dysfunction",
+          "publication_date": "2026-11-25",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04363-w",
+          "title": "PFPTok enables efficient long-context genomic sequence modeling",
+          "publication_date": "2026-11-27",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04318-1",
+          "title": "Evaluating metagenomic analyses for undercharacterized environments",
+          "publication_date": "2026-11-25",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04330-5",
+          "title": "Human astrocyte aging couples chromatin closure to focal G-quadruplex accumulation",
+          "publication_date": "2026-11-16",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04332-3",
+          "title": "Structure-guided engineering of eukaryotic Fanzor-ωRNA system enhances in vivo gene editing for dystrophin restoration in a Duchenne mouse model",
+          "publication_date": "2026-11-13",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04360-z",
+          "title": "A long-read metagenomic catalog of near-finished bacterial genomes from Shanghai pet dogs captures gut microbial diversity across geographically distinct cohorts",
+          "publication_date": "2026-11-25",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04367-6",
+          "title": "Single-nucleus proteomics reveals proteins regulating LPS-induced nucleocytoplasmic transport in macrophages",
+          "publication_date": "2026-11-24",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04343-0",
+          "title": "Integrating hyperspectral phenomics and genome-wide association analysis reveals a ribosome assembly factor regulating wheat grain protein content under drought stress",
+          "publication_date": "2026-11-17",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04337-y",
+          "title": "Spatial transcriptomics defines segmental and temporal dynamics of pig intestinal epithelium",
+          "publication_date": "2026-11-11",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1186/s13059-026-04341-2",
+          "title": "Using gene co-expression graph topological fingerprints to enhance pathway activity scoring via xGATE",
+          "publication_date": "2026-11-21",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04349-8",
+          "title": "Benchmarking computational tools for locus-specific analysis of transposable elements in single-cell RNA-seq datasets",
+          "publication_date": "2026-11-19",
+          "decision": "selected",
+          "reason": "Publisher online date and substantive author abstract reviewed."
+        },
+        {
+          "doi": "10.1186/s13059-026-04333-2",
+          "title": "Genome-wide scan for transmission ratio distortion in trios from the Norwegian MoBa cohort rules out moderate distortion at common variants",
+          "publication_date": "2026-11-05",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04354-x",
+          "title": "Dynamic changes in mRNA isoform usage during human retinal organoid development",
+          "publication_date": "2026-11-19",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04353-y",
+          "title": "Adding layers of information to scRNA-seq data using pre-trained language models",
+          "publication_date": "2026-11-19",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1186/s13059-026-04324-3",
+          "title": "STRUCT: a statistical approach to detect conserved RNA secondary structures from raw sequencing data without multiple sequence alignment",
+          "publication_date": "2026-11-17",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04340-3",
+          "title": "FLORA-seq enables ultra-high throughput full-length single-cell RNA profiling",
+          "publication_date": "2026-11-19",
+          "decision": "unresolved",
+          "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+        },
+        {
+          "doi": "10.1186/s13059-026-04359-6",
+          "title": "Long-range genomic loci stochastically assemble into hierarchical chromosome structures",
+          "publication_date": "2026-11-25",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04350-1",
+          "title": "SPiCe: integrative spatial modelling of cellular plasticity using graph neural networks and geostatistics",
+          "publication_date": "2026-11-19",
+          "decision": "selected",
+          "reason": "Publisher online date and substantive author abstract reviewed."
+        },
+        {
+          "doi": "10.1186/s13059-026-04336-z",
+          "title": "MitoScope: a comprehensive mitochondrial genome analysis workflow for long-read sequencing data",
+          "publication_date": "2026-11-17",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04351-0",
+          "title": "Joint-Cabernet enables scalable single-cell joint profiling of transcriptomes with DNA methylation and hydroxymethylation in the brain",
+          "publication_date": "2026-11-19",
+          "decision": "unresolved",
+          "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+        },
+        {
+          "doi": "10.1186/s13059-026-04335-0",
+          "title": "quasar: flexible and efficient count-distribution and mixed-model methods for eQTL mapping",
+          "publication_date": "2026-11-26",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04371-w",
+          "title": "Identifying regulatory RNA binding proteins in Drosophila UTRs using a genomic foundation model and explainable AI",
+          "publication_date": "2026-11-30",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04331-4",
+          "title": "Short-read sequencing benchmarking with donor-specific assemblies",
+          "publication_date": "2026-11-10",
+          "decision": "unresolved",
+          "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+        },
+        {
+          "doi": "10.1186/s13059-026-04312-7",
+          "title": "EnzyREx: deep learning enables reaction-based comprehensive enzyme screening",
+          "publication_date": "2026-11-03",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04355-w",
+          "title": "LmPro-Nano: a method for nanobody optimization using pretrained language and energy prediction models",
+          "publication_date": "2026-11-21",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04344-z",
+          "title": "Evolution of plant genome architecture: a decade of progress",
+          "publication_date": "2026-11-19",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1186/s13059-026-04326-1",
+          "title": "Community benchmarking of generative models for privacy-preserving synthetic bulk RNA-seq data generation",
+          "publication_date": "2026-11-09",
+          "decision": "selected",
+          "reason": "Publisher online date and substantive author abstract reviewed."
+        },
+        {
+          "doi": "10.1186/s13059-026-04311-8",
+          "title": "Pennycress population genomics reveals a complex global expansion history and local climate-adaptation targets for neodomestication",
+          "publication_date": "2026-11-18",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04325-2",
+          "title": "UniqSketch: sensitive and resource-efficient strain-level detection in metagenomes",
+          "publication_date": "2026-11-03",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04339-w",
+          "title": "G-quadruplex profiling using single-cell CUT&Tag offers insight into the epigenetic landscape of the developing mouse brain",
+          "publication_date": "2026-11-13",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1186/s13059-026-04364-9",
+          "title": "Transposable element copy number variation reveals demographic and environment-associated dynamics during apple domestication",
+          "publication_date": "2026-11-21",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04358-7",
+          "title": "Benchmarking of haplotype- and clone-specific detection callers of complex copy number alterations in single-cell DNA sequencing with HCDSIM and HCBench",
+          "publication_date": "2026-11-23",
+          "decision": "unresolved",
+          "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+        },
+        {
+          "doi": "10.1186/s13059-026-04357-8",
+          "title": "AURA decomposes spatial gene expression to reveal composition-dependent regulation",
+          "publication_date": "2026-11-24",
+          "decision": "unresolved",
+          "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+        },
+        {
+          "doi": "10.1186/s13059-026-04361-y",
+          "title": "The structure-specific endonuclease HIGLE contributes to TONSOKU-mediated DNA repair during replication in Arabidopsis thaliana",
+          "publication_date": "2026-11-23",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04338-x",
+          "title": "The rise, evolution and future of whole genome projects in Asian populations",
+          "publication_date": "2026-11-14",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04352-z",
+          "title": "Inherent specificity and variation sensitivity as quantitative metrics for RNA binding proteins",
+          "publication_date": "2026-11-19",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04365-8",
+          "title": "FOXK2 lactylation drives sorafenib resistance in hepatocellular carcinoma by activating fatty acid oxidation",
+          "publication_date": "2026-11-23",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04345-y",
+          "title": "Naturally occurring variation in gene-associated transposable elements impacts gene expression and phenotypic diversity in woodland strawberry",
+          "publication_date": "2026-11-19",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04316-3",
+          "title": "AMP Challenge: towards a standardized, community-wide benchmark for AI-driven antimicrobial peptide design",
+          "publication_date": "2026-11-14",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1186/s13059-026-04327-0",
+          "title": "G2PT: a genotype–phenotype transformer to assess and explain polygenic risk",
+          "publication_date": "2026-11-23",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04321-6",
+          "title": "Korea10K integrates 10,239 whole genomes with multiomic and clinical health information as a Korean reference dataset",
+          "publication_date": "2026-11-20",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s13059-026-04347-w",
+          "title": "scDCF: detecting disease-associated cells from scRNA-seq using GWAS findings and healthy reference panels",
+          "publication_date": "2026-11-19",
+          "decision": "unresolved",
+          "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+        }
+      ]
+    },
+    "bmc-bioinformatics": {
+      "query": "https://api.crossref.org/journals/1471-2105/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000",
+      "reported_total": 50,
+      "retrieved": 50,
+      "records": [
+        {
+          "doi": "10.1186/s12859-026-06744-1",
+          "title": "GraphPepTox: a structure-aware pre-trained framework for peptide toxicity prediction using geometric graph transformer and LoRA-based fine-tuning",
+          "publication_date": "2026-11-06",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06751-2",
+          "title": "CREMA: recovery of high clonal fraction mosaic chromosomal alterations missed by phase-based detection",
+          "publication_date": "2026-11-10",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06752-1",
+          "title": "pSLiM: Clustering of protein language model embeddings enables hypothesis‑driven identification and prioritization of short protein motifs",
+          "publication_date": "2026-11-23",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06734-3",
+          "title": "Efficient and generalizable deep attention with weighted residuals for drug-target interaction prediction",
+          "publication_date": "2026-11-18",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06755-y",
+          "title": "Web-based analysis of microscopy images with Galaxy Image Analysis",
+          "publication_date": "2026-11-26",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06746-z",
+          "title": "Integrating MeSH semantics and knowledge graph topology for structure-agnostic drug-drug interaction prediction",
+          "publication_date": "2026-11-24",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06733-4",
+          "title": "A hybrid framework for uncertainty quantification in partially observed dynamic biological systems",
+          "publication_date": "2026-11-23",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06753-0",
+          "title": "CNVision: a computational framework for functional interpretation of intragenic copy number variants",
+          "publication_date": "2026-11-14",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06763-y",
+          "title": "TADDM-WMHHGCN: a weighted multi-head hypergraph convolutional network for predicting triple associations among drugs, diseases, and miRNAs",
+          "publication_date": "2026-11-11",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06740-5",
+          "title": "Determining gene specificity from multivariate single-cell RNA sequencing data",
+          "publication_date": "2026-11-17",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1186/s12859-026-06729-0",
+          "title": "A CpG score-based gene set enrichment test for analysis of DNA methylation data with a hierarchical structure",
+          "publication_date": "2026-11-23",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06709-4",
+          "title": "MoleMap: fast alignment-free molecule mapping for long-read and linked-read sequencing data",
+          "publication_date": "2026-11-04",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06767-8",
+          "title": "BactFlow: a graphical workflow for bacterial genome assembly and annotation",
+          "publication_date": "2026-11-11",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06768-7",
+          "title": "NeRNA-Web: A web-based platform for structure-aware negative RNA generation and comparative evaluation in ncRNA classification",
+          "publication_date": "2026-11-18",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06653-3",
+          "title": "SWANS: a highly configurable analysis pipeline for single-cell and single-nucleus RNA-sequencing data",
+          "publication_date": "2026-11-12",
+          "decision": "unresolved",
+          "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+        },
+        {
+          "doi": "10.1186/s12859-026-06754-z",
+          "title": "AnnST: robust cross-section tissue domain label transfer in spatial transcriptomics via contrastive learning and optimal transport",
+          "publication_date": "2026-11-13",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1186/s12859-026-06711-w",
+          "title": "PHI: a Galaxy-based workflow for reproducible prophage-host interaction analysis and standardized viral-genomics reporting",
+          "publication_date": "2026-11-11",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06728-1",
+          "title": "Comparison of interventional causal structure learning algorithms for gene regulatory network inference",
+          "publication_date": "2026-11-14",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06788-3",
+          "title": "Bayesian analysis of binary and time-to-event outcomes using sub-compositional microbiome data",
+          "publication_date": "2026-11-26",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06676-w",
+          "title": "BICEP: an extension to indels and copy number variants for rare variant prioritisation in pedigree analysis",
+          "publication_date": "2026-11-06",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06769-6",
+          "title": "Track display jockey (trackDJ): a user-friendly R package for visualization of epigenomic data",
+          "publication_date": "2026-11-11",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06717-4",
+          "title": "LoRA-BERT: a natural language processing model for robust and accurate prediction of long non-coding RNAs",
+          "publication_date": "2026-11-11",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06762-z",
+          "title": "ExP Heatmap: an ordered-pair workflow for regional cross-population genomic visualization",
+          "publication_date": "2026-11-14",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06730-7",
+          "title": "SHAKIRA: Scaled hierarchical ancestry K-population inference from RNA-seq alignments",
+          "publication_date": "2026-11-03",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1186/s12859-026-06774-9",
+          "title": "Sequence-based prediction of protein desiccation tolerance using protein language models",
+          "publication_date": "2026-11-16",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06722-7",
+          "title": "EIHR-PROT: explicit modelling of homology reliability for protein function prediction",
+          "publication_date": "2026-11-02",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06758-9",
+          "title": "Gene-Miner: an evidence-integrating Nextflow pipeline for reference re-annotation and protein-coding gene discovery",
+          "publication_date": "2026-11-13",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06748-x",
+          "title": "Multi-institutional harmonization framework for heterogeneous panel-based NGS in precision oncology",
+          "publication_date": "2026-11-24",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06736-1",
+          "title": "KlaDB: a multi‑species database of protein Lysine Lactylation with benchmarking of prediction models",
+          "publication_date": "2026-11-06",
+          "decision": "selected",
+          "reason": "Publisher online date and substantive author abstract reviewed."
+        },
+        {
+          "doi": "10.1186/s12859-026-06700-z",
+          "title": "Modality-aware external attention with explicit cross-omics interaction modelling for breast cancer subtype classification",
+          "publication_date": "2026-11-03",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1186/s12859-026-06738-z",
+          "title": "Predicting protein-RNA binding signals with a hybrid deep neural network",
+          "publication_date": "2026-11-03",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06743-2",
+          "title": "Database for ancestry-specific cross-tissue gene expression models: AGEMdb",
+          "publication_date": "2026-11-06",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06756-x",
+          "title": "CADE: a reference-free workflow for coefficient-sensitivity analysis in bulk transcriptomic differential expression",
+          "publication_date": "2026-11-07",
+          "decision": "unresolved",
+          "reason": "Crossref had no abstract, Europe PMC returned no record after retry where needed, and ordinary publisher retrieval returned a challenge. Requires substantive evidence."
+        },
+        {
+          "doi": "10.1186/s12859-026-06766-9",
+          "title": "SUN for scRNA-seq: stable-interval and embedding-based approximate silhouette guided Louvain resolution selection",
+          "publication_date": "2026-11-14",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1186/s12859-026-06731-6",
+          "title": "Benchmarking precision matrix estimation methods for differential co-expression network analysis",
+          "publication_date": "2026-11-11",
+          "decision": "selected",
+          "reason": "Publisher online date and substantive author abstract reviewed."
+        },
+        {
+          "doi": "10.1186/s12859-026-06685-9",
+          "title": "Pixel-level DNA encoding with codon pattern feature extraction for oral cancer classification using transformer ensembles",
+          "publication_date": "2026-11-18",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1186/s12859-026-06749-w",
+          "title": "Auditing correlational gene regulatory networks through perturbation-grounded causal analysis for drug target prioritization",
+          "publication_date": "2026-11-10",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06682-y",
+          "title": "ZipAEr: A compressive convolutional autoencoder for high-dimensional spatial omics data at subcellular resolution",
+          "publication_date": "2026-11-24",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1186/s12859-026-06732-5",
+          "title": "New HisKA-like HMM profiles uncover insights on histidine kinase diversity",
+          "publication_date": "2026-11-19",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06747-y",
+          "title": "An attention-based transformer feature selection method for high-dimensional, low-sample gene expression data",
+          "publication_date": "2026-11-19",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06721-8",
+          "title": "Soft-voting for robust common line assessment in cryo-EM angular reconstruction",
+          "publication_date": "2026-11-02",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06727-2",
+          "title": "Robust model calibration in large-scale systems biology via an adaptive hybrid algorithm",
+          "publication_date": "2026-11-12",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06695-7",
+          "title": "Check my sample sheet: a web application for validating illumina sample sheets before demultiplexing",
+          "publication_date": "2026-11-11",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06698-4",
+          "title": "LEEN: local equivariant energy networks with evolution-guided structural reasoning for protein stability prediction",
+          "publication_date": "2026-11-03",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06779-4",
+          "title": "SPARC: sparsity-aware structural consistency for single-cell RNA-seq imputation",
+          "publication_date": "2026-11-23",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1186/s12859-026-06776-7",
+          "title": "Complex-valued representations of time-series gene expression profiles for network analysis",
+          "publication_date": "2026-11-18",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06726-3",
+          "title": "AMR GeoMapper: client-side geospatial and temporal visualization of user-provided antimicrobial resistance data",
+          "publication_date": "2026-11-03",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1186/s12859-026-06737-0",
+          "title": "nf-core/methylong enables reproducible cross-platform analysis of long-read DNA methylation",
+          "publication_date": "2026-11-16",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06773-w",
+          "title": "MycoCirc: a pan-fungal multi-modal pretrained model for fungal circRNA prediction from genome sequence",
+          "publication_date": "2026-11-16",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1186/s12859-026-06742-3",
+          "title": "A novel approach for integrating Mamba and diffusion in 3D medical imaging",
+          "publication_date": "2026-11-27",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        }
+      ]
+    },
+    "plos-computational": {
+      "query": "https://api.crossref.org/journals/1553-7358/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000",
+      "reported_total": 81,
+      "retrieved": 81,
+      "records": [
+        {
+          "doi": "10.1371/journal.pcbi.1013738",
+          "title": "Microbial cell-adaptive segmentation in quantitative phase imaging",
+          "publication_date": "2026-11-30",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014934",
+          "title": "Ten simple rules for a department chair",
+          "publication_date": "2026-11-06",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014963",
+          "title": "TopoPPI: A geometry-aware platform for visualization and low-distortion mapping of protein-protein interaction interfaces",
+          "publication_date": "2026-11-17",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014994",
+          "title": "Beyond profiles: Supervised repeat annotation using protein embeddings",
+          "publication_date": "2026-11-24",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014981",
+          "title": "AlphaInterp: Revealing how AlphaFold 3 processes structure, confidence, and evolutionary information",
+          "publication_date": "2026-11-19",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014933",
+          "title": "PINN-based functional inference in size-structured population models: Application to fish oogenesis",
+          "publication_date": "2026-11-06",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014828",
+          "title": "Exploring the mechanism of oxfendazole in inhibiting osteosarcoma-induced osteolysis based on single-cell RNA seqsuencing",
+          "publication_date": "2026-11-17",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014935",
+          "title": "A computational framework to model cartilage degeneration induced by mechanoinflammation and cytokine-driven inflammation in post-traumatic osteoarthritis",
+          "publication_date": "2026-11-05",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014064",
+          "title": "Pupil dynamics reflect uncertainty-driven adjustments of probability learning",
+          "publication_date": "2026-11-20",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014977",
+          "title": "Ionic condition-dependent allostery shapes ribosomal dynamics",
+          "publication_date": "2026-11-20",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014990",
+          "title": "Statistical analysis of residue contact energies reveals folding determinants of ion channels",
+          "publication_date": "2026-11-23",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014949",
+          "title": "Aging out of the blue: Region-specific epigenetic clock calibration for a blue zone with the DNAm SuperLearner",
+          "publication_date": "2026-11-18",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014953",
+          "title": "Burst-to-burst information resetting in sequential rhythmic neural activity",
+          "publication_date": "2026-11-11",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014907",
+          "title": "Deciphering the replication-division coordination in E. coli: A unified mathematical framework for systematic model comparison",
+          "publication_date": "2026-11-24",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014980",
+          "title": "Coupling mathematical modeling with a novel human intestinal stem cell system to understand feedback regulation during planar cell polarity",
+          "publication_date": "2026-11-30",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014926",
+          "title": "Exploring the potential of bile fluid dynamics analysis to inform clinical strategies for choledochal cysts: Experimental and numerical studies",
+          "publication_date": "2026-11-17",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014900",
+          "title": "Gray bats heighten their response to social cues when navigating group flight in environments with obstacles",
+          "publication_date": "2026-11-19",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014968",
+          "title": "CoEVFold suite: User friendly pipelines to visually represent protein coevolution",
+          "publication_date": "2026-11-24",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014927",
+          "title": "Beyond unseen entities: Auditable cold-start evaluation for drug interaction prediction",
+          "publication_date": "2026-11-10",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014931",
+          "title": "Folding without glutamine: Proteome-scale removal of a canonical amino acid",
+          "publication_date": "2026-11-03",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014872",
+          "title": "Direction-selective retinal ganglion cells encode motion direction uniformly, despite having discretely distributed cardinal preferences",
+          "publication_date": "2026-11-02",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014883",
+          "title": "FDTest: Fluctuation-dissipation theorem as a test for memory effects in brain dynamics",
+          "publication_date": "2026-11-11",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014920",
+          "title": "Estimating rates of SARS-CoV-2 lineage spread using graph spectra from genetic sequence data",
+          "publication_date": "2026-11-10",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014932",
+          "title": "AlphaFold models of host-pathogen interactions elucidate the prevalence and structural modes of molecular mimicry",
+          "publication_date": "2026-11-23",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014969",
+          "title": "Protein sequence domain annotation using a language model",
+          "publication_date": "2026-11-25",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014494",
+          "title": "mirCCC: Repression-aware graph learning for miRNA-mediated cell-cell communication inference",
+          "publication_date": "2026-11-25",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014924",
+          "title": "An antigen-specific protein language model guides CDR optimization for antibody design",
+          "publication_date": "2026-11-11",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014910",
+          "title": "Decomposition of the S. aureus pangenome reveals evolving genetic repertoire associated with adaptation and virulence",
+          "publication_date": "2026-11-12",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014925",
+          "title": "Ontology pre-training improves machine learning-based predictions for metabolites",
+          "publication_date": "2026-11-17",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014995",
+          "title": "A discovery of emergent drivers pipeline uncovers parameter hierarchies in spatiotemporal agent-based tumor models",
+          "publication_date": "2026-11-25",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014978",
+          "title": "Sequence control of hydration structure and dynamics in peptide condensates",
+          "publication_date": "2026-11-30",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014917",
+          "title": "Shapley fields reveal mosaic chemotopic organization in the mouse olfactory bulb across diverse chemical feature sets",
+          "publication_date": "2026-11-04",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1015002",
+          "title": "Modeling sodium transport in kidney tubuloids - A pilot computational study",
+          "publication_date": "2026-11-30",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1013952",
+          "title": "Global sensitivity analysis for stochastic models of infectious diseases: Re-emergence of yellow fever virus in the Americas as a case study",
+          "publication_date": "2026-11-03",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014946",
+          "title": "A flexible agent-based modelling framework of multi-serotype pneumococcal carriage to evaluate vaccine strategies in large populations",
+          "publication_date": "2026-11-16",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1013610",
+          "title": "SwimmingIndividuals: A high-performance agent-based model for marine ecosystems",
+          "publication_date": "2026-11-06",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014374",
+          "title": "Differential vulnerability of stimulus-locked and persistent gamma oscillations: Implications in schizophrenia",
+          "publication_date": "2026-11-24",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014519",
+          "title": "Functional data analysis of spatial clustering identifies prognostic T cell patterns in ovarian cancer",
+          "publication_date": "2026-11-30",
+          "decision": "selected",
+          "reason": "Publisher online date and substantive author abstract reviewed."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014960",
+          "title": "Inferring population-level physiologically based model parameters for sleep in infancy and young childhood",
+          "publication_date": "2026-11-20",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014959",
+          "title": "GapCNV: A comprehensive framework for CNV detection in low-input DNA sequencing data",
+          "publication_date": "2026-11-17",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014940",
+          "title": "Hierarchical data-driven dynamical surrogate models of social decision-making",
+          "publication_date": "2026-11-17",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014965",
+          "title": "Biophysically grounded deep learning improves protein–protein ΔΔG prediction",
+          "publication_date": "2026-11-25",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014922",
+          "title": "Ten simple rules for creating and maintaining FAIR competency frameworks",
+          "publication_date": "2026-11-16",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014942",
+          "title": "Entangled stoichiometric objectives shape microbial catabolism",
+          "publication_date": "2026-11-13",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014485",
+          "title": "A structure-derived contact-network responsiveness atlas of human proteins",
+          "publication_date": "2026-11-25",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014945",
+          "title": "Rollout models of human planning with exact action probabilities",
+          "publication_date": "2026-11-20",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014904",
+          "title": "PhysInfer: A physics-constrained neural network for adaptive inference of transcriptional bursting from single-cell RNA-seq",
+          "publication_date": "2026-11-11",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014939",
+          "title": "TriTower-m6Am: A triple-tower heterogeneous deep learning architecture integrating semantic, sequential, and structural information for mRNA N6,2′-O-dimethyladenosine site prediction",
+          "publication_date": "2026-11-05",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014955",
+          "title": "Epidemic control under incomplete observations through mechanistic state reconstruction and multi-agent learning",
+          "publication_date": "2026-11-16",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014985",
+          "title": "Multi-model forecasting of respiratory disease activity in Germany during the 2024–2025 season",
+          "publication_date": "2026-11-23",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014944",
+          "title": "Systematic clustering alignment and feature characterization for single-cell omics using ACE-OF-Clust",
+          "publication_date": "2026-11-25",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014970",
+          "title": "Vascular modelling of peripheral ischaemic disease response",
+          "publication_date": "2026-11-24",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014971",
+          "title": "Neuronal XOR computation requires temporally activated synaptic information",
+          "publication_date": "2026-11-16",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014962",
+          "title": "A statistical framework to identify gene-gene interactions underlying multiple dichotomous phenotypes from genotype data",
+          "publication_date": "2026-11-18",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014947",
+          "title": "Epidemic reproduction numbers in spatial networks",
+          "publication_date": "2026-11-30",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014956",
+          "title": "Pepti-DrugPhAI: Multimodal AI-evaluator for functional pharmacokinetics and toxicity of peptides",
+          "publication_date": "2026-11-11",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014876",
+          "title": "Sparse networks of conformational fluctuations communicate digital signals within proteins",
+          "publication_date": "2026-11-30",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014908",
+          "title": "The influence of ensemble size and composition on the performance of combined real-time COVID-19 forecasts",
+          "publication_date": "2026-11-03",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014894",
+          "title": "Bayesian efficient coding",
+          "publication_date": "2026-11-04",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014929",
+          "title": "Large-scale analysis of AlphaFold structures reveals organism-specific physicochemical signatures",
+          "publication_date": "2026-11-23",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014998",
+          "title": "Multiscale learning and topological analysis across complex postures enable robust nematode size quantification in pharmacological assays",
+          "publication_date": "2026-11-30",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014979",
+          "title": "Generating scRNA-seq data from bulk RNA-seq using a Gaussian mixture variational autoencoder",
+          "publication_date": "2026-11-25",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014958",
+          "title": "Distance by de-correlation: Computing distance with heterogeneous grid cells",
+          "publication_date": "2026-11-30",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014916",
+          "title": "Ten simple rules for a successful global health roundtable",
+          "publication_date": "2026-11-05",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014881",
+          "title": "kinGEMs: A robust and scalable framework for resource-constraint models through stochastic tuning of deep learning-predicted kinetic parameters",
+          "publication_date": "2026-11-06",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014954",
+          "title": "Sphinx: An R package for adaptive spatial neighborhood modeling and functional analysis in spatial omics",
+          "publication_date": "2026-11-11",
+          "decision": "selected",
+          "reason": "Publisher online date and substantive author abstract reviewed."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014974",
+          "title": "A hybrid mixture approach for clustering and characterizing biomedical data",
+          "publication_date": "2026-11-20",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014150",
+          "title": "PhagePickr: A bacteria-centric computational tool for designing resistance-aware phage cocktails",
+          "publication_date": "2026-11-30",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014855",
+          "title": "Traction force microscopy using temporal information",
+          "publication_date": "2026-11-02",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014875",
+          "title": "Social manipulations trigger shifts in group-level dominance patterns",
+          "publication_date": "2026-11-05",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014839",
+          "title": "Sequence-based coevolutionary prediction of species-specific interactomes",
+          "publication_date": "2026-11-06",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014941",
+          "title": "Robust parametric estimation of avian cranial morphology",
+          "publication_date": "2026-11-16",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014914",
+          "title": "The promiscuity and degeneracy of ten unique RNA base-pairing rules can determine the success of adaptive RNA evolution",
+          "publication_date": "2026-11-02",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014923",
+          "title": "SpatioCAD: Context-aware graph diffusion model for pinpointing spatially variable genes in heterogeneous tissues",
+          "publication_date": "2026-11-02",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1013847",
+          "title": "Radiopharmaceutical therapy for metastatic prostate cancer: Insights from mechanistic modeling and in silico trials",
+          "publication_date": "2026-11-18",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014899",
+          "title": "Handshake: Partner-specific protein-protein binding site prediction at scale using ProstT5 and cross-chain attention",
+          "publication_date": "2026-11-13",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014936",
+          "title": "A beam–membrane biomechanical vocal fold model incorporating posturing and glottal conformation",
+          "publication_date": "2026-11-17",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014909",
+          "title": "Membrane tension and cell–nucleus mechanical coupling regulate confined cell migration",
+          "publication_date": "2026-11-05",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014203",
+          "title": "Simulation-guided design of exotendons to reduce the energetic cost of running",
+          "publication_date": "2026-11-20",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014307",
+          "title": "TRAFIKK: Systematic prediction and mechanistic interpretation of anticancer drug synergies",
+          "publication_date": "2026-11-24",
+          "decision": "unresolved",
+          "reason": "Topic-screen candidate; substantive assessment not completed or abstract unavailable. Not verified overflow."
+        },
+        {
+          "doi": "10.1371/journal.pcbi.1014948",
+          "title": "Storing long-lived memories via molecular error correction: A minimal mathematical model of Crick’s memory switch",
+          "publication_date": "2026-11-18",
+          "decision": "not reviewed",
+          "reason": "Outside initial topic filter; not an exhaustive title/abstract relevance review."
+        }
+      ]
+    }
+  },
+  "retrieval_routes": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s13059-026-04347-w&format=json&resultType=core",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s13059-026-04347-w&format=json&resultType=core",
+      "retrieved_characters": 193,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s13059-026-04351-0",
+      "final_url": "https://link.springer.com/article/10.1186/s13059-026-04351-0",
+      "retrieved_characters": 3036,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.28.762703",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.28.762703",
+      "retrieved_characters": 1732,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41588-026-02781-x",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s13059-026-04357-8&format=json&resultType=core",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s13059-026-04357-8&format=json&resultType=core",
+      "retrieved_characters": 193,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.11.765974",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.11.765974",
+      "retrieved_characters": 2300,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.04.764463",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.04.764463",
+      "retrieved_characters": 3138,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://divingintogeneticsandgenomics.com/post/reviving-beta-chip-seq-rna-seq-integration-python3/",
+      "final_url": "https://divingintogeneticsandgenomics.com/post/reviving-beta-chip-seq-rna-seq-integration-python3/",
+      "retrieved_characters": 45515,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://divingintogeneticsandgenomics.com/post/repro-comp/",
+      "final_url": "https://divingintogeneticsandgenomics.com/post/repro-comp/",
+      "retrieved_characters": 32351,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s12859-026-06653-3&format=json&resultType=core",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s12859-026-06653-3&format=json&resultType=core",
+      "retrieved_characters": 193,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.crossref.org/journals/1367-4803/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000",
+      "final_url": "https://api.crossref.org/journals/1367-4803/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000",
+      "retrieved_characters": 189,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.769033",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.769033",
+      "retrieved_characters": 2741,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767299",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767299",
+      "retrieved_characters": 2364,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s13059-026-04340-3",
+      "final_url": "https://link.springer.com/article/10.1186/s13059-026-04340-3",
+      "retrieved_characters": 3036,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://divingintogeneticsandgenomics.com/post/canonical-tx/",
+      "final_url": "https://divingintogeneticsandgenomics.com/post/canonical-tx/",
+      "retrieved_characters": 50446,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768840",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768840",
+      "retrieved_characters": 2008,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://divingintogeneticsandgenomics.com/post/openclaw-ai-assistant-mac-mini-setup/",
+      "final_url": "https://divingintogeneticsandgenomics.com/post/openclaw-ai-assistant-mac-mini-setup/",
+      "retrieved_characters": 72680,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41587-026-03390-z",
+      "final_url": "https://idp.nature.com/authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fs41587-026-03390-z",
+      "retrieved_characters": 3036,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s13059-026-04331-4",
+      "final_url": "https://link.springer.com/article/10.1186/s13059-026-04331-4",
+      "retrieved_characters": 3036,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768692",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768692",
+      "retrieved_characters": 1594,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s13059-026-04331-4&format=json&resultType=core",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s13059-026-04331-4&format=json&resultType=core",
+      "retrieved_characters": 193,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.16.763092",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.16.763092",
+      "retrieved_characters": 1879,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767312",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.17.767312",
+      "retrieved_characters": 1949,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.cell.2026.09.017&format=json&resultType=core",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.cell.2026.09.017&format=json&resultType=core",
+      "retrieved_characters": 6229,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.30.763100",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.30.763100",
+      "retrieved_characters": 2698,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.19.767955",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.19.767955",
+      "retrieved_characters": 2059,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.crossref.org/journals/1471-2105/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000",
+      "final_url": "https://api.crossref.org/journals/1471-2105/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000",
+      "retrieved_characters": 365763,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://divingintogeneticsandgenomics.com/post/index.xml",
+      "final_url": "https://divingintogeneticsandgenomics.com/post/index.xml",
+      "retrieved_characters": 133872,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://journals.plos.org/ploscompbiol/issue?id=10.1371/issue.pcbi.v22.i11",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s12859-026-06756-x&format=json&resultType=core",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s12859-026-06756-x&format=json&resultType=core",
+      "retrieved_characters": 193,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41592-026-03377-3",
+      "final_url": "https://www.nature.com/articles/s41592-026-03377-3",
+      "retrieved_characters": 3036,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.09.765522",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.09.765522",
+      "retrieved_characters": 2256,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768643",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768643",
+      "retrieved_characters": 1657,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768628",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.23.768628",
+      "retrieved_characters": 2328,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.20.768241",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.20.768241",
+      "retrieved_characters": 3606,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41589-026-02375-y",
+      "final_url": "https://api.crossref.org/works/10.1038/s41589-026-02375-y",
+      "retrieved_characters": 22712,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.07.765075",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.07.765075",
+      "retrieved_characters": 2503,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.crossref.org/journals/1474-760X/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000",
+      "final_url": "https://api.crossref.org/journals/1474-760X/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000",
+      "retrieved_characters": 1010208,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://planetpython.org/archives/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1038/s41467-026-79104-5",
+      "final_url": "https://api.crossref.org/works/10.1038/s41467-026-79104-5",
+      "retrieved_characters": 4066,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.05.764594",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.05.764594",
+      "retrieved_characters": 4207,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s12859-026-06756-x",
+      "final_url": "https://link.springer.com/article/10.1186/s12859-026-06756-x",
+      "retrieved_characters": 3036,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41589-026-02375-y&format=json&resultType=core",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41589-026-02375-y&format=json&resultType=core",
+      "retrieved_characters": 10067,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://divingintogeneticsandgenomics.com/post/",
+      "final_url": "https://divingintogeneticsandgenomics.com/post/",
+      "retrieved_characters": 14693,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.05.764698",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.05.764698",
+      "retrieved_characters": 9747,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41588-026-02781-x&format=json&resultType=core",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41588-026-02781-x&format=json&resultType=core",
+      "retrieved_characters": 12970,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://divingintogeneticsandgenomics.com/post/",
+      "final_url": "https://divingintogeneticsandgenomics.com/post/",
+      "retrieved_characters": 14693,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://divingintogeneticsandgenomics.com/post/ai-drug-discovery-data-quality-not-quantity/",
+      "final_url": "https://divingintogeneticsandgenomics.com/post/ai-drug-discovery-data-quality-not-quantity/",
+      "retrieved_characters": 43974,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41587-026-03388-7",
+      "final_url": "https://www.nature.com/articles/s41587-026-03388-7",
+      "retrieved_characters": 3036,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.25.769159",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.25.769159",
+      "retrieved_characters": 1731,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.pythonweekly.com/p/python-weekly-issue-770",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://api.crossref.org/journals/1553-7358/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000",
+      "final_url": "https://api.crossref.org/journals/1553-7358/works?filter=from-online-pub-date:2026-11-01,until-online-pub-date:2026-11-30&rows=1000",
+      "retrieved_characters": 2119276,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s13059-026-04358-7",
+      "final_url": "https://link.springer.com/article/10.1186/s13059-026-04358-7",
+      "retrieved_characters": 3036,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s13059-026-04347-w",
+      "final_url": "https://link.springer.com/article/10.1186/s13059-026-04347-w",
+      "retrieved_characters": 3036,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1016/j.cell.2026.09.017",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s13059-026-04357-8",
+      "final_url": "https://link.springer.com/article/10.1186/s13059-026-04357-8",
+      "retrieved_characters": 3036,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768897",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768897",
+      "retrieved_characters": 1680,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768923",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.24.768923",
+      "retrieved_characters": 2276,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.04.764373",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.04.764373",
+      "retrieved_characters": 2637,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://divingintogeneticsandgenomics.com/post/is-bioinformatics-doomed-future-of-bioinformatics-ai/",
+      "final_url": "https://divingintogeneticsandgenomics.com/post/is-bioinformatics-doomed-future-of-bioinformatics-ai/",
+      "retrieved_characters": 40620,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s13059-026-04351-0&format=json&resultType=core",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s13059-026-04351-0&format=json&resultType=core",
+      "retrieved_characters": 193,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1186/s12859-026-06653-3",
+      "final_url": "https://link.springer.com/article/10.1186/s12859-026-06653-3",
+      "retrieved_characters": 3036,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.05.764757",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.05.764757",
+      "retrieved_characters": 2335,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s13059-026-04358-7&format=json&resultType=core",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s13059-026-04358-7&format=json&resultType=core",
+      "retrieved_characters": 193,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://divingintogeneticsandgenomics.com/post/list-column-rnaseq/",
+      "final_url": "https://divingintogeneticsandgenomics.com/post/list-column-rnaseq/",
+      "retrieved_characters": 88806,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41592-026-03315-3",
+      "final_url": "https://www.nature.com/articles/s41592-026-03315-3",
+      "retrieved_characters": 3036,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41467-026-79104-5&format=json&resultType=core",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41467-026-79104-5&format=json&resultType=core",
+      "retrieved_characters": 193,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.03.763929",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.03.763929",
+      "retrieved_characters": 2060,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://divingintogeneticsandgenomics.com/post/page/2/",
+      "final_url": "https://divingintogeneticsandgenomics.com/post/page/2/",
+      "retrieved_characters": 14387,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://divingintogeneticsandgenomics.com/post/has-ai-changed-drug-development-3-years-later/",
+      "final_url": "https://divingintogeneticsandgenomics.com/post/has-ai-changed-drug-development-3-years-later/",
+      "retrieved_characters": 64434,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41592-026-03297-2",
+      "final_url": "https://www.nature.com/articles/s41592-026-03297-2",
+      "retrieved_characters": 3036,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s13059-026-04340-3&format=json&resultType=core",
+      "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1186/s13059-026-04340-3&format=json&resultType=core",
+      "retrieved_characters": 193,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://divingintogeneticsandgenomics.com/post/batch-effect-correct-or-not-bulk-rnaseq/",
+      "final_url": "https://divingintogeneticsandgenomics.com/post/batch-effect-correct-or-not-bulk-rnaseq/",
+      "retrieved_characters": 35337,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.07.765042",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.07.765042",
+      "retrieved_characters": 4518,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://satijalab.org/seurat/articles/rna_fingerprinting",
+      "final_url": "https://satijalab.org/seurat/articles/rna_fingerprinting",
+      "retrieved_characters": 98221,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.02.763572",
+      "final_url": "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.02.763572",
+      "retrieved_characters": 1816,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41592-026-03269-6",
+      "final_url": "https://www.nature.com/articles/s41592-026-03269-6",
+      "retrieved_characters": 3036,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://divingintogeneticsandgenomics.com/post/understanding-prcomp-center-scale-arguments/",
+      "final_url": "https://divingintogeneticsandgenomics.com/post/understanding-prcomp-center-scale-arguments/",
+      "retrieved_characters": 57849,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    },
+    {
+      "url": "https://api.github.com/repos/satijalab/seurat/releases?per_page=30",
+      "final_url": "https://api.github.com/repos/satijalab/seurat/releases?per_page=30",
+      "retrieved_characters": 102042,
+      "retrieval_note": "A successful response may still be a publisher JavaScript challenge."
+    }
+  ],
+  "lessons": [
+    "The initial bioRxiv pass enumerated all pages but abstract-reviewed only 13 papers. Make review coverage explicit and work the priority queue; enumeration is not screening.",
+    "Fetch selected DOI histories before writing. A November-looking DOI can be posted in another month, while a revised November record can still have its first posting within November.",
+    "Use journal-level Crossref online-date inventories for additional blocked publishers, not only Nature Methods and Nature Biotechnology. Keep zero metadata matches distinct from evidence of no publications.",
+    "Include Seurat among relevant software release checks. The earlier additional watchlist emphasized Scanpy and missed this major R single-cell release.",
+    "Do not use a tutorial compilation timestamp to establish publication eligibility. RNA fingerprinting qualifies through dated November coverage of an October primary study.",
+    "Preserve data-availability restrictions: the UK Biobank brain-health announcement describes a future 2027 release, not newly available November data.",
+    "Some publisher responses are HTTP 200 JavaScript challenges. Check response content, and distinguish empty Europe PMC results from successful abstract verification."
+  ]
+}

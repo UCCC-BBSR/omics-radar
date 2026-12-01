@@ -15,8 +15,10 @@ from omics_radar.database import (
 
 
 def test_primary_category_order():
-    assert PRIMARY_CATEGORIES[0] == "Software & Tools"
-    assert "Security" in PRIMARY_CATEGORIES
+    assert PRIMARY_CATEGORIES[0] == "Cancer & Translational Research"
+    assert len(PRIMARY_CATEGORIES) == 7
+    assert "Statistics, Benchmarks & Study Design" in PRIMARY_CATEGORIES
+    assert "Security" not in PRIMARY_CATEGORIES
 
 
 def test_entry_crud_and_filters(tmp_path):

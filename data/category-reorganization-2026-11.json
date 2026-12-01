@@ -1,0 +1,940 @@
+{
+  "status": "completed",
+  "scope": "Entries with date_added 2026-11-30",
+  "backup": "/Users/mkaufman/BBSR_Projects/Misc/omics-radar/data/backups/omics_radar-before-november-category-reorganization-20261201T040942Z.duckdb",
+  "category_order": [
+    "Cancer & Translational Research",
+    "Single-Cell & Spatial Omics",
+    "Statistics, Benchmarks & Study Design",
+    "Sequencing & Molecular Technologies",
+    "Software & Workflow Updates",
+    "AI & Research Assistants",
+    "Resources, Tutorials & Community"
+  ],
+  "changes": [
+    {
+      "id": "e3f71742-c773-434b-85df-6e51f33d92f8",
+      "title": "Breast tumor profiling identifies basal-like epigenetic states within luminal cancers",
+      "old_category": "Cancer Research",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "4f582aa1-5a26-4d45-911c-2808cf08d2c6",
+      "title": "Cas12a double-knockout screen maps DNA-repair genetic interactions",
+      "old_category": "Cancer Research",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "3a4dec11-9943-4c15-bc49-054ca3f4641b",
+      "title": "DeMixNB models count mixtures for tumor RNA deconvolution",
+      "old_category": "Cancer Research",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "4a1af949-bdd5-4a12-bd73-b562ca4201f3",
+      "title": "Echidna integrates RNA and DNA to track tumor copy-number clones",
+      "old_category": "Cancer Research",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "b4426513-b067-45ae-8013-cb0fb686c047",
+      "title": "Functional spatial analysis links T-cell organization with ovarian cancer outcomes",
+      "old_category": "Cancer Research",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "6e8a0f88-c6c2-48e8-8c85-ca7cb9175b91",
+      "title": "GlioTrace tracks glioblastoma invasion in living brain slices",
+      "old_category": "Cancer Research",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "f888c78f-6d56-40e1-810f-ef43da218b14",
+      "title": "Long-read RNA-seq expands rare-disease transcript interpretation",
+      "old_category": "Software & Tools",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "7f2e0776-4bda-4798-afe2-f175acb7dd2c",
+      "title": "Longitudinal breast multi-omics links cell states to endocrine response",
+      "old_category": "Cancer Research",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "5905ca10-b16b-4a4c-898b-b33eabee8e19",
+      "title": "MACH2 represents uncertainty in metastatic migration histories",
+      "old_category": "Cancer Research",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "fe223092-d829-4e52-919c-f39c2f68366f",
+      "title": "Pan-cancer atlas identifies conserved tumor-microenvironment programs",
+      "old_category": "Cancer Research",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "885f1711-2fd6-44af-8957-c51343cde513",
+      "title": "SPiCe models spatial determinants of cancer-cell plasticity",
+      "old_category": "Cancer Research",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "c0899df4-0301-4928-8ccd-e62a060b9860",
+      "title": "Single-cell and spatial atlas maps glioblastoma state transitions",
+      "old_category": "Cancer Research",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "3ef6f280-3891-4b95-971b-6d5e0bc88dd7",
+      "title": "Single-nucleus profiling links epigenetic priming to ovarian cancer resistance",
+      "old_category": "Cancer Research",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "9588467d-8bb5-49ff-9d22-060e1b374806",
+      "title": "Spatial multi-omics connects colorectal architecture with cancer cell states",
+      "old_category": "Cancer Research",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "6ec1413d-db01-469e-a071-fe3c0f9174e1",
+      "title": "scDORI links glioblastoma regulatory networks with cellular plasticity",
+      "old_category": "Cancer Research",
+      "new_category": "Cancer & Translational Research"
+    },
+    {
+      "id": "5adb3203-0d7b-4526-8d68-ea2130c5c3bd",
+      "title": "ADInteractome proposes interpretable gene-interaction hypotheses",
+      "old_category": "AI & Machine Learning",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "bbccc679-6129-4ddf-8d23-817b73310065",
+      "title": "DIRAC integrates spatial multi-omics with geometric deep learning",
+      "old_category": "AI & Machine Learning",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "d135ae33-3db0-4589-aa28-25ca79ba6716",
+      "title": "GeneSPOT compares spatial gene relationships across conditions",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "9bd775bc-dd38-4cfe-beeb-6f159f7c468a",
+      "title": "Preprint: ARC-Impute stabilizes reference-guided spatial gene prediction",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "898e186f-ad74-4d34-9c73-d2220564173b",
+      "title": "Preprint: ARCADE separates cell abundance from spatial cell states",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "da7ecdd9-41d7-4ccf-a2b3-3b967e60a46e",
+      "title": "Preprint: CREMAP separates enhancer\u2013gene associations from shared variation",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "69f139dd-e915-40b9-ae0f-4bdb368d581c",
+      "title": "Preprint: DisCell tests niche findings for sensitivity to RNA spillover",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "6e2ef82c-d3ed-4d73-90f4-7a1f623900fe",
+      "title": "Preprint: GASTONVI models spatial gradients across samples",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "dbaec5aa-01ff-4f35-a937-3945c36efbc5",
+      "title": "Preprint: LUCID combines cell typing with spatial decontamination",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "561118b2-93e5-48c8-97c2-7fd438a6622b",
+      "title": "Preprint: Pycea and TreeData bring lineage trees into scverse workflows",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "9316ce03-1154-4e19-bea3-23eea7fcba94",
+      "title": "Preprint: SOUR separates lineage and spatial contributions to tumor heterogeneity",
+      "old_category": "Cancer Research",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "29773d41-ce85-4794-9b87-70a30f7c72d9",
+      "title": "Preprint: SampleDisco harmonizes sample-level single-cell comparisons",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "12d91610-5238-426c-abb7-bdc48a8731fe",
+      "title": "Preprint: SpaceMACE incorporates tissue context into tumor-cell annotation",
+      "old_category": "Cancer Research",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "ee831564-5b64-4d9f-9d4f-0c191f49978a",
+      "title": "Preprint: Spindle indexes spatial gene coexpression for rapid queries",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "856fc2f3-34d0-4fc9-ab7f-0870debfdf5b",
+      "title": "Preprint: scPolyA analyzes RNA-end choice in single-cell and spatial data",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "c1815f33-cc88-41e0-a4fe-25630a851a64",
+      "title": "RNA fingerprinting coverage highlights mapping cell states to perturbations",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "711bec2c-6424-4844-a0c5-53bd1470495b",
+      "title": "Space-map reconstructs three-dimensional tissues from serial sections",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "7a5391de-f435-483a-bd6c-9bf79fe5bedf",
+      "title": "SpeciesOT aligns gene relationships across species",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "99ed4f28-ab6b-41bb-9e63-cadeb66eb3ee",
+      "title": "Sphinx provides adaptive neighborhood analysis for spatial proteomics",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "1219e596-d2f1-411f-87e6-8adbf3785f12",
+      "title": "SpillOT reduces signal spillover in multiplexed tissue images",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "034b4d20-0466-4dfd-b8ec-5663eecb6114",
+      "title": "Subject-specific viral references improve rare infected-cell detection",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "bce662db-c40c-4f38-9953-77844294527f",
+      "title": "TCRi models the relationship between T-cell clonotypes and states",
+      "old_category": "Cancer Research",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "e46059cc-0b0a-4d43-b453-53d79f20df4f",
+      "title": "UMIche standardizes UMI correction and molecular-count benchmarking",
+      "old_category": "Software & Tools",
+      "new_category": "Single-Cell & Spatial Omics"
+    },
+    {
+      "id": "a9d092f8-8200-4cd0-9b5e-d90e6560fc35",
+      "title": "A practical taxonomy helps choose false-discovery-rate controls",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "e7450c25-3f34-4fcd-880d-b45b089c9830",
+      "title": "Benchmark identifies limits of locus-level transposable-element counts",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "69d3920f-8587-41c8-a4e3-a0827bd85b55",
+      "title": "Community benchmark measures utility\u2013privacy tradeoffs in synthetic RNA-seq",
+      "old_category": "AI & Machine Learning",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "3a5ea4ad-c3fd-4319-924d-9603fe2e5308",
+      "title": "De novo peptide benchmark identifies limits imposed by missing fragments",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "078d841a-8222-4974-9493-18a85a8747aa",
+      "title": "Differential co-expression benchmark exposes estimator sensitivity",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "9267ef30-f584-4416-9e62-7755c1dc59c8",
+      "title": "Estimating cell-atlas completeness can guide sequencing effort",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "638a90b6-1593-4074-bb2c-d958b19e2926",
+      "title": "FFPE multiplex-imaging benchmark tests staining and retrieval choices",
+      "old_category": "Technology Platforms",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "c6a9c608-453d-43d3-8509-9ce3165ba168",
+      "title": "Microscopy study highlights the cell counts needed to measure rare states",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "1a547ec4-750a-404d-9454-7b8ec505b153",
+      "title": "Preprint: BioTrajX evaluates trajectories against biological expectations",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "3be6b911-7858-4e5e-a02b-a073ad1c9ffe",
+      "title": "Preprint: Cancer-data benchmark evaluates sample-mispairing detection",
+      "old_category": "Cancer Research",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "6211f130-58a4-49e9-befa-f767dc317a6c",
+      "title": "Preprint: E2GScore standardizes sequence-model regulatory benchmarks",
+      "old_category": "AI & Machine Learning",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "cd491c50-a4d4-45b3-ac12-c78cec79de84",
+      "title": "Preprint: Fairbench reveals temporal leakage in gene-prioritization benchmarks",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "df6f4742-bc57-4091-af50-228c152345ec",
+      "title": "Preprint: IDC tests changes in within-donor gene covariance",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "003e8978-e301-4023-b1d4-aaaeca97551c",
+      "title": "Preprint: Noise-corrected scoring distinguishes coarse and fine spatial prediction",
+      "old_category": "AI & Machine Learning",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "12885862-3087-433b-b86b-141c9b176477",
+      "title": "Preprint: ProClust tests whether single-cell clusters are statistically supported",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "d0b6d55f-cdbc-4dbd-9eb1-81932d94c129",
+      "title": "Preprint: Protify exposes task dependence and leakage in protein-model evaluation",
+      "old_category": "AI & Machine Learning",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "b137bca0-4669-44f5-bbd7-b846fa9a3ede",
+      "title": "Preprint: RNA-seq simulator rankings depend on the evaluation task",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "38c5f40b-edc2-4192-927d-a474c45831f1",
+      "title": "Preprint: RapidGLM accelerates count-regression workflows",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "cd8edcfb-8bfd-4816-9609-066f3814e6e0",
+      "title": "Preprint: Segmentation errors can hide immune cells in spatial analyses",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "d1a1c016-0daa-4fe8-8ea6-d06a0a61db98",
+      "title": "Preprint: SigDoTS tests whether spatial domains should remain distinct",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "ed129772-ad43-4044-8d2e-a57bb8745e5a",
+      "title": "Preprint: Spatial registration benchmark compares 15 alignment algorithms",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "8937a09e-adf8-44c3-88c4-d4fc06497551",
+      "title": "Preprint: cell-label errors can inflate spatial niche claims",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "1cb5bfc9-06b0-41da-863f-92700524d4e1",
+      "title": "Preprint: plate design can confound single-cell perturbation benchmarks",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "590f927c-49eb-4a3a-bd9c-cefc96bae91c",
+      "title": "Preprint: spicyR v2 extends cohort-level spatial association testing",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "3c78494f-f3d5-4f39-ad4a-380ad9302dac",
+      "title": "Preprint: virtual knockout rankings can reflect network structure rather than causality",
+      "old_category": "AI & Machine Learning",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "12cc9e76-fc11-48b9-b81d-b68379133e3e",
+      "title": "Reference genome choice can change breast RNA-seq conclusions",
+      "old_category": "Cancer Research",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "6cc93001-1e73-4f99-99e8-2903a23010ea",
+      "title": "scClustBench evaluates the stability of single-cell clusters",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "0d69fc04-5045-4250-875f-7abff7c01562",
+      "title": "spotGLM and SPARROW test spatial molecular differences",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "5f4727d8-9858-4585-8be4-eb4bd26ad7b7",
+      "title": "velotest checks whether RNA-velocity plots preserve inferred dynamics",
+      "old_category": "Software & Tools",
+      "new_category": "Statistics, Benchmarks & Study Design"
+    },
+    {
+      "id": "d9110bb3-2a18-4c9c-b788-60ab174c26d0",
+      "title": "BCR-MERFISH maps antibody-related clone information in tissue",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "9b8ffe85-3781-4399-b4a0-f2f9f63f4e8a",
+      "title": "BOB-seq preprint explores internal RNA barcoding for pooled sequencing",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "96887842-842b-4599-b556-716a82016994",
+      "title": "CD7-targeted AAV variant improves T- and NK-cell engineering",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "70b8759b-ae3c-4d19-a029-d2b80d19d2f8",
+      "title": "Direct nanopore signals support tRNA classification and quantification",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "0430aff1-32fa-4911-a1be-1d6411eec91d",
+      "title": "EpiPHR combines locus-specific chromatin measurements with spatial context",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "e514c7e6-91cb-4567-896b-152f3cf5c5c3",
+      "title": "Halo-seq protocol improves compartment-specific RNA profiling",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "3fb3ce05-0f76-4001-af0c-34a85165d104",
+      "title": "ISOMPRA separates transcriptional effects from RNA stability changes",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "cb4a7128-1086-4218-8ad6-52b5a6bd95ce",
+      "title": "MEND uses mRNA-encoded helpers to improve DNA delivery",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "a010bfb9-c3d3-423e-a2a3-7d66a439d97a",
+      "title": "Preprint: FULL-seq links chromatin accessibility with isoform regulation",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "51c4f0ef-6edb-4436-9e10-6cbf74ecb504",
+      "title": "Preprint: PixAQ assigns imaging signals separately for each protein marker",
+      "old_category": "Software & Tools",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "f34c3a8e-0a6b-4771-bf6b-9d45d7a2d94c",
+      "title": "Preprint: sctRNA-seq jointly profiles transfer and messenger RNA in single cells",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "586c57be-bb8d-4d9d-865d-b8c1c95f8499",
+      "title": "Preprint: simpleaf extends efficient quantification to probe-based single-cell libraries",
+      "old_category": "Software & Tools",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "da6621ca-845f-46ba-a59a-7cabac98190a",
+      "title": "Preprint: spearfish exploits transcript redundancy for long-read mapping",
+      "old_category": "Software & Tools",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "c25c0734-105a-418b-a871-3b484fcd436c",
+      "title": "RhoAgent and RDiff combine RNA design with experimental feedback",
+      "old_category": "AI & Machine Learning",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "a489f6f0-8027-486e-8798-06e849c8adba",
+      "title": "Ribotools and Rp-Bp connect Ribo-seq quality control with translation analysis",
+      "old_category": "Software & Tools",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "69073a56-22ef-407a-8863-63951815c644",
+      "title": "Superb-seq links CRISPR edits to single-cell transcriptomes",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "f6284256-0cec-4dd6-b42a-6819e31434c0",
+      "title": "TRACE expands the enzyme toolkit for recording RNA localization",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "551c3529-cff8-4f78-a78b-e79125d5c1f7",
+      "title": "TrAP combines read classification and quantification for LINE-1 RNA",
+      "old_category": "Software & Tools",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "72ebe491-d4f0-491a-bc13-e96c1c4117c2",
+      "title": "TransGram assembles transcripts from heterogeneous long-read data",
+      "old_category": "Software & Tools",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "784a4910-2a5a-44ce-b913-b5f37835fd68",
+      "title": "abcFISH enables multiplexed circular-RNA imaging",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "2a8d68ca-52f1-40d1-9976-211180b574b2",
+      "title": "scBiopsy-seq samples RNA repeatedly from the same cell",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "eb93e98b-9876-4339-bb93-7bdef3eea833",
+      "title": "tRIBO-seq profiles ribosome-associated tRNAs with nanopore sequencing",
+      "old_category": "Technology Platforms",
+      "new_category": "Sequencing & Molecular Technologies"
+    },
+    {
+      "id": "9bddc02d-9302-4a17-983c-a12d99cce113",
+      "title": "Bioconductor 3.24 expands the R genomics ecosystem",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "808532ef-6ced-464b-987e-4a5e94f92b08",
+      "title": "Claude Code 2.1.321 fixes OAuth and file-permission issues",
+      "old_category": "Security",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "bc7a1ba7-4f80-4d3e-a2b9-335205aa4ade",
+      "title": "DuckDB 2.0.1 fixes query correctness and secret redaction",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "85bbaf33-5f6a-45d9-9a77-3ec4c1d53f71",
+      "title": "Nextflow 26.10.7 updates GPU and cloud execution handling",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "fbec0384-5b0b-4c70-8a51-54d9bd59b63b",
+      "title": "Polars 2.2 expands streaming joins and changes string and SQL behavior",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "928625c1-d6d2-4cdd-9dab-1c9c8ea9c84d",
+      "title": "Positron November release adds an Object Explorer",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "3175e5b8-b964-4ee8-9e23-63455f095e70",
+      "title": "Preprint: SpaceBlocks supports supervised cohort-level spatial workflows",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "51bea2a3-0f65-4ba4-ac83-49d870ff7867",
+      "title": "Preprint: exploreSE makes RNA-seq results accessible alongside genetic evidence",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "07a1fca9-bfac-4a6f-bd4d-1949e9b4976d",
+      "title": "RStudio November release checks project R versions and renv restoration",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "eecc1d2a-bc36-4957-a4e4-25d1f5272db0",
+      "title": "Ruff 0.17.6 corrects automatic-fix and name-analysis behavior",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "a9a15872-8888-4b79-8d67-b263834bca71",
+      "title": "S7 1.0 advances R object-system interoperability",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "cca1b061-89a0-4da5-8cf0-cba147bf3ad9",
+      "title": "Scanpy 1.13 introduces new analysis APIs and integration tools",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "052722f3-5663-4def-ab51-0587a3ce2a06",
+      "title": "Seurat 6 adds sample-level inference and expands spatial-data support",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "f78559ec-af48-4c91-8bb1-bc99bbc6ee27",
+      "title": "Shiny for R 1.15 improves development and reconnection workflows",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "e3788715-e697-4b20-a685-f6edd3698145",
+      "title": "VS Code 1.148 improves remote agent workspace management",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "eadd16c9-3233-41f8-8e10-51fd7618a87e",
+      "title": "censored 0.4 extends survival-model options in tidymodels",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "f6780454-dec5-4bd2-bb3e-ebcf02934547",
+      "title": "mizu previews shared-memory data exchange between R and Python",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "95dc353b-b07c-468f-a441-9e4daed59190",
+      "title": "mvgam 2.0 combines brms observation models with latent dynamics",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "e437b796-48c4-4368-8178-1e78a2b8c501",
+      "title": "rplatypus rebuilds medical-image deep learning around a shared Python engine",
+      "old_category": "Software & Tools",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "f4eec6fe-b8b3-4700-8463-1d4fc6e27426",
+      "title": "uv 0.13.10 strengthens lockfile and wheel validation",
+      "old_category": "Security",
+      "new_category": "Software & Workflow Updates"
+    },
+    {
+      "id": "bf62af92-6736-40e7-a135-62cb6d133cf4",
+      "title": "Claude adds beta file transfers with connected apps",
+      "old_category": "AI & Machine Learning",
+      "new_category": "AI & Research Assistants"
+    },
+    {
+      "id": "b458e777-7e3c-4ccb-bfd1-6ccb60747997",
+      "title": "Codex CLI 0.172 preserves workspace permissions when resuming",
+      "old_category": "Software & Tools",
+      "new_category": "AI & Research Assistants"
+    },
+    {
+      "id": "1711ae85-5efc-451c-a3ce-560fb88e4aa0",
+      "title": "GPT-6.2 Astra and Sol become available in Work and Codex",
+      "old_category": "AI & Machine Learning",
+      "new_category": "AI & Research Assistants"
+    },
+    {
+      "id": "8b2aeaac-2505-4672-ace3-d75f52c397d7",
+      "title": "GPT-6.2 starts rolling out in the ChatGPT chat tab",
+      "old_category": "AI & Machine Learning",
+      "new_category": "AI & Research Assistants"
+    },
+    {
+      "id": "a98fe33a-70db-4a09-9712-bd0ad9290a9f",
+      "title": "Preprint: DE-Rigor-Agent checks method assumptions before RNA-seq analysis",
+      "old_category": "AI & Machine Learning",
+      "new_category": "AI & Research Assistants"
+    },
+    {
+      "id": "e0fdfdbb-7d58-4b61-824c-63b398a2c38c",
+      "title": "commons 0.2 adds R workflows for reusable agent context",
+      "old_category": "Software & Tools",
+      "new_category": "AI & Research Assistants"
+    },
+    {
+      "id": "cecc84e4-84c1-4aff-bf8c-a146c6198333",
+      "title": "Cell-type proteomics reveals limits of RNA as a protein proxy",
+      "old_category": "Technology Platforms",
+      "new_category": "Resources, Tutorials & Community"
+    },
+    {
+      "id": "cf46656d-ebaa-4dd3-9854-ae55d1cdbde8",
+      "title": "Clinical reporting packages move to pharmaverse governance",
+      "old_category": "Community",
+      "new_category": "Resources, Tutorials & Community"
+    },
+    {
+      "id": "0634e1fa-842a-4c8b-901b-9d1e283db285",
+      "title": "DigiFish links whole-animal single-cell and spatial profiles",
+      "old_category": "Technology Platforms",
+      "new_category": "Resources, Tutorials & Community"
+    },
+    {
+      "id": "41713f3a-b614-451c-8f36-683131cac7cb",
+      "title": "Dynamo protocol guides single-cell vector-field analysis",
+      "old_category": "Software & Tools",
+      "new_category": "Resources, Tutorials & Community"
+    },
+    {
+      "id": "67ae19e9-e10b-4abd-ab1f-d526c94bdb3d",
+      "title": "KlaDB organizes experimentally observed lysine-lactylation sites",
+      "old_category": "Software & Tools",
+      "new_category": "Resources, Tutorials & Community"
+    },
+    {
+      "id": "74d983f3-2df1-47fa-96df-b95c3015e554",
+      "title": "PANGEA provides a large reference for cell annotation across diseases",
+      "old_category": "Technology Platforms",
+      "new_category": "Resources, Tutorials & Community"
+    },
+    {
+      "id": "c63490b1-400b-420f-84eb-f5f8ed3af6d2",
+      "title": "Preprint: Glioblastoma chromatin atlas harmonizes ten studies",
+      "old_category": "Cancer Research",
+      "new_category": "Resources, Tutorials & Community"
+    },
+    {
+      "id": "9613e457-6e6a-4575-b2bf-dc2bcea4843d",
+      "title": "Preprint: ImmunoCARAtlas integrates single-cell CAR-T study data",
+      "old_category": "Cancer Research",
+      "new_category": "Resources, Tutorials & Community"
+    },
+    {
+      "id": "820d24b0-2180-4c1a-aac4-9e568953b99f",
+      "title": "RNA velocity review connects mechanistic models with newer learning approaches",
+      "old_category": "Software & Tools",
+      "new_category": "Resources, Tutorials & Community"
+    },
+    {
+      "id": "b3e24ac4-a4f1-4746-bf01-8790e23f749f",
+      "title": "Review assesses protein foundation models for evolutionary analysis",
+      "old_category": "AI & Machine Learning",
+      "new_category": "Resources, Tutorials & Community"
+    },
+    {
+      "id": "fdb50fc0-8216-403c-9bbf-91b4ef9412f4",
+      "title": "Review compares computational cell\u2013cell communication methods",
+      "old_category": "Software & Tools",
+      "new_category": "Resources, Tutorials & Community"
+    },
+    {
+      "id": "200a3921-05e0-4d8c-9463-420e4c6aa49d",
+      "title": "Review maps multimodal approaches for profiling organoids",
+      "old_category": "Technology Platforms",
+      "new_category": "Resources, Tutorials & Community"
+    },
+    {
+      "id": "e540389e-208a-4914-9dc9-10ceda18ed2a",
+      "title": "Tutorial compares data-validation libraries for Polars",
+      "old_category": "Software & Tools",
+      "new_category": "Resources, Tutorials & Community"
+    },
+    {
+      "id": "191c1f0d-c4f3-4923-925a-7fedca6fb8fe",
+      "title": "Tutorial shows what an average segmentation score can hide",
+      "old_category": "Software & Tools",
+      "new_category": "Resources, Tutorials & Community"
+    }
+  ],
+  "updated_ids": [
+    "e3f71742-c773-434b-85df-6e51f33d92f8",
+    "4f582aa1-5a26-4d45-911c-2808cf08d2c6",
+    "3a4dec11-9943-4c15-bc49-054ca3f4641b",
+    "4a1af949-bdd5-4a12-bd73-b562ca4201f3",
+    "b4426513-b067-45ae-8013-cb0fb686c047",
+    "6e8a0f88-c6c2-48e8-8c85-ca7cb9175b91",
+    "f888c78f-6d56-40e1-810f-ef43da218b14",
+    "7f2e0776-4bda-4798-afe2-f175acb7dd2c",
+    "5905ca10-b16b-4a4c-898b-b33eabee8e19",
+    "fe223092-d829-4e52-919c-f39c2f68366f",
+    "885f1711-2fd6-44af-8957-c51343cde513",
+    "c0899df4-0301-4928-8ccd-e62a060b9860",
+    "3ef6f280-3891-4b95-971b-6d5e0bc88dd7",
+    "9588467d-8bb5-49ff-9d22-060e1b374806",
+    "6ec1413d-db01-469e-a071-fe3c0f9174e1",
+    "5adb3203-0d7b-4526-8d68-ea2130c5c3bd",
+    "bbccc679-6129-4ddf-8d23-817b73310065",
+    "d135ae33-3db0-4589-aa28-25ca79ba6716",
+    "9bd775bc-dd38-4cfe-beeb-6f159f7c468a",
+    "898e186f-ad74-4d34-9c73-d2220564173b",
+    "da7ecdd9-41d7-4ccf-a2b3-3b967e60a46e",
+    "69f139dd-e915-40b9-ae0f-4bdb368d581c",
+    "6e2ef82c-d3ed-4d73-90f4-7a1f623900fe",
+    "dbaec5aa-01ff-4f35-a937-3945c36efbc5",
+    "561118b2-93e5-48c8-97c2-7fd438a6622b",
+    "9316ce03-1154-4e19-bea3-23eea7fcba94",
+    "29773d41-ce85-4794-9b87-70a30f7c72d9",
+    "12d91610-5238-426c-abb7-bdc48a8731fe",
+    "ee831564-5b64-4d9f-9d4f-0c191f49978a",
+    "856fc2f3-34d0-4fc9-ab7f-0870debfdf5b",
+    "c1815f33-cc88-41e0-a4fe-25630a851a64",
+    "711bec2c-6424-4844-a0c5-53bd1470495b",
+    "7a5391de-f435-483a-bd6c-9bf79fe5bedf",
+    "99ed4f28-ab6b-41bb-9e63-cadeb66eb3ee",
+    "1219e596-d2f1-411f-87e6-8adbf3785f12",
+    "034b4d20-0466-4dfd-b8ec-5663eecb6114",
+    "bce662db-c40c-4f38-9953-77844294527f",
+    "e46059cc-0b0a-4d43-b453-53d79f20df4f",
+    "a9d092f8-8200-4cd0-9b5e-d90e6560fc35",
+    "e7450c25-3f34-4fcd-880d-b45b089c9830",
+    "69d3920f-8587-41c8-a4e3-a0827bd85b55",
+    "3a5ea4ad-c3fd-4319-924d-9603fe2e5308",
+    "078d841a-8222-4974-9493-18a85a8747aa",
+    "9267ef30-f584-4416-9e62-7755c1dc59c8",
+    "638a90b6-1593-4074-bb2c-d958b19e2926",
+    "c6a9c608-453d-43d3-8509-9ce3165ba168",
+    "1a547ec4-750a-404d-9454-7b8ec505b153",
+    "3be6b911-7858-4e5e-a02b-a073ad1c9ffe",
+    "6211f130-58a4-49e9-befa-f767dc317a6c",
+    "cd491c50-a4d4-45b3-ac12-c78cec79de84",
+    "df6f4742-bc57-4091-af50-228c152345ec",
+    "003e8978-e301-4023-b1d4-aaaeca97551c",
+    "12885862-3087-433b-b86b-141c9b176477",
+    "d0b6d55f-cdbc-4dbd-9eb1-81932d94c129",
+    "b137bca0-4669-44f5-bbd7-b846fa9a3ede",
+    "38c5f40b-edc2-4192-927d-a474c45831f1",
+    "cd8edcfb-8bfd-4816-9609-066f3814e6e0",
+    "d1a1c016-0daa-4fe8-8ea6-d06a0a61db98",
+    "ed129772-ad43-4044-8d2e-a57bb8745e5a",
+    "8937a09e-adf8-44c3-88c4-d4fc06497551",
+    "1cb5bfc9-06b0-41da-863f-92700524d4e1",
+    "590f927c-49eb-4a3a-bd9c-cefc96bae91c",
+    "3c78494f-f3d5-4f39-ad4a-380ad9302dac",
+    "12cc9e76-fc11-48b9-b81d-b68379133e3e",
+    "6cc93001-1e73-4f99-99e8-2903a23010ea",
+    "0d69fc04-5045-4250-875f-7abff7c01562",
+    "5f4727d8-9858-4585-8be4-eb4bd26ad7b7",
+    "d9110bb3-2a18-4c9c-b788-60ab174c26d0",
+    "9b8ffe85-3781-4399-b4a0-f2f9f63f4e8a",
+    "96887842-842b-4599-b556-716a82016994",
+    "70b8759b-ae3c-4d19-a029-d2b80d19d2f8",
+    "0430aff1-32fa-4911-a1be-1d6411eec91d",
+    "e514c7e6-91cb-4567-896b-152f3cf5c5c3",
+    "3fb3ce05-0f76-4001-af0c-34a85165d104",
+    "cb4a7128-1086-4218-8ad6-52b5a6bd95ce",
+    "a010bfb9-c3d3-423e-a2a3-7d66a439d97a",
+    "51c4f0ef-6edb-4436-9e10-6cbf74ecb504",
+    "f34c3a8e-0a6b-4771-bf6b-9d45d7a2d94c",
+    "586c57be-bb8d-4d9d-865d-b8c1c95f8499",
+    "da6621ca-845f-46ba-a59a-7cabac98190a",
+    "c25c0734-105a-418b-a871-3b484fcd436c",
+    "a489f6f0-8027-486e-8798-06e849c8adba",
+    "69073a56-22ef-407a-8863-63951815c644",
+    "f6284256-0cec-4dd6-b42a-6819e31434c0",
+    "551c3529-cff8-4f78-a78b-e79125d5c1f7",
+    "72ebe491-d4f0-491a-bc13-e96c1c4117c2",
+    "784a4910-2a5a-44ce-b913-b5f37835fd68",
+    "2a8d68ca-52f1-40d1-9976-211180b574b2",
+    "eb93e98b-9876-4339-bb93-7bdef3eea833",
+    "9bddc02d-9302-4a17-983c-a12d99cce113",
+    "808532ef-6ced-464b-987e-4a5e94f92b08",
+    "bc7a1ba7-4f80-4d3e-a2b9-335205aa4ade",
+    "85bbaf33-5f6a-45d9-9a77-3ec4c1d53f71",
+    "fbec0384-5b0b-4c70-8a51-54d9bd59b63b",
+    "928625c1-d6d2-4cdd-9dab-1c9c8ea9c84d",
+    "3175e5b8-b964-4ee8-9e23-63455f095e70",
+    "51bea2a3-0f65-4ba4-ac83-49d870ff7867",
+    "07a1fca9-bfac-4a6f-bd4d-1949e9b4976d",
+    "eecc1d2a-bc36-4957-a4e4-25d1f5272db0",
+    "a9a15872-8888-4b79-8d67-b263834bca71",
+    "cca1b061-89a0-4da5-8cf0-cba147bf3ad9",
+    "052722f3-5663-4def-ab51-0587a3ce2a06",
+    "f78559ec-af48-4c91-8bb1-bc99bbc6ee27",
+    "e3788715-e697-4b20-a685-f6edd3698145",
+    "eadd16c9-3233-41f8-8e10-51fd7618a87e",
+    "f6780454-dec5-4bd2-bb3e-ebcf02934547",
+    "95dc353b-b07c-468f-a441-9e4daed59190",
+    "e437b796-48c4-4368-8178-1e78a2b8c501",
+    "f4eec6fe-b8b3-4700-8463-1d4fc6e27426",
+    "bf62af92-6736-40e7-a135-62cb6d133cf4",
+    "b458e777-7e3c-4ccb-bfd1-6ccb60747997",
+    "1711ae85-5efc-451c-a3ce-560fb88e4aa0",
+    "8b2aeaac-2505-4672-ace3-d75f52c397d7",
+    "a98fe33a-70db-4a09-9712-bd0ad9290a9f",
+    "e0fdfdbb-7d58-4b61-824c-63b398a2c38c",
+    "cecc84e4-84c1-4aff-bf8c-a146c6198333",
+    "cf46656d-ebaa-4dd3-9854-ae55d1cdbde8",
+    "0634e1fa-842a-4c8b-901b-9d1e283db285",
+    "41713f3a-b614-451c-8f36-683131cac7cb",
+    "67ae19e9-e10b-4abd-ab1f-d526c94bdb3d",
+    "74d983f3-2df1-47fa-96df-b95c3015e554",
+    "c63490b1-400b-420f-84eb-f5f8ed3af6d2",
+    "9613e457-6e6a-4575-b2bf-dc2bcea4843d",
+    "820d24b0-2180-4c1a-aac4-9e568953b99f",
+    "b3e24ac4-a4f1-4746-bf01-8790e23f749f",
+    "fdb50fc0-8216-403c-9bbf-91b4ef9412f4",
+    "200a3921-05e0-4d8c-9463-420e4c6aa49d",
+    "e540389e-208a-4914-9dc9-10ceda18ed2a",
+    "191c1f0d-c4f3-4923-925a-7fedca6fb8fe"
+  ],
+  "rationale": "Assigned by primary reader benefit. Benchmarks and bias studies go under statistics; general assistants under AI; scientific AI methods stay in their topic; reusable atlases, tutorials and reviews under resources. Security fixes retain security tags. Earlier articles and published snapshots retain their categories.",
+  "updated_count": 129,
+  "counts": {
+    "Cancer & Translational Research": 15,
+    "Single-Cell & Spatial Omics": 23,
+    "Statistics, Benchmarks & Study Design": 29,
+    "Sequencing & Molecular Technologies": 22,
+    "Software & Workflow Updates": 20,
+    "AI & Research Assistants": 6,
+    "Resources, Tutorials & Community": 14
+  },
+  "verification": {
+    "all_november_categories_read_back": true,
+    "other_article_fields_preserved": true,
+    "earlier_articles_preserved": true,
+    "published_reports_preserved": true,
+    "docs_preserved": true,
+    "backup_verified": true
+  }
+}

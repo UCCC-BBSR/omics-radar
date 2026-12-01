@@ -9,7 +9,7 @@ from typing import Any, Iterable
 from urllib.parse import urljoin
 from xml.etree import ElementTree
 
-from .database import get_report_entries, list_published_reports
+from .database import get_report_entries, list_published_reports, ordered_categories
 
 
 SITE_TITLE = "BBSR Omics Radar"
@@ -121,7 +121,8 @@ def render_issue_body(report: dict[str, Any], entries: Iterable[dict[str, Any]])
     ]
     if not sections:
         content.append('<p class="empty">No entries were selected for this issue.</p>')
-    for category, articles in sections.items():
+    for category in ordered_categories(sections):
+        articles = sections[category]
         content.append(f'<section><h2 class="category">{escape(category)}</h2>')
         content.extend(_article_html(article) for article in articles)
         content.append("</section>")
