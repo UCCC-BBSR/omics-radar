@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from base64 import b64encode
 from collections import defaultdict
 from datetime import date
 from email.utils import format_datetime
@@ -13,6 +14,7 @@ from .database import get_report_entries, list_published_reports, ordered_catego
 
 
 SITE_TITLE = "BBSR Omics Radar"
+LOGO = Path(__file__).with_name("omics-radar.svg")
 SITE_SUBTITLE = "Scanning the frontiers of bioinformatics, AI, and cancer research."
 DEFAULT_BASE_URL = "https://uccc-bbsr.github.io/omics-radar/"
 
@@ -38,11 +40,12 @@ body {
 }
 a { color: var(--accent); }
 .shell { width: min(920px, calc(100% - 2rem)); margin: 0 auto; }
-.site-header { padding: 4.5rem 0 2.5rem; border-bottom: 1px solid var(--line); }
+.site-header { padding: 2rem 0 1.5rem; border-bottom: 1px solid var(--line); }
 .eyebrow { color: var(--warm); font-size: .78rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
-h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.7rem, 8vw, 5.2rem); line-height: .98; margin: .4rem 0 1rem; letter-spacing: -.045em; }
-.subtitle { max-width: 650px; color: var(--muted); font-size: 1.15rem; }
-nav { display: flex; gap: 1.25rem; padding-top: 1.25rem; }
+h1 { margin: .65rem 0; }
+h1 img { display: block; max-width: 100%; height: auto; }
+.subtitle { margin: 0; color: var(--muted); font-size: 1.15rem; }
+nav { display: flex; gap: 1.25rem; padding-top: .75rem; }
 nav a { font-weight: 700; text-decoration: none; }
 main { padding: 2.5rem 0 5rem; }
 .issue-heading { display: flex; justify-content: space-between; gap: 1rem; align-items: end; margin-bottom: 2.5rem; }
@@ -61,7 +64,7 @@ main { padding: 2.5rem 0 5rem; }
 .empty { padding: 2rem; border: 1px dashed var(--line); border-radius: 10px; color: var(--muted); }
 footer { padding: 2rem 0 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
 @media (max-width: 620px) {
-  .site-header { padding-top: 3rem; }
+  .site-header { padding-top: 1.25rem; }
   .issue-heading, .archive-list li { display: block; }
   .date-window { margin-top: .4rem; }
 }
@@ -72,8 +75,13 @@ def _date_label(value: date) -> str:
     return f"{value.strftime('%B')} {value.day}, {value.year}"
 
 
-def _page(*, title: str, body: str, asset_prefix: str = "", canonical_url: str = "") -> str:
+def _page(*, title: str, body: str, asset_prefix: str = "", canonical_url: str = "", preview: bool = False) -> str:
     canonical = f'<link rel="canonical" href="{escape(canonical_url, quote=True)}">' if canonical_url else ""
+    logo = f"{asset_prefix}assets/{LOGO.name}"
+    stylesheet = f'<link rel="stylesheet" href="{asset_prefix}assets/styles.css">'
+    if preview:
+        logo = "data:image/svg+xml;base64," + b64encode(LOGO.read_bytes()).decode("ascii")
+        stylesheet = f"<style>{STYLES}</style>"
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -83,12 +91,12 @@ def _page(*, title: str, body: str, asset_prefix: str = "", canonical_url: str =
   <title>{escape(title)} · {SITE_TITLE}</title>
   {canonical}
   <link rel="alternate" type="application/rss+xml" title="{SITE_TITLE}" href="{asset_prefix}feed.xml">
-  <link rel="stylesheet" href="{asset_prefix}assets/styles.css">
+  {stylesheet}
 </head>
 <body>
   <header class="site-header"><div class="shell">
     <div class="eyebrow">University of Colorado Cancer Center</div>
-    <h1>{SITE_TITLE}</h1>
+    <h1><img src="{logo}" width="480" height="136" alt="{SITE_TITLE}"></h1>
     <p class="subtitle">{SITE_SUBTITLE}</p>
     <nav aria-label="Primary"><a href="{asset_prefix}index.html">Latest issue</a><a href="{asset_prefix}archive.html">Archive</a><a href="{asset_prefix}feed.xml">RSS</a></nav>
   </div></header>
@@ -133,10 +141,7 @@ def render_preview(
     *, title: str, period_start: date, period_end: date, entries: Iterable[dict[str, Any]]
 ) -> str:
     report = {"title": title, "period_start": period_start, "period_end": period_end}
-    styles = STYLES.replace("</style>", "")
-    return _page(title=title, body=render_issue_body(report, entries)).replace(
-        '<link rel="stylesheet" href="assets/styles.css">', f"<style>{styles}</style>"
-    )
+    return _page(title=title, body=render_issue_body(report, entries), preview=True)
 
 
 def build_site(
@@ -156,6 +161,9 @@ def build_site(
     stylesheet = assets_dir / "styles.css"
     stylesheet.write_text(STYLES, encoding="utf-8")
     written.append(stylesheet)
+    logo = assets_dir / LOGO.name
+    logo.write_bytes(LOGO.read_bytes())
+    written.append(logo)
 
     reports = list_published_reports(database_path)
     for report in reports:

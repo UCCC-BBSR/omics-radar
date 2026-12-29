@@ -7,7 +7,7 @@ from omics_radar.database import (
     save_published_report,
     update_article,
 )
-from omics_radar.publishing import build_site
+from omics_radar.publishing import LOGO, build_site, render_preview
 
 
 def test_publish_builds_site_and_snapshots_article(tmp_path):
@@ -46,6 +46,17 @@ def test_publish_builds_site_and_snapshots_article(tmp_path):
     assert "Cancer Research" in issue
     assert "Added July" not in issue
     assert "../assets/styles.css" in issue
+    assert (output / "assets" / LOGO.name).read_bytes() == LOGO.read_bytes()
+    assert 'src="../assets/omics-radar.svg"' in issue
+    for page in ("index.html", "archive.html"):
+        assert 'src="assets/omics-radar.svg"' in (output / page).read_text()
+
+
+def test_preview_embeds_logo():
+    preview = render_preview(title="July", period_start=date(2026, 7, 1),
+                             period_end=date(2026, 7, 31), entries=[])
+    assert 'src="data:image/svg+xml;base64,' in preview
+    assert 'alt="BBSR Omics Radar"' in preview
 
 
 def test_republishing_slug_replaces_snapshot(tmp_path):

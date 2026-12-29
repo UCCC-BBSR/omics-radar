@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="204" viewBox="0 0 720 204" role="img" aria-labelledby="title desc">
+  <title id="title">BBSR Omics Radar</title>
+  <desc id="desc">A mint radar sweep picks up a coral signal above a DNA double helix.</desc>
+  <defs>
+    <radialGradient id="sea" cx="0.16" cy="0.5" r="0.9">
+      <stop stop-color="#095358"/>
+      <stop offset=".52" stop-color="#103239"/>
+      <stop offset="1" stop-color="#0d222b"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2=".4">
+      <stop stop-color="#48ffcd" stop-opacity="0"/>
+      <stop offset="1" stop-color="#48ffcd" stop-opacity=".56"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="6" r="1" fill="#83dace" opacity=".14"/>
+    </pattern>
+    <path id="rungs" d="M-24 -10V10 M-16 -17V17 M-8 -10V10 M8 -10V10 M16 -17V17 M24 -10V10"/>
+  </defs>
+  <rect width="720" height="204" rx="22" fill="url(#sea)"/>
+  <rect width="720" height="204" rx="22" fill="url(#dots)"/>
+  <g transform="translate(120 102)">
+    <g fill="none" stroke="#78e6d0">
+      <circle r="84" stroke-width="5" stroke-dasharray="1.5 7.296" opacity=".57"/>
+      <circle r="75" stroke-width="1.6"/>
+      <circle r="51" opacity=".46"/>
+      <circle r="26" opacity=".46"/>
+      <path d="M0 -75V75 M-75 0H75" opacity=".45"/>
+      <path d="M0 -89V-79 M0 79V89 M-89 0H-79 M79 0H89" stroke-width="3"/>
+    </g>
+    <path d="M0 0V-75A75 75 0 0 1 64 -39Z" fill="url(#sweep)"/>
+    <path d="M0 0L64 -39" stroke="#71ffdc" stroke-width="2"/>
+    <circle cx="42" cy="-33" r="11" fill="#ff865b" opacity=".25"/>
+    <circle cx="42" cy="-33" r="5.5" fill="#ff9062" stroke="#ffe6ba" stroke-width="1.5"/>
+    <circle cx="-32" cy="41" r="3.5" fill="#ff9062"/>
+    <circle cx="-22" cy="-36" r="2.5" fill="#83ffdf"/>
+    <g stroke="#96ded4" stroke-width="2.5" stroke-linecap="round">
+      <use href="#rungs" x="-32"/>
+      <use href="#rungs" x="32"/>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-width="5.5">
+      <path stroke="#55e9bf" d="M-64 0Q-48 34 -32 0T0 0T32 0T64 0"/>
+      <path stroke="#fff9e9" d="M-64 0Q-48 -34 -32 0T0 0T32 0T64 0"/>
+    </g>
+  </g>
+  <text x="246" y="73" font-family="Verdana, sans-serif" font-size="23" font-weight="bold" letter-spacing="7" fill="#64ebc7">BBSR</text>
+  <path d="M354 65H653" stroke="#43817e"/>
+  <circle cx="655" cy="65" r="4" fill="#ff9062"/>
+  <text x="242" y="146" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="bold" letter-spacing="-2" fill="#fff9e9">Omics Radar</text>
+</svg>

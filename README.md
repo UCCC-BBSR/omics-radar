@@ -1,4 +1,14 @@
-# BBSR Omics Radar
+<h1 align="center">
+  <img src="src/omics_radar/omics-radar.svg" width="720" alt="BBSR Omics Radar">
+</h1>
+
+<p align="center">
+  <a href="https://github.com/UCCC-BBSR/omics-radar/actions/workflows/pages.yml"><img src="https://github.com/UCCC-BBSR/omics-radar/actions/workflows/pages.yml/badge.svg" alt="GitHub Pages deployment status"></a>
+  <a href="#run-locally"><img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&amp;logoColor=white" alt="Python 3.11 or later"></a>
+  <a href="https://streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-263940?logo=streamlit" alt="Streamlit"></a>
+  <a href="https://duckdb.org/"><img src="https://img.shields.io/badge/DuckDB-263940?logo=duckdb" alt="DuckDB"></a>
+  <a href="https://uccc-bbsr.github.io/omics-radar/feed.xml"><img src="https://img.shields.io/badge/RSS-c05228?logo=rss&amp;logoColor=white" alt="Subscribe via RSS"></a>
+</p>
 
 A local Streamlit editorial application and static newsletter publisher for the
 University of Colorado Cancer Center Biostatistics and Bioinformatics Shared

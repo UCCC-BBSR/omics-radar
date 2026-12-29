@@ -24,7 +24,7 @@ from omics_radar.database import (  # noqa: E402
     save_published_report,
     update_article,
 )
-from omics_radar.publishing import DEFAULT_BASE_URL, build_site, render_preview  # noqa: E402
+from omics_radar.publishing import DEFAULT_BASE_URL, LOGO, build_site, render_preview  # noqa: E402
 from omics_radar import issue_selection  # noqa: E402
 
 # Streamlit can rerun this script while retaining an older imported UI module.
@@ -51,7 +51,7 @@ def show_error(error: Exception) -> None:
 st.set_page_config(page_title="BBSR Omics Radar Editor", page_icon="📡", layout="wide")
 initialize_database(DATABASE_PATH)
 
-st.title("BBSR Omics Radar")
+st.image(LOGO.read_text(encoding="utf-8"), width=360)
 st.caption("Local editorial workspace · changes remain local until generated files are committed and pushed")
 
 add_tab, manage_tab, publish_tab = st.tabs(["Add entry", "Manage entries", "Publish issue"])
